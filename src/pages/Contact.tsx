@@ -27,6 +27,61 @@ export default function Contact() {
       'prestigetime coordinates',
       'certified watch mechanics'
     ],
+    schema: {
+      '@context': 'https://schema.org',
+      '@type': 'ContactPage',
+      'name': 'Contact Watch Customer Service | PrestigeTime Store',
+      'description': 'Connect directly with our boutique sales specialists, historical horology curators, or corporate customer care.',
+      'url': 'https://dummy-eight-inky.vercel.app/contact',
+      'mainEntity': {
+        '@type': 'Organization',
+        'name': 'PrestigeTime Headquarters',
+        'url': 'https://dummy-eight-inky.vercel.app/',
+        'email': 'info@prestigetime.com',
+        'telephone': '+1-800-555-7890',
+        'address': {
+          '@type': 'PostalAddress',
+          'streetAddress': '125 Luxury Avenue',
+          'addressLocality': 'New York',
+          'addressRegion': 'NY',
+          'postalCode': '10001',
+          'addressCountry': 'US'
+        },
+        'geo': {
+          '@type': 'GeoCoordinates',
+          'latitude': 40.7128,
+          'longitude': -74.0060
+        },
+        'openingHoursSpecification': [
+          {
+            '@type': 'OpeningHoursSpecification',
+            'dayOfWeek': [
+              'Monday',
+              'Tuesday',
+              'Wednesday',
+              'Thursday',
+              'Friday'
+            ],
+            'opens': '09:00',
+            'closes': '18:00'
+          },
+          {
+            '@type': 'OpeningHoursSpecification',
+            'dayOfWeek': 'Saturday',
+            'opens': '10:00',
+            'closes': '16:00'
+          }
+        ],
+        'contactPoint': {
+          '@type': 'ContactPoint',
+          'telephone': '+1-800-555-7890',
+          'email': 'info@prestigetime.com',
+          'contactType': 'customer service',
+          'areaServed': 'US',
+          'availableLanguage': 'English'
+        }
+      }
+    },
   });
 
   const [form, setForm] = useState<ContactFormInput>({
