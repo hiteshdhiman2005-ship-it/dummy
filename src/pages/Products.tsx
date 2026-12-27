@@ -33,28 +33,22 @@ export default function Products({
 }: ProductsProps) {
   // SEO configuration for the watch catalog
   useSEO({
-    title: 'Shop Luxury, Sport & Classic Watches | PrestigeTime',
-    description: 'Explore luxury watches for men, premium automatic timepieces, sports watches, stop watches, and classic designs selected for precision and lasting style.',
+    title: "Men's Luxury Watch Collections Online | PrestigeTime",
+    description: "Shop men's luxury watch collections online: aerospace titanium sports watches for men, minimalist classic dress watches for men, luxury smart watches with classic design, and automatic watches with 5 year international warranty.",
     keywords: [
-      'luxury watches for men',
-      'premium watches for men',
-      'automatic watches',
-      'sports watches',
-      'smart watches',
-      'classic watches',
-      'stop watch',
-      'buy watches online',
-      '20 ATM water resistant men\'s sports watch',
-      'automatic chronograph with double-domed sapphire crystal',
-      '316L solid stainless steel watch for men',
-      'men\'s dress watch with Italian leather strap',
-      'shock resistant sports watch under $500',
-      'premium automatic watches under $600',
-      'dependable sports stop watch under $300',
-      'durable chronograph for weekend adventures',
-      'elegant dress watches for corporate professionals',
-      'heavy duty sports watches for active lifestyles'
+      "men's luxury watch collections online",
+      'aerospace titanium sports watches for men',
+      'minimalist classic dress watches for men',
+      'luxury smart watches with classic design',
+      'automatic watches with 5 year international warranty'
     ],
+    schema: {
+      '@context': 'https://schema.org',
+      '@type': 'CollectionPage',
+      name: "Men's Luxury Watch Collections Online",
+      description: "Shop men's luxury watch collections online, including aerospace titanium sports watches for men, minimalist classic dress watches for men, luxury smart watches with classic design, and automatic watches with 5 year international warranty.",
+      url: typeof window !== 'undefined' ? `${window.location.origin}/products` : 'https://prestigetime.com/products'
+    }
   });
 
   const [sortedProducts, setSortedProducts] = useState<Product[]>(PRODUCTS);
@@ -69,12 +63,20 @@ export default function Products({
     'Classic',
   ];
 
+  const collectionLabels: Record<'All' | 'Luxury' | 'Sports' | 'Smart' | 'Classic', string> = {
+    All: 'All Collections',
+    Luxury: 'Automatic Watches with 5 Year International Warranty',
+    Sports: 'Aerospace Titanium Sports Watches for Men',
+    Smart: 'Luxury Smart Watches with Classic Design',
+    Classic: 'Minimalist Classic Dress Watches for Men',
+  };
+
   const specHighlights = [
     { title: 'Automatic & Quartz Movements', desc: 'Precision Swiss calibrated self-winding and high HZ battery-cell mechanisms.' },
     { title: 'Water Resistant Designs', desc: 'Securely sealed gaskets certified up to 200m (20 ATM) depth tolerances.' },
     { title: 'Scratch Resistant Sapphire Glass', desc: 'Double-domed sapphire crystal screens with high durable hardness scales.' },
     { title: 'Premium Straps', desc: 'Interchangeable straps crafted in full-grain Italian leather and 316L solid stainless steel steel.' },
-    { title: 'International Warranty', desc: 'Every model carries our global, transferrable 5-year warranty package.' }
+    { title: '5 Year International Warranty', desc: 'Automatic watches with 5 year international warranty coverage are backed by our global, transferable warranty package.' }
   ];
 
   // Filter and sort side effects
@@ -126,11 +128,11 @@ export default function Products({
         
         <div className="relative text-center z-10 max-w-4xl mx-auto px-4">
           <h1 className="font-serif text-4xl sm:text-5xl font-black tracking-wide text-white mb-3">
-            LUXURY <span className="text-amber-500">WATCHES FOR MEN</span>
+            MEN&apos;S LUXURY <span className="text-amber-500">WATCH COLLECTIONS ONLINE</span>
           </h1>
           <div className="h-0.5 w-16 bg-amber-500 mx-auto rounded" />
           <p className="mt-4 text-neutral-400 text-sm sm:text-base font-light tracking-wide uppercase">
-            Premium timepieces for every occasion
+            Aerospace titanium, classic dress, smart luxury, and automatic warranty collections
           </p>
         </div>
       </section>
@@ -158,7 +160,7 @@ export default function Products({
                       : 'bg-neutral-950 border border-neutral-800 text-neutral-300 hover:text-white hover:border-neutral-700'
                   }`}
                 >
-                  {cat === 'All' ? 'All Watches' : `${cat} Series`}
+                  {collectionLabels[cat]}
                 </button>
               );
             })}
@@ -344,7 +346,7 @@ export default function Products({
               Premium Horological Brand Selection
             </span>
             <p className="text-neutral-300 text-xs sm:text-sm font-light leading-relaxed">
-              Discover a curated boutique collection of premium watches for men, from refined dress pieces and everyday luxury models to rugged sports designs, stop watches, and statement-making timepieces. Our selection is built for collectors, professionals, and style-conscious buyers looking for elegant craftsmanship, dependable performance, and timeless appeal across iconic watch brands.
+              Shop men's luxury watch collections online with aerospace titanium sports watches for men, minimalist classic dress watches for men, luxury smart watches with classic design, and automatic watches with 5 year international warranty. Each collection is curated for collectors and everyday wearers who value precise movements, premium materials, and timeless style.
             </p>
           </div>
 
