@@ -34,7 +34,7 @@ export default function PrestigeLogo({
         {/* SVG Watch Escapement & Chronometer Dial */}
         <svg
           viewBox="0 0 100 100"
-          className="w-full h-full drop-shadow-[0_2px_8px_rgba(56,189,248,0.25)] group-hover:drop-shadow-[0_4px_16px_rgba(56,189,248,0.45)] transition-all duration-500"
+          className="w-full h-full drop-shadow-[0_2px_8px_rgba(22,199,217,0.25)] group-hover:drop-shadow-[0_4px_16px_rgba(22,199,217,0.45)] transition-all duration-500"
         >
           {/* Outer Polished Platinum Ring */}
           <circle
@@ -50,12 +50,12 @@ export default function PrestigeLogo({
             cx="50"
             cy="50"
             r="42"
-            className="fill-[#0D0D0D] stroke-[#38BDF8]/50"
+            className="fill-[#111315] stroke-[#16C7D9]/50"
             strokeWidth="6"
           />
 
           {/* Chronometric Dial Millisecond Ticks */}
-          <g className="stroke-blue-300/60" strokeWidth="1.5">
+          <g className="stroke-cyan-400/60" strokeWidth="1.5">
             <line x1="50" y1="8" x2="50" y2="13" />
             <line x1="50" y1="92" x2="50" y2="87" />
             <line x1="8" y1="50" x2="13" y2="50" />
@@ -73,7 +73,7 @@ export default function PrestigeLogo({
               cx="50"
               cy="50"
               r="24"
-              className="fill-none stroke-[#38BDF8]/50"
+              className="fill-none stroke-[#16C7D9]/50"
               strokeWidth="2"
             />
             
@@ -91,7 +91,7 @@ export default function PrestigeLogo({
                   y1={y1}
                   x2={x2}
                   y2={y2}
-                  className="stroke-[#38BDF8]"
+                  className="stroke-[#16C7D9]"
                   strokeWidth="2.5"
                   strokeLinecap="round"
                 />
@@ -110,7 +110,7 @@ export default function PrestigeLogo({
                   y1="50"
                   x2={x2}
                   y2={y2}
-                  className="stroke-blue-300"
+                  className="stroke-cyan-400"
                   strokeWidth="1.5"
                 />
               );
@@ -122,7 +122,7 @@ export default function PrestigeLogo({
             cx="50"
             cy="50"
             r="4.5"
-            className="fill-[#FF5722] stroke-orange-100"
+            className="fill-[#FF7F29] stroke-[#F5F2E9]"
             strokeWidth="1"
           />
 
@@ -160,7 +160,7 @@ export default function PrestigeLogo({
               y1="62"
               x2="50"
               y2="12"
-              className="stroke-[#FF5722]"
+              className="stroke-[#FF7F29]"
               strokeWidth="1"
             />
             {/* Elegant balance circle on tail */}
@@ -168,13 +168,13 @@ export default function PrestigeLogo({
               cx="50"
               cy="62"
               r="2"
-              className="fill-[#FF5722]"
+              className="fill-[#FF7F29]"
             />
           </g>
         </svg>
 
         {/* Floating Mini Sparkle Star Badge */}
-        <div className="absolute -top-1 -right-1 bg-[#0D0D0D] text-white p-0.5 rounded-full border border-sky-400 shadow-lg scale-75 group-hover:scale-100 group-hover:rotate-[15deg] transition-all duration-500">
+        <div className="absolute -top-1 -right-1 bg-[#111315] text-white p-0.5 rounded-full border border-cyan-400 shadow-lg scale-75 group-hover:scale-100 group-hover:rotate-[15deg] transition-all duration-500">
           <svg className="w-2.5 h-2.5 fill-white" viewBox="0 0 24 24">
             <path d="M12 0L14.6 9.4L24 12L14.6 14.6L12 24L9.4 14.6L0 12L9.4 9.4L12 0Z" />
           </svg>

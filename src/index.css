@@ -5,45 +5,54 @@
   --font-serif: "Cinzel", Georgia, Cambria, "Times New Roman", Times, serif;
   --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
 
-  /* Sport and smartwatch obsidian, cool gray, ice blue, and orange palette */
-  --color-neutral-50: #ffffff;
-  --color-neutral-100: #a0aab8;
-  --color-neutral-200: #c2cad4;
-  --color-neutral-300: #b0bac8;
-  --color-neutral-400: #a0aab8;
-  --color-neutral-450: #8b96a5;
-  --color-neutral-500: #768293;
-  --color-neutral-600: #596575;
-  --color-neutral-700: #414a56;
-  --color-neutral-800: #303741;
-  --color-neutral-805: #262c34;
-  --color-neutral-810: #20252c;
-  --color-neutral-850: #191d22;
-  --color-neutral-900: #0d0d0d;
-  --color-neutral-905: #111418;
-  --color-neutral-950: #08090a;
+  /* Matte black, cyan, orange, warm white, and grey brand palette */
+  --color-neutral-50: #f5f2e9;
+  --color-neutral-100: #f5f2e9;
+  --color-neutral-200: #d8d8d3;
+  --color-neutral-300: #a7adb2;
+  --color-neutral-400: #a7adb2;
+  --color-neutral-450: #8e959a;
+  --color-neutral-500: #747b80;
+  --color-neutral-600: #5d6469;
+  --color-neutral-700: #42484c;
+  --color-neutral-800: #303639;
+  --color-neutral-805: #282d30;
+  --color-neutral-810: #22272a;
+  --color-neutral-850: #191d20;
+  --color-neutral-900: #111315;
+  --color-neutral-905: #171b1d;
+  --color-neutral-950: #0b0d0f;
 
-  /* Deep graphite surfaces complement the obsidian base. */
-  --color-sapphire-50: #e9edf2;
-  --color-sapphire-100: #cbd3dd;
-  --color-sapphire-500: #242a32;
-  --color-sapphire-600: #191e24;
-  --color-sapphire-900: #101215;
+  /* Existing surface utilities use the same neutral palette. */
+  --color-sapphire-50: #f5f2e9;
+  --color-sapphire-100: #a7adb2;
+  --color-sapphire-500: #303639;
+  --color-sapphire-600: #191d20;
+  --color-sapphire-900: #111315;
 
-  --color-emerald-500: #0d9488;
+  --color-emerald-400: #16c7d9;
+  --color-emerald-500: #16c7d9;
+  --color-emerald-600: #16c7d9;
+  --color-red-400: #ff7f29;
+  --color-red-500: #ff7f29;
+  --color-red-550: #ff7f29;
+  --color-red-600: #ff7f29;
+  --color-blue-300: #16c7d9;
+  --color-blue-400: #16c7d9;
+  --color-sky-400: #16c7d9;
 
-  /* Ice blue brand accents */
-  --color-amber-50: #f0f9ff;
-  --color-amber-100: #e0f2fe;
-  --color-amber-200: #bae6fd;
-  --color-amber-300: #7dd3fc;
-  --color-amber-400: #38bdf8;
-  --color-amber-500: #38bdf8;
-  --color-amber-600: #0ea5e9;
-  --color-amber-700: #0284c7;
-  --color-amber-800: #0369a1;
-  --color-amber-900: #0c4a6e;
-  --color-amber-950: #082f49;
+  /* Existing amber utilities now render the cyan brand accent. */
+  --color-amber-50: #f5f2e9;
+  --color-amber-100: #f5f2e9;
+  --color-amber-200: #a7adb2;
+  --color-amber-300: #16c7d9;
+  --color-amber-400: #16c7d9;
+  --color-amber-500: #16c7d9;
+  --color-amber-600: #16c7d9;
+  --color-amber-700: #16c7d9;
+  --color-amber-800: #16c7d9;
+  --color-amber-900: #111315;
+  --color-amber-950: #111315;
 }
 
 /* Keep white utility text readable on the dark theme. */
@@ -51,14 +60,14 @@
   color: var(--color-neutral-50) !important;
 }
 
-/* Use energetic orange for primary actions, with ice blue reserved for accents. */
+/* Reserve orange for primary actions and cyan for secondary brand accents. */
 .bg-amber-500.hover\:bg-amber-400 {
-  background-color: #ff5722 !important;
-  color: #ffffff !important;
+  background-color: #ff7f29 !important;
+  color: #111315 !important;
 }
 
 .bg-amber-500.hover\:bg-amber-400:hover {
-  background-color: #e64a19 !important;
+  background-color: #ff7f29 !important;
 }
 
 .bg-sapphire-900 .text-white {
@@ -93,7 +102,7 @@ h1, h2, h3, h4, h5, h6 {
   letter-spacing: -0.02em;
 }
 
-/* Ensure ice-blue titles stay striking */
+/* Keep cyan brand accents consistent in headings and labels. */
 h1 .text-amber-500,
 h2 .text-amber-500,
 h3 .text-amber-500,
@@ -136,7 +145,7 @@ a[class*="bg-amber-500"] {
 }
 
 .gold-shimmer-bg {
-  background: linear-gradient(90deg, #0d0d0d 20%, #38bdf8 50%, #0d0d0d 80%);
+  background: linear-gradient(90deg, #111315 20%, #16c7d9 50%, #111315 80%);
   background-size: 200% 100%;
   animation: goldShimmer 3s infinite linear;
 }
@@ -148,7 +157,7 @@ a[class*="bg-amber-500"] {
 }
 
 .titan-card-glow:hover {
-  box-shadow: 0 12px 30px -4px rgba(56, 189, 248, 0.2), 0 4px 12px -2px rgba(56, 189, 248, 0.14);
+  box-shadow: 0 12px 30px -4px rgba(22, 199, 217, 0.2), 0 4px 12px -2px rgba(22, 199, 217, 0.14);
   border-color: var(--color-amber-500) !important;
   background-color: var(--color-neutral-905) !important;
 }
