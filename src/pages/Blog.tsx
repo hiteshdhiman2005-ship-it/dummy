@@ -15,18 +15,21 @@ function BlogMetadata({
   description,
   canonical,
   image,
+  keywords,
   type = 'website',
 }: {
   title: string;
   description: string;
   canonical: string;
   image?: string;
+  keywords?: string[];
   type?: 'website' | 'article';
 }) {
   return (
     <>
       <title>{title}</title>
       <meta name="description" content={description} />
+      {keywords?.length ? <meta name="keywords" content={keywords.join(', ')} /> : null}
       <link rel="canonical" href={canonical} />
       <meta property="og:title" content={title} />
       <meta property="og:description" content={description} />
@@ -162,6 +165,7 @@ function BlogArticle({ post, canonical }: { post: BlogPost; canonical: string })
         description={post.summary}
         canonical={canonical}
         image={image}
+        keywords={post.keywords}
         type="article"
       />
 

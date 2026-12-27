@@ -188,15 +188,21 @@ export const BLOG_POSTS: BlogPost[] = [
     id: 'b1',
     slug: 'history-of-luxury-watches',
     title: 'The History of Luxury Watches',
-    summary: 'Luxury watches have evolved from simple timekeeping devices into symbols of craftsmanship, prestige, and personal style.',
+    summary: 'Explore the history of the classic gold dress watch for men, the minimalist luxury wristwatch, and the timeless men\'s dress watch styles that shaped luxury watchmaking.',
     content: [
       'The journey of horology began in 16th-century Europe, where portable spring-driven clocks emerged in Germany and Italy. Initially, these were bulky ornamental objects worn around the neck. It was not until the early 20th century that the war-time utility paved the way for wristwatches, transitioning watches from precious decorative jewelry items into reliable personal tools.',
       'As time grew closer to the mid-century, Swiss watchmakers perfected mechanical calibers, turning watches into the ultimate badges of status, prestige, and personal taste. Legendary brands introduced waterproofing, automatic self-winding rotors, robust dive bezels, and complications like dual timezones.',
-      'In the digital age, a mechanical luxury watch has transcended utility entirely. It is a work of mechanical kinetic art. Wearing a fine watch is an appreciation of artistry — celebrating centuries-old traditions of finishing, polishing, engraving, and hand-assembly that cannot be replicated by microchips.'
+      'In the digital age, a mechanical luxury watch has transcended utility entirely. It is a work of mechanical kinetic art. The timeless appeal of a classic gold dress watch for men and a minimalist luxury wristwatch with white shirt styling shows how subtle dress watches connect vintage gold watch history with modern personal style.'
     ],
     publishedDate: 'January 15, 2026',
     image: 'https://images.unsplash.com/photo-1490367532201-b9bc1dc483f6?auto=format&fit=crop&q=80&w=800',
-    imageAlt: 'Close-up of a luxury wristwatch with a detailed metallic dial',
+    imageAlt: 'Man adjusting a classic gold dress watch with a white dial and dark leather strap on a white shirt cuff',
+    keywords: [
+      'classic gold dress watch for men',
+      'minimalist luxury wristwatch with white shirt',
+      "timeless men's dress watch style",
+      'vintage gold watch history'
+    ],
     author: 'Eleanor Sterling',
     readTime: '5 min read'
   },
@@ -204,15 +210,21 @@ export const BLOG_POSTS: BlogPost[] = [
     id: 'b3',
     slug: 'automatic-vs-quartz-watches-under-1000',
     title: 'Automatic vs Quartz: Best Automatic Watches Under 1000',
-    summary: 'Understanding the differences between automatic and quartz watches can help you find the best automatic watches under 1000 for your collection.',
+    summary: 'Compare automatic and quartz watches and find a blue dial stainless steel automatic watch, including the best automatic dive watches under 1000 for everyday wear.',
     content: [
       'The core difference between Automatic and Quartz watches lies in what breathes life into them. Quartz watches are battery-pulsed. A battery sends electric currents through a minuscule synthetic quartz crystal, causing it to vibrate exactly 32,768 times per second. This results in incredibly accurate timekeeping (typically drifting only +/-15 seconds a month) with minimal maintenance required.',
       'Automatic watches are powered by kinetic gravity. As you move your arm throughout the day, a tiny weighted rotor inside the watch spins, winding the mainspring. Release of that mainspring tension drives a complex train of gears and escapements, causing the seconds hand to sweep continuously instead of stepping chunkily second-by-second.',
-      'While Quartz is technically superior in precision and affordability, Automatics are beloved for their soul. They are mini machines working entirely without cords, batteries, or software. For those looking to enter the world of mechanical craftsmanship, we have compiled a curated index of the best automatic watches under 1000, illustrating that high horology and legendary value can go hand in hand.'
+      'While Quartz is technically superior in precision and affordability, Automatics are beloved for their soul. They are mini machines working entirely without cords, batteries, or software. A men\'s steel chronograph watch close up reveals the brushed bracelet, luminous dial, and diver-ready bezel that help make an everyday stainless steel mechanical watch an adaptable choice below $1,000.'
     ],
     publishedDate: 'March 5, 2026',
     image: 'https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&q=80&w=800',
-    imageAlt: 'Close-up of a wristwatch with a detailed dial and polished case',
+    imageAlt: 'Close-up of a stainless steel automatic chronograph dive watch featuring a deep blue dial, black bezel, and steel bracelet',
+    keywords: [
+      'blue dial stainless steel automatic watch',
+      'best automatic dive watches under 1000',
+      "men's steel chronograph watch close up",
+      'everyday stainless steel mechanical watch'
+    ],
     author: 'Marcus Vance',
     readTime: '6 min read'
   },
