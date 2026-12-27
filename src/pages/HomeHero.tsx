@@ -21,7 +21,7 @@ export default function HomeHero({ setSelectedCategory }: HomeHeroProps) {
           </div>
 
           <h1 className="mb-6 max-w-2xl font-serif text-5xl font-semibold leading-[0.98] tracking-tight text-white sm:text-6xl lg:text-7xl">
-            PrestigeTime <span className="text-amber-400">Automatic Watches</span>
+            Luxury Watches <span className="text-amber-400">for Men</span>
           </h1>
 
           <p className="mb-10 max-w-lg text-left text-base font-light leading-relaxed tracking-wide text-neutral-300 sm:text-lg">
