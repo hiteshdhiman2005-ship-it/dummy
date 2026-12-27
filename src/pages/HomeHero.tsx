@@ -21,11 +21,11 @@ export default function HomeHero({ setSelectedCategory }: HomeHeroProps) {
           </div>
 
           <h1 className="mb-6 max-w-2xl font-serif text-5xl font-semibold leading-[0.98] tracking-tight text-white sm:text-6xl lg:text-7xl">
-            Luxury Watches <span className="text-amber-400">for Men</span>
+            PrestigeTime <span className="text-amber-400">Automatic Watches</span>
           </h1>
 
           <p className="mb-10 max-w-lg text-left text-base font-light leading-relaxed tracking-wide text-neutral-300 sm:text-lg">
-            Explore refined designs, dependable movements, and lasting materials. Find a luxury timepiece that suits your style and becomes part of your story.
+            Explore aerospace titanium sports watches for men, minimalist classic dress watches for men, and luxury smart watches with classic design. Every automatic timepiece is backed by a 5 year international warranty.
           </p>
 
           <div className="flex flex-col items-stretch gap-3 sm:flex-row sm:items-center">

@@ -71,19 +71,19 @@ export default function Home({ setSelectedCategory }: HomeProps) {
   const [selectedStrap, setSelectedStrap] = useState<'Cognac' | 'Gilded' | 'BlackRubber' | 'SteelLoop'>('Cognac');
   const [isConfigAdded, setIsConfigAdded] = useState(false);
 
-  // Homepage SEO targets luxury watches for men as the primary keyword.
+  // Homepage SEO targets PrestigeTime automatic watches as the primary keyword.
   useSEO({
-    title: 'Luxury Watches for Men | Premium Timepieces | PrestigeTime',
-    description: 'Shop luxury watches for men at PrestigeTime. Explore premium automatic, sports, and classic timepieces chosen for quality, precision, and timeless style.',
+    title: 'PrestigeTime Automatic Watches | Luxury Watches for Men',
+    description: 'Shop PrestigeTime automatic watches for men. Discover aerospace titanium sports watches, minimalist classic dress watches, luxury smart watches with classic design, and an automatic watch collection backed by a 5 year international warranty.',
     keywords: [
+      'PrestigeTime automatic watches',
+      'aerospace titanium sports watches for men',
+      'minimalist classic dress watches for men',
+      'luxury smart watches with classic design',
+      'automatic watches with 5 year international warranty',
       'luxury watches for men',
       'watches for men',
-      'premium watches for men',
-      'custom automatic watches',
-      'luxury brand comparison',
-      'affordable Swiss automatic watches',
-      'buy watches online store',
-      'authentic luxury watches'
+      'premium watches for men'
     ],
     schema: [
       {
@@ -92,7 +92,7 @@ export default function Home({ setSelectedCategory }: HomeProps) {
         'name': 'PrestigeTime',
         'url': typeof window !== 'undefined' ? window.location.origin : 'https://prestigetime.com',
         'image': 'https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&q=80&w=600',
-        'description': 'Shop luxury watches for men at PrestigeTime. Explore premium automatic, sports, and classic timepieces chosen for quality, precision, and timeless style.',
+        'description': 'Shop PrestigeTime automatic watches for men, including aerospace titanium sports watches, minimalist classic dress watches, luxury smart watches with classic design, and automatic watches with 5 year international warranty.',
         'priceRange': '$$$',
         'address': {
           '@type': 'PostalAddress',
@@ -181,19 +181,19 @@ export default function Home({ setSelectedCategory }: HomeProps) {
     {
       title: 'Sports Watches',
       slug: 'Sports' as const,
-      desc: 'Built for adventure, durability, and performance.',
+      desc: 'Aerospace titanium sports watches for men with durable, performance-led construction.',
       image: 'https://images.unsplash.com/photo-1542496658-e33a6d0d50f6?auto=format&fit=crop&q=80&w=600',
     },
     {
       title: 'Smart Watches',
       slug: 'Smart' as const,
-      desc: 'Modern technology combined with elegant design.',
+      desc: 'Luxury smart watches with classic design, combining modern technology and timeless style.',
       image: 'https://images.unsplash.com/photo-1508057198894-247b23fe5ade?auto=format&fit=crop&q=80&w=600',
     },
     {
       title: 'Classic Watches',
       slug: 'Classic' as const,
-      desc: 'Timeless designs that never go out of fashion.',
+      desc: 'Minimalist classic dress watches for men, designed for timeless everyday elegance.',
       image: 'https://images.unsplash.com/photo-1434056886845-dac89ffe9b56?auto=format&fit=crop&q=80&w=600',
     }
   ];
@@ -206,7 +206,7 @@ export default function Home({ setSelectedCategory }: HomeProps) {
     },
     {
       title: 'International Warranty',
-      desc: 'Sleep easy knowing your luxury timepiece is backed by a worldwide, comprehensive 5-year guarantee.',
+      desc: 'Automatic watches with 5 year international warranty coverage give you lasting confidence wherever you wear them.',
       icon: <Award className="h-6 w-6 text-amber-500" />,
     },
     {
