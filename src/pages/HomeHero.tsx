@@ -11,7 +11,7 @@ export default function HomeHero({ setSelectedCategory }: HomeHeroProps) {
 
   return (
     <section className="relative overflow-hidden border-b border-neutral-800 bg-[#111315]">
-      <div className="absolute inset-0 bg-[radial-gradient(circle_at_70%_35%,rgba(22,199,217,0.16),transparent_34%),linear-gradient(115deg,#111315_0%,#171b1d_48%,#0b0d0f_100%)]" />
+      <div className="absolute inset-0 bg-[radial-gradient(circle_at_70%_35%,rgba(0,208,180,0.16),transparent_34%),linear-gradient(115deg,#111315_0%,#111315_48%,#111315_100%)]" />
       <div className="relative mx-auto grid max-w-7xl items-center gap-8 px-4 py-10 sm:px-6 lg:min-h-[calc(100vh-138px)] lg:grid-cols-[0.9fr_1.1fr] lg:gap-16 lg:px-8 lg:py-16">
         <div className="relative z-10 max-w-xl">
           <div className="mb-6 flex items-center gap-3 text-[10px] font-semibold uppercase tracking-[0.28em] text-amber-300">

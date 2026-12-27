@@ -817,7 +817,7 @@ export default function Home({ setSelectedCategory }: HomeProps) {
       <DeferredSection minHeight="60vh">
       {() => (
       <section className="relative py-24 bg-neutral-950 text-white overflow-hidden text-center flex items-center justify-center">
-        <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(22,199,217,0.12),transparent_48%)]" />
+        <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(0,208,180,0.12),transparent_48%)]" />
         <div className="relative max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 z-10 space-y-6">
           <h2 className="font-serif text-3xl sm:text-5xl font-semibold tracking-tight text-white uppercase">
             Time Is Precious. <span className="text-amber-500">Wear It With Prestige.</span>

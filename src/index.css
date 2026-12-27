@@ -5,52 +5,57 @@
   --font-serif: "Cinzel", Georgia, Cambria, "Times New Roman", Times, serif;
   --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
 
-  /* Matte black, cyan, orange, warm white, and grey brand palette */
+  /* Matte black, teal, and warm white palette */
+  --color-white: #f5f2e9;
+  --color-black: #111315;
   --color-neutral-50: #f5f2e9;
   --color-neutral-100: #f5f2e9;
-  --color-neutral-200: #d8d8d3;
-  --color-neutral-300: #a7adb2;
-  --color-neutral-400: #a7adb2;
-  --color-neutral-450: #8e959a;
-  --color-neutral-500: #747b80;
-  --color-neutral-600: #5d6469;
-  --color-neutral-700: #42484c;
-  --color-neutral-800: #303639;
-  --color-neutral-805: #282d30;
-  --color-neutral-810: #22272a;
-  --color-neutral-850: #191d20;
+  --color-neutral-200: rgba(245, 242, 233, 0.88);
+  --color-neutral-300: rgba(245, 242, 233, 0.72);
+  --color-neutral-400: rgba(245, 242, 233, 0.62);
+  --color-neutral-450: rgba(245, 242, 233, 0.54);
+  --color-neutral-500: rgba(245, 242, 233, 0.46);
+  --color-neutral-600: rgba(245, 242, 233, 0.36);
+  --color-neutral-700: rgba(245, 242, 233, 0.25);
+  --color-neutral-800: rgba(245, 242, 233, 0.16);
+  --color-neutral-805: rgba(245, 242, 233, 0.13);
+  --color-neutral-810: rgba(245, 242, 233, 0.11);
+  --color-neutral-850: rgba(245, 242, 233, 0.08);
   --color-neutral-900: #111315;
-  --color-neutral-905: #171b1d;
-  --color-neutral-950: #0b0d0f;
+  --color-neutral-905: rgba(245, 242, 233, 0.04);
+  --color-neutral-950: #111315;
 
-  /* Existing surface utilities use the same neutral palette. */
+  /* Existing surface utilities use the same three-color palette. */
   --color-sapphire-50: #f5f2e9;
-  --color-sapphire-100: #a7adb2;
-  --color-sapphire-500: #303639;
-  --color-sapphire-600: #191d20;
+  --color-sapphire-100: rgba(245, 242, 233, 0.72);
+  --color-sapphire-500: rgba(245, 242, 233, 0.16);
+  --color-sapphire-600: rgba(245, 242, 233, 0.08);
   --color-sapphire-900: #111315;
 
-  --color-emerald-400: #16c7d9;
-  --color-emerald-500: #16c7d9;
-  --color-emerald-600: #16c7d9;
-  --color-red-400: #ff7f29;
-  --color-red-500: #ff7f29;
-  --color-red-550: #ff7f29;
-  --color-red-600: #ff7f29;
-  --color-blue-300: #16c7d9;
-  --color-blue-400: #16c7d9;
-  --color-sky-400: #16c7d9;
+  --color-emerald-400: #00d0b4;
+  --color-emerald-500: #00d0b4;
+  --color-emerald-600: #00d0b4;
+  --color-red-400: #00d0b4;
+  --color-red-500: #00d0b4;
+  --color-red-550: #00d0b4;
+  --color-red-600: #00d0b4;
+  --color-blue-300: #00d0b4;
+  --color-blue-400: #00d0b4;
+  --color-blue-500: #00d0b4;
+  --color-cyan-400: #00d0b4;
+  --color-sky-400: #00d0b4;
+  --color-slate-300: rgba(245, 242, 233, 0.72);
 
-  /* Existing amber utilities now render the cyan brand accent. */
+  /* Existing amber utilities now render the teal brand accent. */
   --color-amber-50: #f5f2e9;
   --color-amber-100: #f5f2e9;
-  --color-amber-200: #a7adb2;
-  --color-amber-300: #16c7d9;
-  --color-amber-400: #16c7d9;
-  --color-amber-500: #16c7d9;
-  --color-amber-600: #16c7d9;
-  --color-amber-700: #16c7d9;
-  --color-amber-800: #16c7d9;
+  --color-amber-200: rgba(245, 242, 233, 0.72);
+  --color-amber-300: #00d0b4;
+  --color-amber-400: #00d0b4;
+  --color-amber-500: #00d0b4;
+  --color-amber-600: #00d0b4;
+  --color-amber-700: #00d0b4;
+  --color-amber-800: #00d0b4;
   --color-amber-900: #111315;
   --color-amber-950: #111315;
 }
@@ -60,14 +65,14 @@
   color: var(--color-neutral-50) !important;
 }
 
-/* Reserve orange for primary actions and cyan for secondary brand accents. */
+/* Use teal for primary actions and secondary brand accents. */
 .bg-amber-500.hover\:bg-amber-400 {
-  background-color: #ff7f29 !important;
+  background-color: #00d0b4 !important;
   color: #111315 !important;
 }
 
 .bg-amber-500.hover\:bg-amber-400:hover {
-  background-color: #ff7f29 !important;
+  background-color: #00d0b4 !important;
 }
 
 .bg-sapphire-900 .text-white {
@@ -76,20 +81,23 @@
 
 .bg-sapphire-900 .text-neutral-300,
 .bg-sapphire-900 .text-neutral-400 {
-  color: #a0aab8 !important;
+  color: rgba(245, 242, 233, 0.72) !important;
 }
 
-/* Preserve readable text on the orange buttons and dark brand surfaces. */
+/* Preserve readable text on teal buttons and dark brand surfaces. */
 .bg-amber-500.text-neutral-950,
 .bg-amber-400.text-neutral-950,
 .bg-amber-500.hover\:bg-amber-400,
-.bg-amber-400.hover\:bg-amber-300,
+.bg-amber-400.hover\:bg-amber-300 {
+  color: #111315 !important;
+}
+
 .bg-red-500.text-white,
 .bg-sapphire-500.text-white,
 .bg-sapphire-600.text-white,
 .bg-sapphire-900.text-white,
 .bg-emerald-500.text-white {
-  color: #ffffff !important;
+  color: #f5f2e9 !important;
 }
 
 .hover\:text-white:hover {
@@ -102,7 +110,7 @@ h1, h2, h3, h4, h5, h6 {
   letter-spacing: -0.02em;
 }
 
-/* Keep cyan brand accents consistent in headings and labels. */
+/* Keep teal brand accents consistent in headings and labels. */
 h1 .text-amber-500,
 h2 .text-amber-500,
 h3 .text-amber-500,
@@ -145,19 +153,19 @@ a[class*="bg-amber-500"] {
 }
 
 .gold-shimmer-bg {
-  background: linear-gradient(90deg, #111315 20%, #16c7d9 50%, #111315 80%);
+  background: linear-gradient(90deg, #111315 20%, #00d0b4 50%, #111315 80%);
   background-size: 200% 100%;
   animation: goldShimmer 3s infinite linear;
 }
 
 .titan-card-glow {
-  box-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.3), 0 2px 8px -1px rgba(0, 0, 0, 0.2);
+  box-shadow: 0 4px 20px -2px rgba(17, 19, 21, 0.3), 0 2px 8px -1px rgba(17, 19, 21, 0.2);
   transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
   border-color: var(--color-neutral-800) !important;
 }
 
 .titan-card-glow:hover {
-  box-shadow: 0 12px 30px -4px rgba(22, 199, 217, 0.2), 0 4px 12px -2px rgba(22, 199, 217, 0.14);
+  box-shadow: 0 12px 30px -4px rgba(0, 208, 180, 0.2), 0 4px 12px -2px rgba(0, 208, 180, 0.14);
   border-color: var(--color-amber-500) !important;
   background-color: var(--color-neutral-905) !important;
 }

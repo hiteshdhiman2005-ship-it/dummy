@@ -34,14 +34,14 @@ export default function PrestigeLogo({
         {/* SVG Watch Escapement & Chronometer Dial */}
         <svg
           viewBox="0 0 100 100"
-          className="w-full h-full drop-shadow-[0_2px_8px_rgba(22,199,217,0.25)] group-hover:drop-shadow-[0_4px_16px_rgba(22,199,217,0.45)] transition-all duration-500"
+          className="w-full h-full drop-shadow-[0_2px_8px_rgba(0,208,180,0.25)] group-hover:drop-shadow-[0_4px_16px_rgba(0,208,180,0.45)] transition-all duration-500"
         >
           {/* Outer Polished Platinum Ring */}
           <circle
             cx="50"
             cy="50"
             r="46"
-            className="fill-none stroke-slate-300"
+            className="fill-none stroke-neutral-300"
             strokeWidth="3.5"
           />
 
@@ -50,7 +50,7 @@ export default function PrestigeLogo({
             cx="50"
             cy="50"
             r="42"
-            className="fill-[#111315] stroke-[#16C7D9]/50"
+            className="fill-[#111315] stroke-[#00D0B4]/50"
             strokeWidth="6"
           />
 
@@ -73,7 +73,7 @@ export default function PrestigeLogo({
               cx="50"
               cy="50"
               r="24"
-              className="fill-none stroke-[#16C7D9]/50"
+              className="fill-none stroke-[#00D0B4]/50"
               strokeWidth="2"
             />
             
@@ -91,7 +91,7 @@ export default function PrestigeLogo({
                   y1={y1}
                   x2={x2}
                   y2={y2}
-                  className="stroke-[#16C7D9]"
+                  className="stroke-[#00D0B4]"
                   strokeWidth="2.5"
                   strokeLinecap="round"
                 />
@@ -122,7 +122,7 @@ export default function PrestigeLogo({
             cx="50"
             cy="50"
             r="4.5"
-            className="fill-[#FF7F29] stroke-[#F5F2E9]"
+            className="fill-[#00D0B4] stroke-[#F5F2E9]"
             strokeWidth="1"
           />
 
@@ -160,7 +160,7 @@ export default function PrestigeLogo({
               y1="62"
               x2="50"
               y2="12"
-              className="stroke-[#FF7F29]"
+              className="stroke-[#00D0B4]"
               strokeWidth="1"
             />
             {/* Elegant balance circle on tail */}
@@ -168,7 +168,7 @@ export default function PrestigeLogo({
               cx="50"
               cy="62"
               r="2"
-              className="fill-[#FF7F29]"
+              className="fill-[#00D0B4]"
             />
           </g>
         </svg>

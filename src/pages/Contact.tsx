@@ -427,7 +427,7 @@ export default function Contact() {
         <div className="max-w-7xl mx-auto px-4">
           <div className="border border-neutral-800 rounded-xl overflow-hidden h-72 relative bg-neutral-900 flex items-center justify-center">
             {/* Visual map graphic grids */}
-            <div className="absolute inset-0 opacity-15 bg-[radial-gradient(#ffffff_1px,transparent_1px)] [background-size:16px_16px]" />
+            <div className="absolute inset-0 opacity-15 bg-[radial-gradient(#F5F2E9_1px,transparent_1px)] [background-size:16px_16px]" />
             <div className="absolute inset-0 opacity-5 bg-linear-to-r from-teal-500 to-indigo-500" />
             
             <div className="relative text-center space-y-2 z-10 p-6">
