@@ -17,21 +17,19 @@ function getOptimizedUnsplashUrl(url: string, width: number, quality = 75) {
 
 export default function Contact() {
   useSEO({
-    title: 'Contact Watch Customer Service | PrestigeTime Store',
-    description: "Need help choosing a timepiece, placing an order, or caring for your watch? The PrestigeTime team is here to assist. Contact our watch customer service for questions about product details, availability, shipping, returns, warranties, or order updates. If you are searching for a watch store near you or planning to buy watches online, we can help you find the information you need before you decide. Tell us what you are looking for and include your order number when contacting us about an existing purchase. Our team aims to provide clear responses and practical guidance for every inquiry. You can reach us by email or phone using the details on this page, or send a message through the contact form. We welcome questions from collectors, first-time buyers, and anyone exploring luxury watches. We look forward to helping you shop with confidence and enjoy your PrestigeTime experience.",
+    title: 'PrestigeTime Customer Support | Luxury Watch Contact',
+    description: "Contact PrestigeTime customer support for the New York address, luxury watch 5 year warranty claims, shipping and returns questions, and other assistance with orders or timepieces.",
     keywords: [
-      'watch store near me',
-      'buy watches online store',
-      'contact watch customer service',
-      'watchmaker concierge',
-      'prestigetime coordinates',
-      'certified watch mechanics'
+      'prestigetime customer support',
+      'prestigetime watches new york address',
+      'luxury watch 5 year warranty claim',
+      'prestigetime shipping and returns contact'
     ],
     schema: {
       '@context': 'https://schema.org',
       '@type': 'ContactPage',
-      'name': 'Contact Watch Customer Service | PrestigeTime Store',
-      'description': 'Connect directly with our boutique sales specialists, historical horology curators, or corporate customer care.',
+      'name': 'PrestigeTime Customer Support',
+      'description': 'Contact PrestigeTime for the New York address, 5 year warranty claims, shipping, returns, and product support.',
       'url': 'https://dummy-eight-inky.vercel.app/contact',
       'mainEntity': {
         '@type': 'Organization',
@@ -167,11 +165,11 @@ export default function Contact() {
         
         <div className="relative text-center z-10 max-w-4xl mx-auto px-4">
           <h1 className="font-serif text-4xl sm:text-5xl font-black tracking-wide text-white mb-3">
-            CONTACT <span className="text-amber-500">US</span>
+            PRESTIGETIME <span className="text-amber-500">CUSTOMER SUPPORT</span>
           </h1>
           <div className="h-0.5 w-16 bg-amber-500 mx-auto rounded" />
           <p className="mt-4 text-neutral-400 text-sm sm:text-base font-light tracking-wide uppercase">
-            We would love to hear from you
+            New York address, warranty claims, shipping, and returns
           </p>
         </div>
       </section>
@@ -192,7 +190,7 @@ export default function Contact() {
               </h2>
               <div className="h-0.5 w-16 bg-amber-500 rounded" />
               <p className="text-neutral-300 text-sm font-light leading-relaxed">
-                Connect directly with our boutique sales specialists, historical horology curators, or corporate customer care. If you are searching for a premium watch store in your area or want to securely buy watches online, you can easily contact our customer service team using our direct lines or the secure contact form below.
+                Contact PrestigeTime customer support for the watches New York address, a luxury watch 5 year warranty claim, or PrestigeTime shipping and returns contact. Our team provides direct assistance by phone, email, or the secure form below.
               </p>
             </div>
 
