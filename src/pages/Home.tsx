@@ -1,9 +1,8 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { Shield, Sparkles, Award, Truck, ShieldCheck, Star, ArrowRight, Gem, Settings, Sliders, Check, ChevronDown, BookOpen, HelpCircle } from 'lucide-react';
-import { Link, useNavigate } from 'react-router-dom';
+import { useNavigate } from 'react-router-dom';
 import { useSEO } from '../hooks/useSEO';
 import { REVIEWS } from '../reviews';
-import { BLOG_POSTS } from '../data';
 import { prefetchRoute } from '../routeLoaders';
 import HomeHero from './HomeHero';
 
@@ -75,19 +74,15 @@ export default function Home({ setSelectedCategory }: HomeProps) {
   // Homepage SEO targets luxury watches for men as the primary keyword.
   useSEO({
     title: 'Luxury Watches for Men | Premium Timepieces | PrestigeTime',
-    description: 'Shop luxury watches for men at PrestigeTime. Explore classic gold dress watches, minimalist luxury wristwatches, blue dial stainless steel automatic watches, and automatic dive watches under 1000.',
+    description: 'Shop luxury watches for men at PrestigeTime. Discover aerospace titanium sports watches, minimalist classic dress watches, luxury smart watches with classic design, and automatic watches with a 5 year international warranty.',
     keywords: [
       'luxury watches for men',
       'watches for men',
       'premium watches for men',
-      'classic gold dress watch for men',
-      'minimalist luxury wristwatch with white shirt',
-      "timeless men's dress watch style",
-      'vintage gold watch history',
-      'blue dial stainless steel automatic watch',
-      'best automatic dive watches under 1000',
-      "men's steel chronograph watch close up",
-      'everyday stainless steel mechanical watch'
+      'aerospace titanium sports watches for men',
+      'minimalist classic dress watches for men',
+      'luxury smart watches with classic design',
+      'automatic watches with 5 year international warranty'
     ],
     schema: [
       {
@@ -290,61 +285,6 @@ export default function Home({ setSelectedCategory }: HomeProps) {
                   </div>
                 </div>
               </div>
-            ))}
-          </div>
-        </div>
-      </section>
-      )}
-      </DeferredSection>
-
-      {/* Featured Horology Articles */}
-      <DeferredSection minHeight="60vh">
-      {() => (
-      <section className="border-b border-neutral-800 bg-neutral-950 py-20">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="mx-auto mb-12 max-w-3xl text-center">
-            <span className="mb-2 block font-mono text-[10px] font-semibold uppercase tracking-[0.24em] text-amber-500">
-              PrestigeTime Journal
-            </span>
-            <h2 className="mb-4 font-serif text-3xl font-semibold tracking-wide text-white sm:text-4xl">
-              Watch History, Style & Automatic Buying Guides
-            </h2>
-            <div className="mx-auto h-0.5 w-16 rounded bg-amber-500" />
-          </div>
-
-          <div className="grid grid-cols-1 gap-8 md:grid-cols-2">
-            {BLOG_POSTS.filter((post) =>
-              ['history-of-luxury-watches', 'automatic-vs-quartz-watches-under-1000'].includes(post.slug)
-            ).map((post) => (
-              <Link
-                key={post.id}
-                to={`/blog/${post.slug}`}
-                className="group overflow-hidden rounded-xl border border-neutral-800 bg-neutral-900 transition-all duration-300 hover:-translate-y-1 hover:border-amber-500/30"
-              >
-                <div className="relative aspect-[16/10] overflow-hidden">
-                  <img
-                    src={getOptimizedUnsplashUrl(post.image, 1000)}
-                    alt={post.imageAlt}
-                    loading="lazy"
-                    decoding="async"
-                    className="h-full w-full object-cover brightness-[0.75] transition-transform duration-700 group-hover:scale-105"
-                    referrerPolicy="no-referrer"
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-neutral-950/85 to-transparent" />
-                </div>
-                <div className="p-6">
-                  <h3 className="font-serif text-xl font-bold text-white transition-colors group-hover:text-amber-400">
-                    {post.title}
-                  </h3>
-                  <p className="mt-3 line-clamp-3 text-sm leading-relaxed text-neutral-400">
-                    {post.summary}
-                  </p>
-                  <span className="mt-5 inline-flex items-center gap-2 text-[11px] font-bold uppercase tracking-[0.18em] text-amber-400">
-                    Read Article
-                    <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-1" />
-                  </span>
-                </div>
-              </Link>
             ))}
           </div>
         </div>
