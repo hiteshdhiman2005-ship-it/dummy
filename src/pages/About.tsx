@@ -15,16 +15,21 @@ function getOptimizedUnsplashUrl(url: string, width: number, quality = 75) {
 
 export default function About() {
   useSEO({
-    title: 'Authentic Luxury Watches & Heritage Watch Brand | About PrestigeTime',
-    description: 'Read about our watch store and our long legacy as a classic heritage watch brand offering certified authentic luxury watches directly to collectors.',
+    title: 'About PrestigeTime Watchmakers | Luxury Watch Store',
+    description: 'About PrestigeTime watchmakers, an independent automatic watch brand offering precision calibrated timepiece craftsmanship and a luxury watch store with international warranty.',
     keywords: [
-      'authentic luxury watches',
-      'heritage watch brand',
-      'about our watch store',
-      'prestigetime legacy',
-      'watch certification',
-      'original serial validation'
+      'about prestigetime watchmakers',
+      'independent automatic watch brands',
+      'precision calibrated timepiece craftsmanship',
+      'luxury watch store with international warranty'
     ],
+    schema: {
+      '@context': 'https://schema.org',
+      '@type': 'AboutPage',
+      name: 'About PrestigeTime Watchmakers',
+      description: 'Learn about PrestigeTime watchmakers, independent automatic watch brands, precision calibrated timepiece craftsmanship, and the PrestigeTime luxury watch store with international warranty.',
+      url: typeof window !== 'undefined' ? `${window.location.origin}/about` : 'https://prestigetime.com/about'
+    }
   });
 
   const missionPoints = [
@@ -79,11 +84,11 @@ export default function About() {
         
         <div className="relative text-center z-10 max-w-4xl mx-auto px-4">
           <h1 className="font-serif text-4xl sm:text-5xl font-black tracking-wide text-white mb-3">
-            ABOUT <span className="text-amber-500">PRESTIGETIME</span>
+            ABOUT <span className="text-amber-500">PRESTIGETIME WATCHMAKERS</span>
           </h1>
           <div className="h-0.5 w-16 bg-amber-500 mx-auto rounded" />
           <p className="mt-4 text-neutral-400 text-sm sm:text-base font-light tracking-wide uppercase">
-            Precision, integrity, and timeless luxury watchmaking
+            Independent automatic watch brands, precision craftsmanship, and international warranty
           </p>
         </div>
       </section>
@@ -105,13 +110,13 @@ export default function About() {
               
               <div className="space-y-4 text-neutral-300 text-sm sm:text-base font-light leading-relaxed">
                 <p>
-                  To learn more <span className="text-white font-medium">about our watch store</span>, one must understand our long-standing dedication to precision. PrestigeTime was founded with a simple mission: to provide certified <span className="text-white font-medium">authentic luxury watches</span> that seamlessly combine classic style, micro-mechanical engineering, and ultimate reliability.
+                  About PrestigeTime watchmakers means learning about a team committed to <span className="text-white font-medium">precision calibrated timepiece craftsmanship</span>. PrestigeTime selects and develops certified timepieces that combine classic style, micro-mechanical engineering, and lasting reliability.
                 </p>
                 <p>
-                  Over the years, our house has grown from a specialized workshop into a highly respected <span className="text-white font-medium">heritage watch brand</span>, serving watch enthusiasts, professional collectors, and modern style curators who appreciate the finest calibers.
+                  As an experienced name among <span className="text-white font-medium">independent automatic watch brands</span>, we serve collectors and modern style curators who value carefully finished mechanical calibers and distinctive design.
                 </p>
                 <p>
-                  Our carefully selected catalog spans a diverse array of masterfully finished timepieces, from high-complication mechanical pieces to modern, resilient sport watches.
+                  Our <span className="text-white font-medium">luxury watch store with international warranty</span> offers an expertly selected catalog spanning high-complication mechanical pieces and modern, resilient sport watches.
                 </p>
               </div>
             </div>
