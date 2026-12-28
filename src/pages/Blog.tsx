@@ -1,4 +1,3 @@
-import { motion } from 'motion/react';
 import { Calendar, User, Clock, ArrowRight, BookOpen } from 'lucide-react';
 import { Link, Navigate, useLocation, useParams } from 'react-router-dom';
 import { BlogPost } from '../types';
@@ -92,11 +91,8 @@ export default function Blog() {
       <section className="mx-auto max-w-7xl px-4 pb-16 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
           {BLOG_POSTS.map((item, idx) => (
-            <motion.div
+            <div
               key={item.id}
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.35, delay: Math.min(idx, 3) * 0.02 }}
               className="group relative flex h-full flex-col justify-between overflow-hidden rounded-2xl border border-neutral-800/80 bg-neutral-950 shadow-[0_18px_50px_rgba(0,0,0,0.3)] transition-all duration-300 hover:-translate-y-1 hover:border-amber-500/30 hover:shadow-[0_25px_80px_rgba(0,208,180,0.12)]"
             >
               <Link
@@ -107,8 +103,8 @@ export default function Blog() {
                 <div>
                   <div className="relative aspect-[16/10] overflow-hidden border-b border-neutral-800 bg-neutral-900">
                     <img
-                      src={getOptimizedUnsplashUrl(item.image, idx === 0 ? 1200 : 800, idx === 0 ? 90 : 85)}
-                      srcSet={`${getOptimizedUnsplashUrl(item.image, idx === 0 ? 480 : 360, idx === 0 ? 90 : 85)} ${idx === 0 ? 480 : 360}w, ${getOptimizedUnsplashUrl(item.image, idx === 0 ? 800 : 600, idx === 0 ? 90 : 85)} ${idx === 0 ? 800 : 600}w, ${getOptimizedUnsplashUrl(item.image, idx === 0 ? 1200 : 800, idx === 0 ? 90 : 85)} ${idx === 0 ? 1200 : 800}w`}
+                      src={getOptimizedUnsplashUrl(item.image, idx === 0 ? 1200 : 800, 80)}
+                      srcSet={`${getOptimizedUnsplashUrl(item.image, idx === 0 ? 480 : 360, 80)} ${idx === 0 ? 480 : 360}w, ${getOptimizedUnsplashUrl(item.image, idx === 0 ? 800 : 600, 80)} ${idx === 0 ? 800 : 600}w, ${getOptimizedUnsplashUrl(item.image, idx === 0 ? 1200 : 800, 80)} ${idx === 0 ? 1200 : 800}w`}
                       sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
                       loading={idx === 0 ? 'eager' : 'lazy'}
                       fetchPriority={idx === 0 ? 'high' : undefined}
@@ -157,7 +153,7 @@ export default function Blog() {
                   </span>
                 </div>
               </Link>
-            </motion.div>
+            </div>
           ))}
         </div>
       </section>
@@ -166,7 +162,7 @@ export default function Blog() {
 }
 
 function BlogArticle({ post, canonical }: { post: BlogPost; canonical: string }) {
-  const image = getOptimizedUnsplashUrl(post.image, 1400, 90);
+  const image = getOptimizedUnsplashUrl(post.image, 1280, 85);
 
   return (
     <article className="min-h-screen bg-neutral-900 font-sans text-neutral-100">
@@ -182,13 +178,13 @@ function BlogArticle({ post, canonical }: { post: BlogPost; canonical: string })
       <header className="relative mx-auto flex min-h-[360px] max-w-7xl items-end overflow-hidden border-b border-neutral-800 sm:min-h-[480px]">
         <img
           src={image}
-          srcSet={`${getOptimizedUnsplashUrl(post.image, 600, 85)} 600w, ${getOptimizedUnsplashUrl(post.image, 1000, 90)} 1000w, ${image} 1400w`}
+          srcSet={`${getOptimizedUnsplashUrl(post.image, 600, 80)} 600w, ${getOptimizedUnsplashUrl(post.image, 960, 85)} 960w, ${image} 1280w`}
           sizes="(max-width: 640px) 100vw, 1280px"
           loading="eager"
           fetchPriority="high"
           decoding="async"
-          width={1400}
-          height={900}
+          width={1280}
+          height={823}
           alt={post.imageAlt}
           className="absolute inset-0 h-full w-full object-cover brightness-[0.55]"
           referrerPolicy="no-referrer"
