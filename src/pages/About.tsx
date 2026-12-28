@@ -67,19 +67,10 @@ export default function About() {
       
       {/* Page Header banner */}
       <section className="relative py-20 bg-neutral-950 border-b border-neutral-800 flex items-center justify-center overflow-hidden">
-        <div className="absolute inset-0 opacity-10">
-          <img
-            src={getOptimizedUnsplashUrl("https://images.unsplash.com/photo-1434056886845-dac89ffe9b56", 1200, 75)}
-            srcSet={`${getOptimizedUnsplashUrl("https://images.unsplash.com/photo-1434056886845-dac89ffe9b56", 640, 70)} 640w,
-                    ${getOptimizedUnsplashUrl("https://images.unsplash.com/photo-1434056886845-dac89ffe9b56", 1200, 75)} 1200w`}
-            sizes="100vw"
-            fetchPriority="high"
-            decoding="async"
-            alt="Watchmaker background"
-            className="w-full h-full object-cover object-center scale-105 filter blur-xs"
-            referrerPolicy="no-referrer"
-          />
-        </div>
+        <div
+          aria-hidden="true"
+          className="absolute inset-0 bg-[radial-gradient(ellipse_at_top,rgba(0,208,180,0.12),transparent_58%)]"
+        />
         <div className="absolute inset-0 bg-linear-to-t from-neutral-950 via-neutral-950/80 to-neutral-950" />
         
         <div className="relative text-center z-10 max-w-4xl mx-auto px-4">
@@ -128,7 +119,8 @@ export default function About() {
                 srcSet={`${getOptimizedUnsplashUrl("https://images.unsplash.com/photo-1523170335258-f5ed11844a49", 400, 70)} 400w,
                         ${getOptimizedUnsplashUrl("https://images.unsplash.com/photo-1523170335258-f5ed11844a49", 800, 75)} 800w`}
                 sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 450px"
-                loading="lazy"
+                loading="eager"
+                fetchPriority="high"
                 decoding="async"
                 alt="Finely finished chronograph watch closeup"
                 className="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105 filter brightness-[0.6] grayscale"
