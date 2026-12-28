@@ -48,19 +48,10 @@ export default function Wishlist({
       
       {/* Header section */}
       <section className="relative py-20 bg-neutral-950 border-b border-neutral-800 flex items-center justify-center overflow-hidden">
-        <div className="absolute inset-0 opacity-10">
-          <img
-            src={getOptimizedUnsplashUrl("https://images.unsplash.com/photo-1490367532201-b9bc1dc483f6", 1200, 75)}
-            srcSet={`${getOptimizedUnsplashUrl("https://images.unsplash.com/photo-1490367532201-b9bc1dc483f6", 640, 70)} 640w,
-                    ${getOptimizedUnsplashUrl("https://images.unsplash.com/photo-1490367532201-b9bc1dc483f6", 1200, 75)} 1200w`}
-            sizes="100vw"
-            fetchPriority="high"
-            decoding="async"
-            alt="Watch gears backdrop"
-            className="w-full h-full object-cover object-center scale-105 filter blur-xs"
-            referrerPolicy="no-referrer"
-          />
-        </div>
+        <div
+          aria-hidden="true"
+          className="absolute inset-0 bg-[radial-gradient(ellipse_at_top,rgba(0,208,180,0.12),transparent_58%)]"
+        />
         <div className="absolute inset-0 bg-linear-to-t from-neutral-950 via-neutral-950/80 to-neutral-950" />
         
         <div className="relative text-center z-10 max-w-4xl mx-auto px-4">
@@ -82,8 +73,6 @@ export default function Wishlist({
             <motion.div
               layout
               key="wishlist-grid-container"
-              initial={{ opacity: 0 }}
-              animate={{ opacity: 1 }}
               exit={{ opacity: 0 }}
               className="space-y-8"
             >
@@ -112,10 +101,7 @@ export default function Wishlist({
                   <motion.div
                     key={p.id}
                     layout
-                    initial={{ opacity: 0, scale: 0.95 }}
-                    animate={{ opacity: 1, scale: 1 }}
                     exit={{ opacity: 0, scale: 0.95 }}
-                    transition={{ duration: 0.3 }}
                     className="group bg-neutral-950 border border-neutral-800/80 rounded-xl overflow-hidden watch-card-glow flex flex-col h-full relative"
                   >
                     {/* Delete/Heart Action in Top Right corner */}
@@ -135,8 +121,11 @@ export default function Wishlist({
                         src={getOptimizedUnsplashUrl(p.image, 500)}
                         srcSet={`${getOptimizedUnsplashUrl(p.image, 380)} 380w, ${getOptimizedUnsplashUrl(p.image, 600)} 600w`}
                         sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
-                        loading="lazy"
+                        loading={idx === 0 ? 'eager' : 'lazy'}
+                        fetchPriority={idx === 0 ? 'high' : undefined}
                         decoding="async"
+                        width={500}
+                        height={500}
                         alt={p.name}
                         className="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105 filter brightness-[0.9] group-hover:brightness-100"
                         referrerPolicy="no-referrer"
