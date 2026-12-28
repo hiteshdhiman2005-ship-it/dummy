@@ -59,7 +59,7 @@ export default function Blog() {
     return <BlogArticle post={post} canonical={canonical} />;
   }
 
-  const title = 'Luxury Watch Blog & Horology Guides | PrestigeTime';
+  const title = "PrestigeTime's Luxury Watch Blog | Horology Guides";
   const description =
     'Explore the PrestigeTime luxury watch blog for horology guides, watch history, buying advice, style trends, and practical timepiece care.';
 

@@ -15,8 +15,8 @@ function getOptimizedUnsplashUrl(url: string, width: number, quality = 75) {
 
 export default function About() {
   useSEO({
-    title: 'About PrestigeTime Watchmakers | Luxury Watch Store',
-    description: 'About PrestigeTime watchmakers, an independent automatic watch brand offering precision calibrated timepiece craftsmanship and a luxury watch store with international warranty.',
+    title: 'About PrestigeTime Watchmakers | Independent Brands',
+    description: 'Learn about PrestigeTime watchmakers and independent automatic watch brands: precision calibrated timepiece craftsmanship at our luxury watch store with international warranty.',
     keywords: [
       'about prestigetime watchmakers',
       'independent automatic watch brands',

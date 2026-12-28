@@ -32,8 +32,8 @@ export default function Wishlist({
   const [selectedProduct, setSelectedProduct] = useState<Product | null>(null);
 
   useSEO({
-    title: 'My Handpicked Wishlist Collection | PrestigeTime',
-    description: 'Access and manage your privately saved catalog of elite PrestigeTime Swiss watch choices and rare luxury timepiece calibers.',
+    title: 'Watch Wishlist | Saved Timepieces | PrestigeTime',
+    description: 'Use your watch wishlist to save luxury watches and manage PrestigeTime saved items. Plan a richer timepiece collection here.',
     keywords: [
       'saved luxury watches',
       'watch wishlist',

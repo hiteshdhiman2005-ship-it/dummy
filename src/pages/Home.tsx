@@ -74,7 +74,7 @@ export default function Home({ setSelectedCategory }: HomeProps) {
   // Homepage SEO targets automatic watches for men as the primary keyword.
   useSEO({
     title: 'Automatic Watches for Men | Luxury Timepieces | PrestigeTime',
-    description: 'Shop automatic watches for men. Explore aerospace titanium sports watches, minimalist classic dress watches, and luxury smart watches with 5 year warranty coverage.',
+    description: 'Shop automatic watches for men, with aerospace titanium sports watches, minimalist classic dress watches, luxury smart watches with a 5 year international warranty.',
     keywords: [
       'automatic watches for men',
       'aerospace titanium sports watches',

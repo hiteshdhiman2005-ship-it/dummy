@@ -6,8 +6,8 @@ import { prefetchRoute } from '../routeLoaders';
 
 export default function Sitemap() {
   useSEO({
-    title: 'Site Map & Directory | PrestigeTime',
-    description: 'Explore the complete directory of PrestigeTime. Navigate through our collections, brand heritage, and expert horological guides.',
+    title: 'Site Index | PrestigeTime Directory',
+    description: 'Explore the complete PrestigeTime site map and website index for our luxury watch directory, brand history, and horology guides.',
     keywords: [
       'sitemap',
       'website directory',
