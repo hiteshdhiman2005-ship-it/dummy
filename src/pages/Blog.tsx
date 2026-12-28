@@ -59,22 +59,32 @@ export default function Blog() {
     return <BlogArticle post={post} canonical={canonical} />;
   }
 
-  const title = "PrestigeTime's Luxury Watch Blog | Horology Guides";
+  const title = 'Automatic Watch Care and Curation Tips: Watch Blog';
   const description =
-    'Explore the PrestigeTime luxury watch blog for horology guides, watch history, buying advice, style trends, and practical timepiece care.';
+    'Find automatic watch care and curation tips, watch maintenance advice, buying guidance, and practical ideas for building your collection.';
 
   return (
     <div id="blog-page-container" className="min-h-screen bg-neutral-900 font-sans text-neutral-100">
-      <BlogMetadata title={title} description={description} canonical={canonical} />
+      <BlogMetadata
+        title={title}
+        description={description}
+        canonical={canonical}
+        keywords={[
+          'automatic watch care and curation tips',
+          'watch maintenance advice',
+          'buying guidance',
+          'timepiece collection'
+        ]}
+      />
 
       <section className="mx-auto max-w-7xl px-4 pb-8 pt-16 sm:px-6 lg:px-8">
         <div className="mb-12 text-center">
           <h1 className="mb-3 font-serif text-4xl font-black tracking-wide text-white sm:text-5xl">
-            Latest Luxury Watch Articles &amp; Horology Guides
+            Automatic Watch Care and Curation Tips
           </h1>
           <div className="mx-auto h-0.5 w-16 rounded bg-amber-500" />
           <p className="mt-4 text-sm font-light uppercase tracking-wide text-neutral-400 sm:text-base">
-            Stories of horology, curation advice, and maintenance tips
+            Practical maintenance, collecting, and buying guidance for watch enthusiasts
           </p>
         </div>
       </section>
