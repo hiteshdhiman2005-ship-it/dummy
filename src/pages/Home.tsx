@@ -71,11 +71,12 @@ export default function Home({ setSelectedCategory }: HomeProps) {
   const [selectedStrap, setSelectedStrap] = useState<'Cognac' | 'Gilded' | 'BlackRubber' | 'SteelLoop'>('Cognac');
   const [isConfigAdded, setIsConfigAdded] = useState(false);
 
-  // Homepage SEO targets luxury watches for men as the primary keyword.
+  // Homepage SEO targets automatic watches for men as the primary keyword.
   useSEO({
-    title: 'Luxury Watches for Men | Premium Timepieces | PrestigeTime',
-    description: 'Shop luxury watches for men at PrestigeTime. Discover aerospace titanium sports watches, minimalist classic dress watches, luxury smart watches with classic design, and automatic watches with a 5 year international warranty.',
+    title: 'Automatic Watches for Men | Premium Timepieces | PrestigeTime',
+    description: 'Shop automatic watches for men at PrestigeTime. Discover aerospace titanium sports watches, minimalist classic dress watches, luxury smart watches with classic design, and automatic timepieces with a 5 year international warranty.',
     keywords: [
+      'automatic watches for men',
       'luxury watches for men',
       'watches for men',
       'premium watches for men',
@@ -91,7 +92,7 @@ export default function Home({ setSelectedCategory }: HomeProps) {
         'name': 'PrestigeTime',
         'url': typeof window !== 'undefined' ? window.location.origin : 'https://prestigetime.com',
         'image': 'https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&q=80&w=600',
-        'description': 'Shop luxury watches for men at PrestigeTime, including aerospace titanium sports watches, minimalist classic dress watches, luxury smart watches with classic design, and automatic watches with 5 year international warranty.',
+        'description': 'Shop automatic watches for men at PrestigeTime, including aerospace titanium sports watches, minimalist classic dress watches, luxury smart watches with classic design, and automatic timepieces with 5 year international warranty.',
         'priceRange': '$$$',
         'address': {
           '@type': 'PostalAddress',
@@ -108,10 +109,10 @@ export default function Home({ setSelectedCategory }: HomeProps) {
         'mainEntity': [
           {
             '@type': 'Question',
-            'name': 'How do I choose luxury watches for men?',
+            'name': 'How do I choose automatic watches for men?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Choose luxury watches for men by considering the movement, case and strap materials, water resistance, comfort, and the occasions you plan to wear the watch. PrestigeTime offers automatic, sports, and classic styles with product specifications to help you compare each timepiece.'
+              'text': 'Choose automatic watches for men by considering the movement, case and strap materials, water resistance, comfort, and the occasions you plan to wear the watch. PrestigeTime offers automatic, sports, and classic styles with product specifications to help you compare each timepiece.'
             }
           },
           {
@@ -723,10 +724,10 @@ export default function Home({ setSelectedCategory }: HomeProps) {
           <div className="space-y-4">
             {[
               {
-                question: "How do I choose luxury watches for men?",
+                question: "How do I choose automatic watches for men?",
                 answer: "Compare the movement, case and strap materials, water resistance, comfort, and the occasions you plan to wear the watch. PrestigeTime offers automatic, sports, and classic styles with product specifications to help you compare each timepiece.",
                 tag: "Luxury Watch Buying Guide",
-                keywords: ["luxury watches for men", "premium watches for men", "men's watch buying guide"]
+                keywords: ["automatic watches for men", "luxury watches for men", "men's watch buying guide"]
               },
               {
                 question: "What makes independent watchmaking brands and custom automatic watches stand out for collectors?",
