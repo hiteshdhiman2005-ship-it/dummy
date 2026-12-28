@@ -47,7 +47,7 @@ export const PRODUCTS: Product[] = [
     price: 349,
     description: 'Modern smartwatch with fitness tracking, notifications, and long battery life.',
     category: 'Smart',
-    image: 'https://images.unsplash.com/photo-1508057198894-247b23fe5ade?auto=format&fit=crop&q=80&w=800',
+    image: 'https://images.unsplash.com/photo-1510017803434-a899398421b3?auto=format&fit=crop&q=80&w=800',
     features: [
       '1.4-inch high-resolution Always-On AMOLED bezel-less touchscreen',
       'Continuous heart rate, Blood Oxygen (SpO2), and sleep tracker sensors',
