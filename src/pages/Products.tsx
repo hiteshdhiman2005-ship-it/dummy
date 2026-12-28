@@ -36,11 +36,11 @@ export default function Products({
     title: "Men's Luxury Watch Collections Online | PrestigeTime",
     description: "Shop men's luxury watch collections online: aerospace titanium sports watches for men, minimalist classic dress watches for men, luxury smart watches with classic design, and automatic watches with 5 year international warranty.",
     keywords: [
-      "men's luxury watch collections online",
-      'aerospace titanium sports watches for men',
-      'minimalist classic dress watches for men',
-      'luxury smart watches with classic design',
-      'automatic watches with 5 year international warranty'
+      "men's luxury watch collections",
+      'aerospace titanium sports watches',
+      'minimalist classic dress watches',
+      'luxury smart watches',
+      '5 year international warranty'
     ],
     schema: {
       '@context': 'https://schema.org',
