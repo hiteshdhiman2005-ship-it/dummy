@@ -1,4 +1,4 @@
-import { useState, useEffect } from 'react';
+import { useMemo, useState } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
 import { SlidersHorizontal, Eye, ShoppingCart, Check, Info, ShieldAlert, Award, Compass, Zap, Heart } from 'lucide-react';
 import { useSEO } from '../hooks/useSEO';
@@ -51,9 +51,30 @@ export default function Products({
     }
   });
 
-  const [sortedProducts, setSortedProducts] = useState<Product[]>(PRODUCTS);
   const [sortBy, setSortBy] = useState<string>('featured');
   const [selectedProduct, setSelectedProduct] = useState<Product | null>(null);
+
+  const sortedProducts = useMemo(() => {
+    let result = PRODUCTS.filter((product) => (
+      selectedCategory === 'All' || product.category === selectedCategory
+    ));
+
+    if (sortBy === 'price-asc') {
+      result.sort((a, b) => a.price - b.price);
+    } else if (sortBy === 'price-desc') {
+      result.sort((a, b) => b.price - a.price);
+    } else if (sortBy === 'name-asc') {
+      result.sort((a, b) => a.name.localeCompare(b.name));
+    } else {
+      result.sort((a, b) => {
+        if (a.featured && !b.featured) return -1;
+        if (!a.featured && b.featured) return 1;
+        return 0;
+      });
+    }
+
+    return result;
+  }, [selectedCategory, sortBy]);
 
   const categories: ('All' | 'Luxury' | 'Sports' | 'Smart' | 'Classic')[] = [
     'All',
@@ -79,51 +100,15 @@ export default function Products({
     { title: '5 Year International Warranty', desc: 'Automatic watches with 5 year international warranty coverage are backed by our global, transferable warranty package.' }
   ];
 
-  // Filter and sort side effects
-  useEffect(() => {
-    let result = [...PRODUCTS];
-
-    // Filter
-    if (selectedCategory !== 'All') {
-      result = result.filter((p) => p.category === selectedCategory);
-    }
-
-    // Sort
-    if (sortBy === 'price-asc') {
-      result.sort((a, b) => a.price - b.price);
-    } else if (sortBy === 'price-desc') {
-      result.sort((a, b) => b.price - a.price);
-    } else if (sortBy === 'name-asc') {
-      result.sort((a, b) => a.name.localeCompare(b.name));
-    } else {
-      // "featured" sort (defaults to true values first)
-      result.sort((a, b) => {
-        if (a.featured && !b.featured) return -1;
-        if (!a.featured && b.featured) return 1;
-        return 0;
-      });
-    }
-
-    setSortedProducts(result);
-  }, [selectedCategory, sortBy]);
-
   return (
     <div id="products-page-container" className="bg-neutral-900 text-neutral-100 font-sans min-h-screen">
       
       {/* Page Header banner */}
       <section className="relative py-20 bg-neutral-950 border-b border-neutral-800 flex items-center justify-center overflow-hidden">
-        <div className="absolute inset-0 opacity-10">
-          <img
-            src="https://images.unsplash.com/photo-1508057198894-247b23fe5ade?auto=format&fit=crop&q=75&w=1200"
-            srcSet="https://images.unsplash.com/photo-1508057198894-247b23fe5ade?auto=format&fit=crop&q=70&w=640 640w,
-                    https://images.unsplash.com/photo-1508057198894-247b23fe5ade?auto=format&fit=crop&q=75&w=1200 1200w"
-            sizes="100vw"
-            fetchPriority="high"
-            alt="Macro watch dial mechanics background"
-            className="w-full h-full object-cover object-center scale-105 filter blur-xs"
-            referrerPolicy="no-referrer"
-          />
-        </div>
+        <div
+          aria-hidden="true"
+          className="absolute inset-0 bg-[radial-gradient(ellipse_at_top,rgba(0,208,180,0.12),transparent_58%)]"
+        />
         <div className="absolute inset-0 bg-linear-to-t from-neutral-950 via-neutral-950/80 to-neutral-950" />
         
         <div className="relative text-center z-10 max-w-4xl mx-auto px-4">
@@ -192,11 +177,8 @@ export default function Products({
             {sortedProducts.map((p, idx) => {
               const isWishlisted = wishlist.includes(p.id);
               return (
-                <motion.div
+                <div
                   key={p.id}
-                  initial={{ opacity: 0, y: 25 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  transition={{ duration: 0.35, delay: Math.min(idx, 3) * 0.02 }}
                   className="group bg-neutral-950 border border-neutral-800/80 rounded-xl overflow-hidden watch-card-glow flex flex-col h-full select-none"
                 >
                   {/* Watch Card Image Wrapper */}
@@ -205,8 +187,11 @@ export default function Products({
                       src={getOptimizedUnsplashUrl(p.image, 500)}
                       srcSet={`${getOptimizedUnsplashUrl(p.image, 380)} 380w, ${getOptimizedUnsplashUrl(p.image, 600)} 600w`}
                       sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
-                      loading="lazy"
+                      loading={idx === 0 ? 'eager' : 'lazy'}
+                      fetchPriority={idx === 0 ? 'high' : undefined}
                       decoding="async"
+                      width={500}
+                      height={500}
                       alt={p.name}
                       className="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105 filter brightness-[0.9] group-hover:brightness-100"
                       referrerPolicy="no-referrer"
@@ -297,7 +282,7 @@ export default function Products({
                     </div>
                   </div>
 
-              </motion.div>
+              </div>
             ); })}
           </div>
         ) : (

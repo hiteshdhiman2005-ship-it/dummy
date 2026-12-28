@@ -134,7 +134,11 @@ export default function App() {
             location.pathname === '/' ? (
               <HomeHero setSelectedCategory={setSelectedCategory} />
             ) : (
-              <div className="flex min-h-[60vh] items-center justify-center" aria-busy="true" aria-live="polite">
+              <div
+                className={`flex ${location.pathname === '/products' ? 'min-h-screen' : 'min-h-[60vh]'} items-center justify-center`}
+                aria-busy="true"
+                aria-live="polite"
+              >
                 <div className="flex items-center gap-3 text-sm text-neutral-300">
                   <span className="h-5 w-5 animate-spin rounded-full border-2 border-neutral-600 border-t-amber-400" />
                   Loading page...
