@@ -173,27 +173,27 @@ export default function Home({ setSelectedCategory }: HomeProps) {
 
   const categories = [
     {
-      title: 'Luxury Timepieces',
+      title: "Men's Luxury Watch Collections Online",
       slug: 'Luxury' as const,
-      desc: 'Premium designs crafted for collectors and professionals.',
+      desc: "Shop men's luxury watch collections online, designed for professionals and collectors.",
       image: 'https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&q=80&w=600',
     },
     {
-      title: 'Sports Timepieces',
+      title: 'Aerospace Titanium Sports Watches for Men',
       slug: 'Sports' as const,
-      desc: 'Durable, performance-led watches for active lifestyles.',
+      desc: 'Aerospace titanium sports watches for men with durable, performance-led construction.',
       image: 'https://images.unsplash.com/photo-1542496658-e33a6d0d50f6?auto=format&fit=crop&q=80&w=600',
     },
     {
-      title: 'Smart Timepieces',
+      title: 'Luxury Smart Watches with Classic Design',
       slug: 'Smart' as const,
-      desc: 'Modern features paired with timeless design.',
+      desc: 'Luxury smart watches with classic design, combining modern technology and timeless style.',
       image: 'https://images.unsplash.com/photo-1508057198894-247b23fe5ade?auto=format&fit=crop&q=80&w=600',
     },
     {
-      title: 'Classic Timepieces',
+      title: 'Minimalist Classic Dress Watches for Men',
       slug: 'Classic' as const,
-      desc: 'Elegant, minimalist designs for everyday wear.',
+      desc: 'Minimalist classic dress watches for men, designed for timeless everyday elegance.',
       image: 'https://images.unsplash.com/photo-1434056886845-dac89ffe9b56?auto=format&fit=crop&q=80&w=600',
     }
   ];
@@ -247,7 +247,7 @@ export default function Home({ setSelectedCategory }: HomeProps) {
             </h2>
             <div className="h-1 w-20 bg-amber-500 mx-auto rounded mb-4" />
             <p className="text-neutral-400 text-sm sm:text-base">
-              Explore our curated lines for collectors, active lifestyles, modern convenience, and traditional style.
+              Shop men's luxury watch collections online, including aerospace titanium sports watches for men, minimalist classic dress watches for men, luxury smart watches with classic design, and automatic watches with 5 year international warranty.
             </p>
           </div>
 
