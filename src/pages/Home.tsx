@@ -74,7 +74,7 @@ export default function Home({ setSelectedCategory }: HomeProps) {
   // Homepage SEO targets automatic watches for men as the primary keyword.
   useSEO({
     title: 'Automatic Watches for Men | Luxury Timepieces | PrestigeTime',
-    description: 'Shop automatic watches for men, with aerospace titanium sports watches, minimalist classic dress watches, luxury smart watches with a 5 year international warranty.',
+    description: 'Shop automatic watches for men: aerospace titanium sports watches, minimalist classic dress watches, plus luxury smart watches with a 5-year international warranty.',
     keywords: [
       'automatic watches for men',
       'aerospace titanium sports watches',
@@ -89,7 +89,7 @@ export default function Home({ setSelectedCategory }: HomeProps) {
         'name': 'PrestigeTime',
         'url': typeof window !== 'undefined' ? window.location.origin : 'https://prestigetime.com',
         'image': 'https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&q=80&w=600',
-        'description': 'Shop automatic watches for men at PrestigeTime, including aerospace titanium sports watches, minimalist classic dress watches, luxury smart watches with classic design, and automatic timepieces with 5 year international warranty.',
+        'description': 'Shop automatic watches for men at PrestigeTime, including aerospace titanium sports watches, minimalist classic dress watches, luxury smart watches with classic styling, and automatic timepieces backed by a 5-year international warranty.',
         'priceRange': '$$$',
         'address': {
           '@type': 'PostalAddress',
@@ -146,10 +146,10 @@ export default function Home({ setSelectedCategory }: HomeProps) {
           },
           {
             '@type': 'Question',
-            'name': 'What does the 5 year international warranty cover?',
+            'name': 'What does the 5-year international warranty cover?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Warranty coverage varies by model and should be confirmed in the product documentation and terms. The listed 5 year international warranty is intended to provide support for eligible manufacturing issues; accidental damage, normal wear, and misuse are generally subject to exclusions.'
+              'text': 'Warranty coverage varies by model, so check the product documentation and terms. The 5-year international warranty covers eligible manufacturing issues; accidental damage, normal wear, and misuse are generally excluded.'
             }
           }
         ]
@@ -159,7 +159,7 @@ export default function Home({ setSelectedCategory }: HomeProps) {
         '@type': 'Product',
         'name': 'watches',
         'image': '',
-        'description': 'Elevate your wrist game with PrestigeTime’s [Model Name]. Crafted with attention to detail and premium materials, this watch delivers a seamless blend of classic style and modern accuracy. The perfect statement piece for any collection.',
+        'description': 'Elevate your style with the PrestigeTime [Model Name], crafted from premium materials with careful attention to detail. This watch blends classic design with modern accuracy and makes a refined addition to any collection.',
         'brand': {
           '@type': 'Brand',
           'name': 'PrestigeTime'
@@ -167,7 +167,7 @@ export default function Home({ setSelectedCategory }: HomeProps) {
         'review': {
           '@type': 'Review',
           'name': 'Timeless design, excellent quality',
-          'reviewBody': 'The craftsmanship of this PrestigeTime watch is truly impressive. It feels substantial on the wrist, and the aesthetic fits perfectly in both my professional and casual wardrobe. Highly recommended for anyone looking for quality.',
+          'reviewBody': 'The craftsmanship of this PrestigeTime watch is impressive. It feels substantial on the wrist and suits both professional and casual outfits. I highly recommend it to anyone looking for a quality watch.',
           'datePublished': '2026-05-05',
           'author': { '@type': 'Person', 'name': 'Taylor M' },
           'publisher': { '@type': 'Organization', 'name': 'PrestigeTime' }
@@ -178,7 +178,7 @@ export default function Home({ setSelectedCategory }: HomeProps) {
 
   const categories = [
     {
-      title: "Men's Luxury Watch Collections",
+      title: 'Luxury Watch Collections',
       slug: 'Luxury' as const,
       desc: 'Premium collections for professionals and collectors.',
       image: 'https://images.unsplash.com/photo-1490367532201-b9bc1dc483f6?auto=format&fit=crop&q=80&w=600',
@@ -206,12 +206,12 @@ export default function Home({ setSelectedCategory }: HomeProps) {
   const valueProps = [
     {
       title: 'Premium Quality Materials',
-      desc: 'We select marine-grade steel, fine gold alloys, and aerospace titanium paired with double-domed sapphire.',
+      desc: 'We select marine-grade steel, fine gold alloys, and aerospace titanium, paired with double-domed sapphire crystal.',
       icon: <Gem className="h-6 w-6 text-amber-500" />,
     },
     {
       title: 'International Warranty',
-      desc: 'Automatic watches with 5 year international warranty coverage give you lasting confidence wherever you wear them.',
+      desc: 'Automatic watches with a 5-year international warranty give you lasting confidence wherever you wear them.',
       icon: <Award className="h-6 w-6 text-amber-500" />,
     },
     {
@@ -221,12 +221,12 @@ export default function Home({ setSelectedCategory }: HomeProps) {
     },
     {
       title: 'Fast Worldwide Shipping',
-      desc: 'Insured parcel delivery straight to your doorstep, custom-wrapped in double-padded mahogany gift boxes.',
+      desc: 'Insured parcels are delivered to your door in custom, double-padded mahogany gift boxes.',
       icon: <Truck className="h-6 w-6 text-amber-500" />,
     },
     {
       title: 'Trusted by Thousands',
-      desc: 'With over 10,000 positive reviews, our history of precision and support remains absolutely verified.',
+      desc: 'More than 10,000 positive reviews reflect our commitment to precision and customer support.',
       icon: <Star className="h-6 w-6 text-amber-500" />,
     }
   ];
@@ -252,7 +252,7 @@ export default function Home({ setSelectedCategory }: HomeProps) {
             </h2>
             <div className="h-1 w-20 bg-amber-500 mx-auto rounded mb-4" />
             <p className="text-neutral-400 text-sm sm:text-base">
-              Explore men's luxury collections, aerospace titanium sports watches, minimalist classic dress watches, luxury smart watches, and covered automatic timepieces.
+              Explore men's luxury collections, aerospace titanium sports watches, minimalist classic dress watches, luxury smart watches, and automatic watches with international warranty coverage.
             </p>
           </div>
 
@@ -315,7 +315,7 @@ export default function Home({ setSelectedCategory }: HomeProps) {
               </h2>
               <div className="h-0.5 w-16 bg-amber-500 rounded" />
               <p className="text-neutral-400 text-sm leading-relaxed max-w-md">
-                Every timepiece in our collections—from independent watchmaking brands to custom automatic watches—represents an investment in meticulous calibration. We hand-select premium watch designers globally to provide an unparalleled ownership experience.
+              Every timepiece in our collection—from independent watchmaking brands to custom automatic watches—reflects careful craftsmanship. We select distinctive designs from around the world to provide a considered ownership experience.
               </p>
               <div className="rounded-xl border border-neutral-800 bg-neutral-950/60 p-5 text-sm text-neutral-300">
                 <div className="text-center">
@@ -366,7 +366,7 @@ export default function Home({ setSelectedCategory }: HomeProps) {
             </h2>
             <div className="h-0.5 w-16 bg-amber-500 mx-auto rounded mb-4" />
             <p className="text-neutral-400 text-xs sm:text-sm font-light uppercase tracking-widest">
-              Design & Configure Your Masterpiece Custom Automatic Watch or Independent Watchmaking Brand Piece
+              Design and configure a custom automatic watch inspired by independent watchmaking
             </p>
           </div>
 
@@ -501,25 +501,25 @@ export default function Home({ setSelectedCategory }: HomeProps) {
                   PRESTIGE BESPOKE SYSTEM
                 </span>
                 <h3 className="font-serif text-2xl sm:text-3xl font-black tracking-wide text-white">
-                  Refine Every Precision Part
+                  Fine-Tune Every Detail
                 </h3>
                 <p className="mt-2 text-neutral-400 text-xs sm:text-sm font-light">
-                  Tailor the core materials of our master-crafted timepiece. Feel the prestige of Swiss-level physical aesthetics matched with independent craftsmanship and custom automatic movement design.
+                  Choose the materials for your timepiece and pair refined Swiss-inspired styling with independent craftsmanship and a custom automatic movement.
                 </p>
               </div>
 
               {/* Step 1: Case Options */}
               <div className="space-y-3">
                 <div className="flex justify-between items-center text-xs font-bold uppercase tracking-widest text-neutral-300">
-                  <span>1. Case Material & Metal</span>
+                  <span>1. Case Material</span>
                   <span className="text-amber-500 font-mono text-[10px]">Active: {selectedCase}</span>
                 </div>
                 <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
                   {[
-                    { id: 'Gold', label: 'Burnished Gold', desc: 'Satin gold plated 18K', borderClass: 'border-amber-500/30 hover:border-amber-500', color: 'bg-amber-500' },
-                    { id: 'Titanium', label: 'Brushed Titanium', desc: 'Ultra lightweight Grade 5', borderClass: 'border-neutral-500/30 hover:border-neutral-500', color: 'bg-neutral-500' },
-                    { id: 'Steel', label: 'Polished Steel', desc: 'Marine grade 316L', borderClass: 'border-neutral-300/30 hover:border-neutral-300', color: 'bg-neutral-300' },
-                    { id: 'Obsidian', label: 'Obsidian Onyx', desc: 'Diamond-like DLC', borderClass: 'border-neutral-800/30 hover:border-neutral-700', color: 'bg-neutral-800' },
+                    { id: 'Gold', label: 'Burnished Gold', desc: '18K satin gold plating', borderClass: 'border-amber-500/30 hover:border-amber-500', color: 'bg-amber-500' },
+                    { id: 'Titanium', label: 'Brushed Titanium', desc: 'Ultra-lightweight Grade 5 titanium', borderClass: 'border-neutral-500/30 hover:border-neutral-500', color: 'bg-neutral-500' },
+                    { id: 'Steel', label: 'Polished Steel', desc: 'Marine-grade 316L stainless steel', borderClass: 'border-neutral-300/30 hover:border-neutral-300', color: 'bg-neutral-300' },
+                    { id: 'Obsidian', label: 'Obsidian Onyx', desc: 'Diamond-like carbon coating', borderClass: 'border-neutral-800/30 hover:border-neutral-700', color: 'bg-neutral-800' },
                   ].map((opt) => (
                     <button
                       key={opt.id}
@@ -546,15 +546,15 @@ export default function Home({ setSelectedCategory }: HomeProps) {
               {/* Step 2: Dial Embellishments */}
               <div className="space-y-3">
                 <div className="flex justify-between items-center text-xs font-bold uppercase tracking-widest text-neutral-300">
-                  <span>2. Dial Face & Hand Accent</span>
+                  <span>2. Dial and Hand Accents</span>
                   <span className="text-amber-500 font-mono text-[10px]">Active: {selectedDial}</span>
                 </div>
                 <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
                   {[
-                    { id: 'Emerald', label: 'Regal Emerald', desc: 'Prestige forest green sunburst', borderClass: 'border-emerald-500', color: 'bg-emerald-950' },
+                    { id: 'Emerald', label: 'Regal Emerald', desc: 'Prestige forest-green sunburst finish', borderClass: 'border-emerald-500', color: 'bg-emerald-950' },
                     { id: 'Sapphire', label: 'Deep Sapphire', desc: 'Rich midnight Prussian blue', borderClass: 'border-sapphire-500', color: 'bg-sapphire-500' },
-                    { id: 'Alabaster', label: 'Pearl Alabaster', desc: 'Textured luxury ivory white', borderClass: 'border-neutral-200', color: 'bg-amber-50/50' },
-                    { id: 'Onyx', label: 'Obsidian Onyx', desc: 'Gloss solid stardust black', borderClass: 'border-neutral-900', color: 'bg-neutral-950' },
+                    { id: 'Alabaster', label: 'Pearl Alabaster', desc: 'Textured ivory-white finish', borderClass: 'border-neutral-200', color: 'bg-amber-50/50' },
+                    { id: 'Onyx', label: 'Obsidian Onyx', desc: 'Glossy black with a stardust finish', borderClass: 'border-neutral-900', color: 'bg-neutral-950' },
                   ].map((opt) => (
                     <button
                       key={opt.id}
@@ -586,10 +586,10 @@ export default function Home({ setSelectedCategory }: HomeProps) {
                 </div>
                 <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
                   {[
-                    { id: 'Cognac', label: 'Cognac Leather', desc: 'Full grain Italian hand stitched', color: 'bg-amber-800' },
-                    { id: 'Gilded', label: 'Gilded Links', desc: '18K Gold presidential link', color: 'bg-amber-400' },
-                    { id: 'BlackRubber', label: 'Sporty Rubber', desc: 'Reinforced custom weather-safe', color: 'bg-neutral-900' },
-                    { id: 'SteelLoop', label: 'Oyster Loop', desc: 'Interlinked stainless chainmesh', color: 'bg-neutral-300' },
+                    { id: 'Cognac', label: 'Cognac Leather', desc: 'Full-grain, hand-stitched Italian leather', color: 'bg-amber-800' },
+                    { id: 'Gilded', label: 'Gilded Links', desc: '18K gold Presidential-style links', color: 'bg-amber-400' },
+                    { id: 'BlackRubber', label: 'Sporty Rubber', desc: 'Reinforced, weather-resistant rubber', color: 'bg-neutral-900' },
+                    { id: 'SteelLoop', label: 'Oyster Loop', desc: 'Interlinked stainless-steel mesh', color: 'bg-neutral-300' },
                   ].map((opt) => (
                     <button
                       key={opt.id}
@@ -759,8 +759,8 @@ export default function Home({ setSelectedCategory }: HomeProps) {
                 keywords: ["luxury smart watches", "classic design"]
               },
               {
-                question: "What does the 5 year international warranty cover?",
-                answer: "Warranty coverage varies by model and should be confirmed in the product documentation and terms. The listed 5 year international warranty is intended to provide support for eligible manufacturing issues; accidental damage, normal wear, and misuse are generally subject to exclusions.",
+                question: "What does the 5-year international warranty cover?",
+                answer: "Warranty coverage varies by model, so check the product documentation and terms. The 5-year international warranty covers eligible manufacturing issues; accidental damage, normal wear, and misuse are generally excluded.",
                 tag: "Warranty Information",
                 keywords: ["automatic watches", "5 year international warranty"]
               }
@@ -823,7 +823,7 @@ export default function Home({ setSelectedCategory }: HomeProps) {
           </h2>
           <div className="h-0.5 w-24 bg-amber-500 mx-auto rounded" />
           <p className="text-neutral-300 text-sm sm:text-base max-w-lg mx-auto font-light leading-relaxed">
-            Explore our exclusive collection and find the perfect watch today. Enjoy secure checkout, authentic luxury items, and global premium express handling.
+            Explore our exclusive collection and find the perfect watch today. Enjoy secure checkout, authentic timepieces, and premium global express shipping.
           </p>
           <div className="pt-2">
             <button

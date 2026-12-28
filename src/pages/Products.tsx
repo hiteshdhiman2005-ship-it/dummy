@@ -34,7 +34,7 @@ export default function Products({
   // SEO configuration for the watch catalog
   useSEO({
     title: "Men's Luxury Watch Collections Online | PrestigeTime",
-    description: "Shop men's luxury watch collections online: aerospace titanium sports watches for men, minimalist classic dress watches for men, luxury smart watches with classic design, and automatic watches with 5 year international warranty.",
+    description: "Shop men's luxury watch collections online, including aerospace titanium sports watches, minimalist classic dress watches, luxury smart watches with classic styling, and automatic watches backed by a 5-year international warranty.",
     keywords: [
       "men's luxury watch collections",
       'aerospace titanium sports watches',
@@ -46,7 +46,7 @@ export default function Products({
       '@context': 'https://schema.org',
       '@type': 'CollectionPage',
       name: "Men's Luxury Watch Collections Online",
-      description: "Shop men's luxury watch collections online, including aerospace titanium sports watches for men, minimalist classic dress watches for men, luxury smart watches with classic design, and automatic watches with 5 year international warranty.",
+      description: "Shop men's luxury watch collections online, including aerospace titanium sports watches, minimalist classic dress watches, luxury smart watches with classic styling, and automatic watches backed by a 5-year international warranty.",
       url: typeof window !== 'undefined' ? `${window.location.origin}/products` : 'https://prestigetime.com/products'
     }
   });
@@ -86,18 +86,18 @@ export default function Products({
 
   const collectionLabels: Record<'All' | 'Luxury' | 'Sports' | 'Smart' | 'Classic', string> = {
     All: 'All Collections',
-    Luxury: 'Automatic Watches with 5 Year International Warranty',
+    Luxury: 'Automatic Watches with a 5-Year International Warranty',
     Sports: 'Aerospace Titanium Sports Watches for Men',
     Smart: 'Luxury Smart Watches with Classic Design',
     Classic: 'Minimalist Classic Dress Watches for Men',
   };
 
   const specHighlights = [
-    { title: 'Automatic & Quartz Movements', desc: 'Precision Swiss calibrated self-winding and high HZ battery-cell mechanisms.' },
-    { title: 'Water Resistant Designs', desc: 'Securely sealed gaskets certified up to 200m (20 ATM) depth tolerances.' },
-    { title: 'Scratch Resistant Sapphire Glass', desc: 'Double-domed sapphire crystal screens with high durable hardness scales.' },
-    { title: 'Premium Straps', desc: 'Interchangeable straps crafted in full-grain Italian leather and 316L solid stainless steel steel.' },
-    { title: '5 Year International Warranty', desc: 'Automatic watches with 5 year international warranty coverage are backed by our global, transferable warranty package.' }
+    { title: 'Automatic and Quartz Movements', desc: 'Swiss-calibrated self-winding movements and high-frequency quartz mechanisms.' },
+    { title: 'Water-Resistant Designs', desc: 'Sealed gaskets support water resistance up to 200 m (20 ATM), depending on the model.' },
+    { title: 'Scratch-Resistant Sapphire Crystal', desc: 'Double-domed sapphire crystals offer durable, scratch-resistant surfaces.' },
+    { title: 'Premium Straps', desc: 'Interchangeable straps made from full-grain Italian leather or 316L stainless steel.' },
+    { title: '5-Year International Warranty', desc: 'Eligible automatic watches are backed by our international warranty. Check each product for coverage details.' }
   ];
 
   return (
@@ -117,7 +117,7 @@ export default function Products({
           </h1>
           <div className="h-0.5 w-16 bg-amber-500 mx-auto rounded" />
           <p className="mt-4 text-neutral-400 text-sm sm:text-base font-light tracking-wide uppercase">
-            Aerospace titanium, classic dress, smart luxury, and automatic warranty collections
+            Aerospace titanium sports, classic dress, and smart watches, plus automatic watches with a 5-year international warranty
           </p>
         </div>
       </section>
@@ -331,7 +331,7 @@ export default function Products({
               Premium Horological Brand Selection
             </span>
             <p className="text-neutral-300 text-xs sm:text-sm font-light leading-relaxed">
-              Shop men's luxury watch collections online with aerospace titanium sports watches for men, minimalist classic dress watches for men, luxury smart watches with classic design, and automatic watches with 5 year international warranty. Each collection is curated for collectors and everyday wearers who value precise movements, premium materials, and timeless style.
+              Shop men's luxury watch collections online, including aerospace titanium sports watches for men, minimalist classic dress watches for men, and luxury smart watches with classic design. Automatic watches come with a 5-year international warranty. Each collection is curated for collectors and everyday wearers who value precise movements, premium materials, and timeless style.
             </p>
           </div>
 
@@ -411,7 +411,7 @@ export default function Products({
                     </h4>
                     <div className="grid grid-cols-2 gap-x-4 gap-y-2 text-xs">
                       <div>
-                        <span className="text-neutral-400 block text-[9px] uppercase">Caliber Movement</span>
+                        <span className="text-neutral-400 block text-[9px] uppercase">Movement</span>
                         <span className="text-neutral-200 font-medium">{selectedProduct.movement}</span>
                       </div>
                       <div>
@@ -419,7 +419,7 @@ export default function Products({
                         <span className="text-neutral-200 font-medium">{selectedProduct.waterResistance}</span>
                       </div>
                       <div>
-                        <span className="text-neutral-400 block text-[9px] uppercase">Crystal Glass Face</span>
+                        <span className="text-neutral-400 block text-[9px] uppercase">Crystal Type</span>
                         <span className="text-neutral-200 font-medium">{selectedProduct.glassType}</span>
                       </div>
                       <div>
@@ -431,7 +431,7 @@ export default function Products({
 
                   <div className="space-y-2">
                     <h4 className="text-amber-400 text-[10px] tracking-widest font-bold uppercase">
-                      Core Crafted Inclusions
+                      Key Features
                     </h4>
                     <ul className="space-y-1.5">
                       {selectedProduct.features.map((feat) => (

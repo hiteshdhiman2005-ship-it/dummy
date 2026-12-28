@@ -17,7 +17,7 @@ export default function HomeHero({ setSelectedCategory }: HomeHeroProps) {
           <div className="mb-6 flex items-center gap-3 text-[10px] font-semibold uppercase tracking-[0.28em] text-amber-300">
             <span className="h-px w-10 bg-amber-500" />
             <Sparkles className="h-3.5 w-3.5" />
-            <span>Automatic watches for men, made for every day</span>
+            <span>Automatic watches for men, made for everyday wear</span>
           </div>
 
           <h1 className="mb-6 max-w-2xl font-serif text-5xl font-semibold leading-[0.98] tracking-tight text-white sm:text-6xl lg:text-7xl">
@@ -25,7 +25,7 @@ export default function HomeHero({ setSelectedCategory }: HomeHeroProps) {
           </h1>
 
           <p className="mb-10 max-w-lg text-left text-base font-light leading-relaxed tracking-wide text-neutral-300 sm:text-lg">
-            Explore aerospace titanium sports watches for men, minimalist classic dress watches for men, and luxury smart watches with classic design. Every automatic timepiece is backed by a 5 year international warranty.
+            Explore aerospace titanium sports watches for men, minimalist classic dress watches for men, and luxury smart watches with classic design. Every automatic timepiece is backed by a 5-year international warranty.
           </p>
 
           <div className="flex flex-col items-stretch gap-3 sm:flex-row sm:items-center">
@@ -65,7 +65,7 @@ export default function HomeHero({ setSelectedCategory }: HomeHeroProps) {
             <p className="font-mono text-[10px] uppercase tracking-[0.28em] text-amber-400">PT / 01</p>
             <h3 className="mt-4 font-serif text-2xl text-white sm:text-3xl">The automatic collection</h3>
             <p className="mt-3 text-sm leading-relaxed text-neutral-300">
-              Precision engineered for collectors who value subtle luxury, enduring craftsmanship, and refined everyday wear.
+              Precision-engineered for collectors who value understated luxury, lasting craftsmanship, and refined everyday wear.
             </p>
           </div>
         </div>

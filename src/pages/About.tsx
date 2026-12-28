@@ -16,7 +16,7 @@ function getOptimizedUnsplashUrl(url: string, width: number, quality = 75) {
 export default function About() {
   useSEO({
     title: 'About PrestigeTime Watchmakers | Independent Brands',
-    description: 'Learn about PrestigeTime watchmakers and independent automatic watch brands: precision calibrated timepiece craftsmanship at our luxury watch store with international warranty.',
+    description: 'Meet the PrestigeTime watchmakers behind our independent automatic watch brands, carefully crafted timepieces, and luxury watch store with an international warranty.',
     keywords: [
       'about prestigetime watchmakers',
       'independent automatic watch brands',
@@ -27,22 +27,22 @@ export default function About() {
       '@context': 'https://schema.org',
       '@type': 'AboutPage',
       name: 'About PrestigeTime Watchmakers',
-      description: 'Learn about PrestigeTime watchmakers, independent automatic watch brands, precision calibrated timepiece craftsmanship, and the PrestigeTime luxury watch store with international warranty.',
+      description: 'Meet the PrestigeTime watchmakers behind our independent automatic watch brands, precision-crafted timepieces, and luxury watch store with an international warranty.',
       url: typeof window !== 'undefined' ? `${window.location.origin}/about` : 'https://prestigetime.com/about'
     }
   });
 
   const missionPoints = [
-    'Deliver high-quality timepieces of certified origin',
-    'Offer competitive pricing without sacrificing artisan finish',
+    'Deliver high-quality timepieces with verified origins',
+    'Offer competitive pricing without sacrificing artisanal finishing',
     'Ensure customer satisfaction through responsive lifetime service',
-    'Promote timeless elegance and high product innovation'
+    'Promote timeless elegance and thoughtful innovation'
   ];
 
   const valuesList = [
     {
       title: 'Excellence',
-      desc: 'We strive for perfection in every product we offer. From micro-mechanical accuracy to pristine bezel polishing.',
+      desc: 'We strive for excellence in every detail, from mechanical accuracy to carefully polished bezels.',
       icon: <Award className="h-5 w-5 text-amber-500" />
     },
     {
@@ -52,12 +52,12 @@ export default function About() {
     },
     {
       title: 'Innovation',
-      desc: 'We embrace modern technology while respecting traditional watchmaking, matching modern wear capabilities with historic movements.',
+      desc: 'We embrace modern technology while respecting traditional watchmaking, pairing contemporary functionality with time-honored movements.',
       icon: <Compass className="h-5 w-5 text-amber-500" />
     },
     {
       title: 'Customer First',
-      desc: 'Our customers are at the heart of everything we do. Professional guides help you select, secure, and service your collection.',
+      desc: 'Our customers are at the heart of everything we do. Our team helps you choose, purchase, and care for your timepieces.',
       icon: <Heart className="h-5 w-5 text-amber-500" />
     }
   ];
@@ -79,7 +79,7 @@ export default function About() {
           </h1>
           <div className="h-0.5 w-16 bg-amber-500 mx-auto rounded" />
           <p className="mt-4 text-neutral-400 text-sm sm:text-base font-light tracking-wide uppercase">
-            Independent automatic watch brands, precision craftsmanship, and international warranty
+            Independent automatic watch brands, precise craftsmanship, and an international warranty
           </p>
         </div>
       </section>
@@ -101,13 +101,13 @@ export default function About() {
               
               <div className="space-y-4 text-neutral-300 text-sm sm:text-base font-light leading-relaxed">
                 <p>
-                  About PrestigeTime watchmakers means learning about a team committed to <span className="text-white font-medium">precision calibrated timepiece craftsmanship</span>. PrestigeTime selects and develops certified timepieces that combine classic style, micro-mechanical engineering, and lasting reliability.
+                  At PrestigeTime, our watchmakers are committed to <span className="text-white font-medium">precision-calibrated timepiece craftsmanship</span>. We select and develop certified timepieces that combine classic style, mechanical engineering, and lasting reliability.
                 </p>
                 <p>
-                  As an experienced name among <span className="text-white font-medium">independent automatic watch brands</span>, we serve collectors and modern style curators who value carefully finished mechanical calibers and distinctive design.
+                  As a trusted name among <span className="text-white font-medium">independent automatic watch brands</span>, we serve collectors and style-conscious customers who value carefully finished mechanical calibers and distinctive design.
                 </p>
                 <p>
-                  Our <span className="text-white font-medium">luxury watch store with international warranty</span> offers an expertly selected catalog spanning high-complication mechanical pieces and modern, resilient sport watches.
+                  Our <span className="text-white font-medium">luxury watch store</span> offers a carefully selected catalog of mechanical watches and durable, modern sports watches, backed by an international warranty.
                 </p>
               </div>
             </div>
@@ -129,7 +129,7 @@ export default function About() {
               <div className="absolute inset-0 bg-neutral-950/20" />
               <div className="absolute bottom-6 left-6 right-6 p-6 bg-neutral-950/80 border border-neutral-800 rounded-lg backdrop-blur-xs">
                 <p className="text-neutral-400 text-xs italic font-serif">
-                  "A watch is not merely a dial to read the hours; it is a mechanical ecosystem that records your journey through destiny."
+                  "A watch is more than a dial that tells the time; it is a mechanical work of art that accompanies you on life’s journey."
                 </p>
               </div>
             </div>
@@ -155,7 +155,7 @@ export default function About() {
               </div>
               <h3 className="font-serif text-2xl font-bold text-white mb-3">Our Vision</h3>
               <p className="text-neutral-300 text-sm leading-relaxed font-light">
-                To become a globally recognized destination for premium watches and outstanding customer service, uniting historic watch craftsmanship with modern luxury access.
+                To become a globally recognized destination for premium watches and outstanding customer service by bringing traditional watchmaking together with accessible modern luxury.
               </p>
             </div>
             <div className="mt-8 border-t border-neutral-800/80 pt-4">

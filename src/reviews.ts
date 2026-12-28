@@ -21,7 +21,7 @@ export const REVIEWS: Review[] = [
     id: 'r3',
     name: 'David Vance',
     rating: 4,
-    comment: 'Perfect for regular running and water activities. Extremely lightweight, tough frame, and looks much more tactical than ordinary plastic sports watches.',
+    comment: 'Great for running and water activities. It is extremely lightweight, has a durable frame, and looks more tactical than ordinary plastic sports watches.',
     date: 'May 19, 2026',
     verified: true
   }

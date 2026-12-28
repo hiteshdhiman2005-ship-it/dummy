@@ -7,7 +7,7 @@ import { prefetchRoute } from '../routeLoaders';
 export default function Sitemap() {
   useSEO({
     title: 'Site Index | PrestigeTime Directory',
-    description: 'Explore the complete PrestigeTime site map and website index for our luxury watch directory, brand history, and horology guides.',
+    description: 'Explore the complete PrestigeTime sitemap, including our luxury watch directory, brand story, and horology guides.',
     keywords: [
       'sitemap',
       'website directory',
@@ -19,11 +19,11 @@ export default function Sitemap() {
 
   const mainPages = [
     { name: 'Home Page', path: '/', desc: 'Explore luxury watches for men, including premium automatic, sports, and classic timepieces.', icon: <Compass className="h-4 w-4 text-amber-500" /> },
-    { name: 'Products Catalog', path: '/products', desc: 'Browse and filter our comprehensive catalog of sports, luxury, classic, and smart calibers.', icon: <Watch className="h-4 w-4 text-amber-500" /> },
-    { name: 'About Our Story', path: '/about', desc: 'Learn about our legacy, certified authentic luxury standards, and brand heritage.', icon: <Landmark className="h-4 w-4 text-amber-500" /> },
-    { name: 'My Wishlist', path: '/wishlist', desc: 'Your saved items and custom-selected luxury sets ready for secure order checkout.', icon: <Heart className="h-4 w-4 text-amber-500" /> },
-    { name: 'Horology Blog', path: '/blog', desc: 'Deep-dive editorials, mechanical maintenance guides, and trending watch style reviews.', icon: <BookOpen className="h-4 w-4 text-amber-500" /> },
-    { name: 'Contact Concierge', path: '/contact', desc: 'Reach our master watchmakers, view our physical store coordinates, or contact support.', icon: <Mail className="h-4 w-4 text-amber-500" /> },
+    { name: 'Products Catalog', path: '/products', desc: 'Browse and filter our collection of sports, luxury, classic, and smart watches.', icon: <Watch className="h-4 w-4 text-amber-500" /> },
+    { name: 'About Our Story', path: '/about', desc: 'Learn about our brand, our standards for authentic luxury watches, and our approach to watchmaking.', icon: <Landmark className="h-4 w-4 text-amber-500" /> },
+    { name: 'My Wishlist', path: '/wishlist', desc: 'View your saved watches and review your selections before checkout.', icon: <Heart className="h-4 w-4 text-amber-500" /> },
+    { name: 'Horology Blog', path: '/blog', desc: 'In-depth articles, mechanical watch maintenance guides, and reviews of current watch styles.', icon: <BookOpen className="h-4 w-4 text-amber-500" /> },
+    { name: 'Contact Concierge', path: '/contact', desc: 'Find our address and business hours or contact our customer support team.', icon: <Mail className="h-4 w-4 text-amber-500" /> },
   ];
 
   const seoTopics = [
@@ -31,7 +31,7 @@ export default function Sitemap() {
       category: 'Storefront & Highlights',
       items: [
         { label: 'luxury watches for men', target: '/', desc: 'Explore premium automatic, sports, and classic men’s watches selected for quality and timeless style.' },
-        { label: 'watches for men', target: '/', desc: 'Browse professional men’s curations, daily executive wear, and high-precision quartz pieces.' },
+        { label: 'watches for men', target: '/', desc: 'Browse professionally curated styles, everyday designs, and high-precision quartz watches.' },
         { label: 'custom automatic watches', target: '/', desc: 'Discover bespoke automatic calibers, personalized dial options, and tailored watch experiences.' },
       ]
     },
@@ -39,7 +39,7 @@ export default function Sitemap() {
       category: 'Boutique Directory',
       items: [
         { label: 'fossil watches for men', target: '/products', desc: 'Filter contemporary styles, sturdy chronographs, and trend-setting daily wear options.' },
-        { label: 'fastrack watches for men', target: '/products', desc: 'Shop sport-oriented, highly energetic design elements engineered for active lifestyles.' },
+        { label: 'fastrack watches for men', target: '/products', desc: 'Explore sport-oriented designs created for active lifestyles.' },
         { label: 'rolex watches for men', target: '/products', desc: 'Invest in certified, masterfully finished vintage and contemporary mechanical icons.' },
       ]
     },
@@ -47,8 +47,8 @@ export default function Sitemap() {
       category: 'Store Location & Customer Care',
       items: [
         { label: 'watch store near me', target: '/contact', desc: 'Access interactive maps, physical showroom hours, and private viewing appointments.' },
-        { label: 'buy watches online store', target: '/contact', desc: 'Discover safe 256-bit payment pipelines, express courier insurance, and tracking protocols.' },
-        { label: 'contact watch customer service', target: '/contact', desc: 'Submit personalized inquiries directly to our live certified mechanical watchmakers.' },
+        { label: 'buy watches online store', target: '/contact', desc: 'Learn about secure 256-bit payment processing, insured express shipping, and order tracking.' },
+        { label: 'contact watch customer service', target: '/contact', desc: 'Send a personalized inquiry to our customer support team.' },
       ]
     },
     {
@@ -63,7 +63,7 @@ export default function Sitemap() {
       category: 'Editorials & Maintenance',
       items: [
         { label: 'best automatic watches under 1000', target: '/blog', desc: 'Compare entry-level mechanical pieces that deliver elite precision and structural integrity.' },
-        { label: 'trending watch styles', target: '/blog', desc: 'Stay updated with integrated steel bracelets, unique dial colors, and micro-size trends.' },
+        { label: 'trending watch styles', target: '/blog', desc: 'Explore integrated steel bracelets, distinctive dial colors, and smaller case-size trends.' },
         { label: 'how to maintain mechanical watch', target: '/blog', desc: 'Learn to avoid strong magnetic fields, clean your bracelet, and check water gaskets.' },
       ]
     }
@@ -98,7 +98,7 @@ export default function Sitemap() {
           </h1>
           <div className="h-0.5 w-16 bg-amber-500 mx-auto rounded" />
           <p className="mt-4 text-neutral-400 text-xs sm:text-sm font-light tracking-wide uppercase max-w-xl mx-auto leading-relaxed">
-            A comprehensive, high-density index mapping out pages, key luxury catalogs, store information, and expert maintenance guides.
+            A comprehensive index of key pages, luxury watch collections, store information, and expert maintenance guides.
           </p>
         </div>
       </section>
@@ -114,7 +114,7 @@ export default function Sitemap() {
                 Primary Paths
               </span>
               <h2 className="font-serif text-2xl sm:text-3xl font-semibold text-white">
-                Main Navigational Directory
+                Main Navigation Directory
               </h2>
               <p className="text-neutral-400 text-sm max-w-2xl font-light">
                 Direct access routes to PrestigeTime's primary pages, collections, and custom design studio.

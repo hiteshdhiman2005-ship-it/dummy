@@ -7,7 +7,7 @@ import { ContactFormInput } from '../types';
 export default function Contact() {
   useSEO({
     title: 'PrestigeTime Customer Support | Luxury Watch Contact',
-    description: "Contact PrestigeTime customer support for the New York address, luxury watch 5 year warranty claims, shipping and returns questions, and other assistance with orders or timepieces.",
+    description: 'Contact PrestigeTime customer support for our New York address, 5-year luxury watch warranty claims, shipping and returns questions, and help with orders or timepieces.',
     keywords: [
       'prestigetime customer support',
       'prestigetime watches new york address',
@@ -18,7 +18,7 @@ export default function Contact() {
       '@context': 'https://schema.org',
       '@type': 'ContactPage',
       'name': 'PrestigeTime Customer Support',
-      'description': 'Contact PrestigeTime for the New York address, 5 year warranty claims, shipping, returns, and product support.',
+      'description': 'Contact PrestigeTime for our New York address, 5-year warranty claims, shipping and returns information, and product support.',
       'url': 'https://dummy-eight-inky.vercel.app/contact',
       'mainEntity': {
         '@type': 'Organization',
@@ -170,7 +170,7 @@ export default function Contact() {
               </h2>
               <div className="h-0.5 w-16 bg-amber-500 rounded" />
               <p className="text-neutral-300 text-sm font-light leading-relaxed">
-                Contact PrestigeTime customer support for the watches New York address, a luxury watch 5 year warranty claim, or PrestigeTime shipping and returns contact. Our team provides direct assistance by phone, email, or the secure form below.
+                Contact PrestigeTime customer support for our New York address, help with 5-year luxury watch warranty claims, or answers about shipping, returns, orders, and timepieces. Reach our team by phone, email, or the secure form below.
               </p>
             </div>
 
@@ -409,7 +409,7 @@ export default function Contact() {
 
                   <div className="space-y-2">
                     <h3 className="font-serif text-2xl font-bold text-white">Thank You, {form.name}</h3>
-                    <p className="text-sm text-neutral-300">Your message has been successfully routed to our New York offices.</p>
+                    <p className="text-sm text-neutral-300">Thank you for contacting our New York support team.</p>
                   </div>
 
                   <div className="bg-neutral-900 rounded-lg p-5 border border-neutral-800/80 max-w-sm mx-auto text-left space-y-2 font-sans text-xs">
@@ -434,7 +434,7 @@ export default function Contact() {
                   </div>
 
                   <p className="text-xs text-neutral-300 italic">
-                    A copy of this transmission docket has been sent to your listed digital address.
+                    Keep your support ticket number for your records.
                   </p>
 
                   <button

@@ -223,9 +223,9 @@ function BlogArticle({ post, canonical }: { post: BlogPost; canonical: string })
         </div>
 
         <div className="rounded-lg border border-neutral-850 bg-neutral-950 p-5 font-serif text-sm italic text-neutral-400">
-          At PrestigeTime, we believe behind every fine tick is an appreciation for
-          micro-engineering history. Continue your journey with us and discover
-          watches that tell much more than time.
+          At PrestigeTime, we believe that every fine tick reflects an appreciation
+          for micro-engineering history. Continue your journey with us and discover
+          watches that tell more than time.
         </div>
 
         <Link

@@ -244,9 +244,9 @@ export default function App() {
                         </div>
                         
                         <div className="space-y-2">
-                          <h3 className="font-serif text-xl font-bold text-white">Purchase Completed</h3>
+                          <h3 className="font-serif text-xl font-bold text-white">Purchase Complete</h3>
                           <p className="text-xs text-neutral-400 max-w-xs mx-auto leading-relaxed">
-                            Your order has been authorized successfully. Our New York dispatch team is currently packing your luxury watch set.
+                            Your order has been successfully authorized. Our New York dispatch team is preparing your luxury watch order.
                           </p>
                         </div>
 
@@ -260,8 +260,8 @@ export default function App() {
                             <span className="text-white font-semibold">Express Air Insured</span>
                           </div>
                           <div className="flex justify-between">
-                            <span className="text-neutral-500">Tracking details ETA:</span>
-                            <span className="text-white font-semibold">Under 12-HR</span>
+                            <span className="text-neutral-500">Tracking details:</span>
+                            <span className="text-white font-semibold">Available within 12 hours</span>
                           </div>
                         </div>
 
@@ -355,7 +355,7 @@ export default function App() {
                         <div className="space-y-1">
                           <h4 className="text-sm font-bold text-white">Your bag is empty</h4>
                           <p className="text-xs text-neutral-500 max-w-[200px] mx-auto">
-                            Add premium watch models to view selected specs, pricing guides, and check out securely.
+                            Add premium watches to view their specifications and prices, then proceed to checkout.
                           </p>
                         </div>
                         <button
@@ -379,8 +379,8 @@ export default function App() {
                   <div className="px-6 py-6 border-t border-neutral-800 bg-neutral-950 shrink-0 space-y-4">
                     <div className="space-y-2">
                       <div className="flex justify-between text-xs text-neutral-400">
-                        <span>Delivery Insured Handling:</span>
-                        <span className="text-emerald-400 uppercase font-semibold font-mono tracking-wide">FREE STANDARD AIR</span>
+                        <span>Shipping:</span>
+                        <span className="text-emerald-400 uppercase font-semibold font-mono tracking-wide">FREE STANDARD SHIPPING</span>
                       </div>
                       <div className="flex justify-between text-sm">
                         <span className="text-white font-medium">Estimated Subtotal:</span>
@@ -396,13 +396,13 @@ export default function App() {
                         onClick={handleCheckoutSubmit}
                         className="w-full py-4 bg-amber-500 hover:bg-amber-400 text-neutral-950 font-extrabold text-xs tracking-widest uppercase rounded-md transition-all duration-300 cursor-pointer flex items-center justify-center space-x-2 shadow-lg shadow-amber-500/5 focus:outline-none"
                       >
-                        <span>CHECKOUT & BOOK ORDER</span>
+                        <span>CHECKOUT & PLACE ORDER</span>
                         <ArrowRight className="h-4 w-4" />
                       </button>
                       
                       <div className="flex items-center justify-center space-x-1.5 text-[10px] text-neutral-500 uppercase font-mono tracking-wider">
                         <Lock className="h-3 w-3 text-amber-500" />
-                        <span>256-Bit Encrypted Secure Checkout Pipeline</span>
+                        <span>Secure 256-bit encrypted checkout</span>
                       </div>
                     </div>
                   </div>

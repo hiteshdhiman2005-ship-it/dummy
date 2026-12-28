@@ -33,7 +33,7 @@ export default function Wishlist({
 
   useSEO({
     title: 'Watch Wishlist | Saved Timepieces | PrestigeTime',
-    description: 'Use your watch wishlist to save luxury watches and manage PrestigeTime saved items. Plan a richer timepiece collection here.',
+    description: 'Use your watch wishlist to save luxury watches and manage your PrestigeTime saved items. Plan your timepiece collection here.',
     keywords: [
       'saved luxury watches',
       'watch wishlist',
@@ -216,7 +216,7 @@ export default function Wishlist({
               <div className="space-y-2">
                 <h2 className="font-serif text-2xl font-bold text-white">Your wishlist is empty</h2>
                 <p className="text-xs sm:text-sm text-neutral-400 max-w-md mx-auto leading-relaxed">
-                  Browse our legendary collection of premium Swiss calibers, classic luxury, and adventurous sports style timepieces, and select the items you adore.
+                  Browse our collection of premium watches, from classic luxury styles to adventurous sports timepieces, and save your favorites here.
                 </p>
               </div>
 
@@ -312,7 +312,7 @@ export default function Wishlist({
                     </h4>
                     <div className="grid grid-cols-2 gap-x-4 gap-y-2 text-xs">
                       <div>
-                        <span className="text-neutral-400 block text-[9px] uppercase">Caliber Movement</span>
+                        <span className="text-neutral-400 block text-[9px] uppercase">Movement</span>
                         <span className="text-neutral-200 font-medium">{selectedProduct.movement}</span>
                       </div>
                       <div>
@@ -320,7 +320,7 @@ export default function Wishlist({
                         <span className="text-neutral-200 font-medium">{selectedProduct.waterResistance}</span>
                       </div>
                       <div>
-                        <span className="text-neutral-400 block text-[9px] uppercase">Crystal Glass Face</span>
+                        <span className="text-neutral-400 block text-[9px] uppercase">Crystal Type</span>
                         <span className="text-neutral-200 font-medium">{selectedProduct.glassType}</span>
                       </div>
                       <div>
@@ -332,7 +332,7 @@ export default function Wishlist({
 
                   <div className="space-y-2">
                     <h4 className="text-amber-400 text-[10px] tracking-widest font-bold uppercase">
-                      Core Crafted Inclusions
+                      Key Features
                     </h4>
                     <ul className="space-y-1.5">
                       {selectedProduct.features.map((feat) => (

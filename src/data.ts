@@ -9,10 +9,10 @@ export const PRODUCTS: Product[] = [
     category: 'Luxury',
     image: 'https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&q=80&w=800',
     features: [
-      'Precision Quartz Chronograph movement with 1/10-sec subdial',
-      'High-grade 316L Stainless Steel case and link bracelet',
-      'Scratch-resistant Sapphire Crystal face with anti-reflective coating',
-      'Water resistant to 100m (10 ATM), safe for swimming',
+      'Precision quartz chronograph movement with a 1/10-second subdial',
+      'High-grade 316L stainless steel case and link bracelet',
+      'Scratch-resistant sapphire crystal with an anti-reflective coating',
+      'Water-resistant to 100 m (10 ATM) and suitable for swimming',
       'Luminous hour markers and hands for high visibility'
     ],
     movement: 'High-Precision Quartz Chronograph',
@@ -29,11 +29,11 @@ export const PRODUCTS: Product[] = [
     category: 'Sports',
     image: 'https://images.unsplash.com/photo-1542496658-e33a6d0d50f6?auto=format&fit=crop&q=80&w=800',
     features: [
-      'Ultra-durable carbon-reinforced composite hardware case',
-      'Superior shock-absorption housing protects the movement',
-      'Textured hypoallergenic vulcanized rubber sport strap',
-      'Uni-directional rotating timing ceramic bezel',
-      'Water resistant to 200m (20 ATM), certified for scuba diving'
+      'Ultra-durable, carbon-reinforced composite case',
+      'Shock-absorbing housing that protects the movement',
+      'Textured, hypoallergenic vulcanized-rubber sports strap',
+      'Unidirectional rotating ceramic timing bezel',
+      'Water-resistant to 200 m (20 ATM) and certified for scuba diving'
     ],
     movement: 'Impact-Shielded Heavy Duty Quartz',
     waterResistance: '200m (20 ATM)',
@@ -49,16 +49,16 @@ export const PRODUCTS: Product[] = [
     category: 'Smart',
     image: 'https://images.unsplash.com/photo-1510017803434-a899398421b3?auto=format&fit=crop&q=80&w=800',
     features: [
-      '1.4-inch high-resolution Always-On AMOLED bezel-less touchscreen',
-      'Continuous heart rate, Blood Oxygen (SpO2), and sleep tracker sensors',
-      'Bluetooth pairing to iOS/Android for smart notifications & music controls',
-      'Advanced multi-sport GPS tracking and step metrics',
+      '1.4-inch, high-resolution always-on AMOLED touchscreen with a bezel-less design',
+      'Continuous heart-rate, blood-oxygen (SpO2), and sleep tracking',
+      'Bluetooth pairing with iOS and Android devices for notifications and music controls',
+      'Advanced multisport GPS tracking and step counting',
       'Up to 14 days of typical use on a single charge'
     ],
     movement: 'Prestige WearOS Electronic Chipset',
     waterResistance: '30m (3 ATM) - Splash Resistant',
     glassType: 'Gorilla Ceramic Glass',
-    strapMaterial: 'Soft-touch Durable Silicon Strap (Matte Black)',
+    strapMaterial: 'Soft-touch, durable silicone strap (matte black)',
     featured: false,
   },
   {
@@ -69,15 +69,15 @@ export const PRODUCTS: Product[] = [
     category: 'Classic',
     image: 'https://images.unsplash.com/photo-1434056886845-dac89ffe9b56?auto=format&fit=crop&q=80&w=800',
     features: [
-      'Ultra-thin 38mm polished stainless steel vintage case',
-      'Minimalist cream-egg shell dial with gold leaf-shaped indices',
-      'Custom Swiss Caliper hand-wound mechanical core',
-      'Supple textured Italian nubuck leather strap',
-      'Water resistant to 30m (3 ATM)'
+      'Ultra-thin 38 mm polished stainless steel vintage case',
+      'Minimalist cream eggshell dial with gold leaf-shaped indices',
+      'Custom Swiss-caliber, hand-wound mechanical movement',
+      'Supple, textured Italian nubuck leather strap',
+      'Water-resistant to 30 m (3 ATM)'
     ],
     movement: 'Swiss Mechanical Hand-Wound',
     waterResistance: '30m (3 ATM)',
-    glassType: 'Double-Domed Acrylic crystal for vintage warmth',
+    glassType: 'Double-domed acrylic crystal for a vintage look',
     strapMaterial: 'Supple Italian Nubuck Flat Leather (Black)',
     featured: false,
   },
@@ -190,9 +190,9 @@ export const BLOG_POSTS: BlogPost[] = [
     title: 'What Is the History of Luxury Watches?',
     summary: 'Luxury watches evolved from 16th-century portable clocks into wristwatches, shaped by mechanical innovation and skilled craftsmanship. Their history spans classic gold dress watches, automatic movements, and modern designs.',
     content: [
-      'The journey of horology began in 16th-century Europe, where portable spring-driven clocks emerged in Germany and Italy. Initially, these were bulky ornamental objects worn around the neck. It was not until the early 20th century that the war-time utility paved the way for wristwatches, transitioning watches from precious decorative jewelry items into reliable personal tools.',
-      'As time grew closer to the mid-century, Swiss watchmakers perfected mechanical calibers, turning watches into the ultimate badges of status, prestige, and personal taste. Legendary brands introduced waterproofing, automatic self-winding rotors, robust dive bezels, and complications like dual timezones.',
-      'In the digital age, a mechanical luxury watch has transcended utility entirely. It is a work of mechanical kinetic art. The timeless appeal of a classic gold dress watch for men and a minimalist luxury wristwatch with white shirt styling shows how subtle dress watches connect vintage gold watch history with modern personal style.'
+      'The history of horology stretches back to 16th-century Europe, where portable spring-driven clocks emerged in Germany and Italy. These bulky, ornamental timepieces were initially worn around the neck. In the early 20th century, the practical needs of wartime helped popularize wristwatches, transforming them from decorative jewelry into reliable personal tools.',
+      'By the middle of the 20th century, Swiss watchmakers had refined mechanical calibers, turning watches into symbols of status, prestige, and personal taste. Watchmakers introduced water-resistant cases, automatic winding rotors, robust dive bezels, and complications such as dual time zones.',
+      'Today, a mechanical luxury watch is valued not only for its function but also as an example of mechanical artistry. The appeal of a classic gold dress watch for men or a minimalist luxury wristwatch worn with a white shirt shows how the history of vintage gold watches continues to influence modern style.'
     ],
     publishedDate: 'January 15, 2026',
     image: 'https://images.unsplash.com/photo-1490367532201-b9bc1dc483f6?auto=format&fit=crop&q=80&w=800',
@@ -209,12 +209,12 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     id: 'b3',
     slug: 'automatic-vs-quartz-watches-under-1000',
-    title: 'Automatic vs Quartz: Best Automatic Watches Under 1000',
-    summary: 'Compare automatic and quartz watches and find a blue dial stainless steel automatic watch, including the best automatic dive watches under 1000 for everyday wear.',
+    title: 'Automatic vs. Quartz: The Best Automatic Watches Under $1,000',
+    summary: 'Compare automatic and quartz watches, and explore blue-dial stainless steel models and some of the best automatic dive watches under $1,000 for everyday wear.',
     content: [
-      'The core difference between Automatic and Quartz watches lies in what breathes life into them. Quartz watches are battery-pulsed. A battery sends electric currents through a minuscule synthetic quartz crystal, causing it to vibrate exactly 32,768 times per second. This results in incredibly accurate timekeeping (typically drifting only +/-15 seconds a month) with minimal maintenance required.',
-      'Automatic watches are powered by kinetic gravity. As you move your arm throughout the day, a tiny weighted rotor inside the watch spins, winding the mainspring. Release of that mainspring tension drives a complex train of gears and escapements, causing the seconds hand to sweep continuously instead of stepping chunkily second-by-second.',
-      'While Quartz is technically superior in precision and affordability, Automatics are beloved for their soul. They are mini machines working entirely without cords, batteries, or software. A men\'s steel chronograph watch close up reveals the brushed bracelet, luminous dial, and diver-ready bezel that help make an everyday stainless steel mechanical watch an adaptable choice below $1,000.'
+      'The main difference between automatic and quartz watches is how they are powered. A quartz watch uses a battery to send an electric current through a tiny quartz crystal, making it vibrate 32,768 times per second. This allows for accurate timekeeping—typically within about 15 seconds per month—with minimal maintenance.',
+      'Automatic watches are powered by the wearer’s movement. As you move your arm, a weighted rotor inside the watch spins and winds the mainspring. As the mainspring unwinds, it drives a train of gears and escapements, making the seconds hand sweep rather than tick once per second.',
+      'Quartz watches generally offer greater accuracy and affordability, while automatic watches appeal to people who appreciate mechanical craftsmanship. A close-up of a men’s steel chronograph watch reveals details such as a brushed bracelet, luminous dial, and diver-ready bezel. These features can make a stainless steel mechanical watch a versatile choice under $1,000.'
     ],
     publishedDate: 'March 5, 2026',
     image: 'https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&q=80&w=800',
@@ -231,12 +231,12 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     id: 'b4',
     slug: 'how-to-maintain-mechanical-watches',
-    title: 'How to Maintain Mechanical Watch & Automatic Timepieces',
+    title: 'How to Maintain Mechanical Watches and Automatic Timepieces',
     summary: 'Discover professional watchmaking secrets on how to maintain mechanical watch gears and cases at home for peak lifetime accuracy.',
     content: [
-      'A fine watch is engineered to last for generations, but only if it is handled with care. To master how to maintain mechanical watch movements, you must follow several baseline rules. First and foremost, clean your watch periodically. Use a soft, dry microfiber cloth to wipe smudged sapphire crystal faces and watch cases. Dirt in metal bracelet links acts as an abrasive, wearing them out prematurely.',
-      'Avoid strong magnetic fields. Speakers, laptops, and refrigerators can magnetize the fine hairspring inside mechanical watches, causing them to run excessively fast or slow. If this happens, a simple trip to a watchmaker for demagnetization will solve it.',
-      'Finally, pay close attention to water gaskets. Always ensure your winding crown is pushed in or screwed down completely before any liquid exposure. For anyone learning how to maintain mechanical watch calibers, plan a full brand overhaul service every 3 to 5 years, where experts clean, oil, and reseal internal components to maximize longevity.'
+      'A fine watch can last for generations when it is handled with care. To keep a mechanical watch in good condition, follow a few basic rules. Clean it periodically with a soft, dry microfiber cloth to remove smudges from the crystal and case. Dirt trapped between bracelet links can act as an abrasive and wear them down.',
+      'Keep your watch away from strong magnetic fields. Speakers, laptops, and refrigerators can magnetize its hairspring, causing the watch to run too fast or too slowly. If this happens, a watchmaker can demagnetize it.',
+      'Finally, check the water-resistance seals and make sure the crown is pushed in or screwed down before exposing the watch to water. Plan to have the watch serviced every three to five years. During a service, a watchmaker can clean, lubricate, and reseal the internal components to help extend the movement’s life.'
     ],
     publishedDate: 'April 20, 2026',
     image: 'https://images.unsplash.com/photo-1434056886845-dac89ffe9b56?auto=format&fit=crop&q=80&w=800',
@@ -247,12 +247,12 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     id: 'b5',
     slug: 'trending-watch-styles-2026',
-    title: 'Trending Watch Styles & Designs for 2026',
+    title: 'Trending Watch Styles and Designs for 2026',
     summary: 'Explore the latest trending watch styles shaping the industry, from integrated luxury bracelets to sustainable materials.',
     content: [
-      'Horological design trends are changing in 2026, leaning towards thoughtful size reductions and structural innovations. Jumbo watch cases are stepping back. Integrated-bracelet sports watches in the 37mm to 39mm range represent some of the most prominent trending watch styles, celebrating unisex appeal and streamlined comfort.',
-      'Color scales are also shifting. Forest greens, deep navy blues, and textured terracotta sand dials are replacing simple black and silver dials. Collectors looking to find trending watch styles are showing an appetite for textured guilloché and enamel dials that exhibit genuine artistic complexity under direct light.',
-      'Finally, material sustainability is leading manufacturing choices. From straps woven from recycled ocean-bound plastics and vegan grape leather to cases machined from fully recycled stainless steel Alloys, premium watchmaking is proving that high elegance can exist hand-to-hand with planetary responsibility.'
+      'Watch design trends in 2026 favor thoughtfully smaller sizes and structural innovation. Oversized cases are becoming less prominent, while integrated-bracelet sports watches measuring 37 mm to 39 mm are gaining attention for their versatile style and comfortable fit.',
+      'Color trends are shifting, too. Forest green, deep navy, and textured terracotta dials are appearing alongside classic black and silver. Collectors are showing growing interest in guilloché and enamel dials, whose intricate designs reveal their detail in the light.',
+      'Sustainability is also influencing manufacturing choices. From straps made with recycled ocean-bound plastics or vegan grape leather to cases made from recycled stainless steel, premium watchmaking is showing that elegance can go hand in hand with environmental responsibility.'
     ],
     publishedDate: 'May 12, 2026',
     image: 'https://images.unsplash.com/photo-1542496658-e33a6d0d50f6?auto=format&fit=crop&q=80&w=800',

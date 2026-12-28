@@ -41,7 +41,7 @@ export default function Header({
       <div className="gold-shimmer-bg h-1.5 w-full" />
       <div className="flex items-center justify-center gap-1.5 bg-neutral-950 px-3 py-1.5 text-center font-mono text-[8px] font-medium uppercase tracking-[0.08em] text-white border-b border-amber-500/15 sm:px-4 sm:text-[10px] sm:tracking-[0.14em]">
         <Sparkles className="h-3.5 w-3.5 shrink-0 text-amber-300 animate-pulse" />
-        <span className="text-amber-100/90 font-semibold">Prestige Studio Configurator Live below — Tailor Your Gilded Calibre today</span>
+        <span className="text-amber-100/90 font-semibold">The Prestige Studio Configurator is live below—tailor your gilded calibre today.</span>
       </div>
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex h-20 items-center justify-between gap-3 sm:gap-4">
