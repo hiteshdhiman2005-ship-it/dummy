@@ -181,19 +181,19 @@ export default function Home({ setSelectedCategory }: HomeProps) {
       title: "Men's Luxury Watch Collections",
       slug: 'Luxury' as const,
       desc: 'Premium collections for professionals and collectors.',
-      image: 'https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&q=80&w=600',
+      image: 'https://images.unsplash.com/photo-1490367532201-b9bc1dc483f6?auto=format&fit=crop&q=80&w=600',
     },
     {
       title: 'Aerospace Titanium Sports Watches',
       slug: 'Sports' as const,
       desc: 'Durable, performance-led construction.',
-      image: 'https://images.unsplash.com/photo-1542496658-e33a6d0d50f6?auto=format&fit=crop&q=80&w=600',
+      image: 'https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&q=80&w=600',
     },
     {
       title: 'Luxury Smart Watches',
       slug: 'Smart' as const,
       desc: 'Modern technology with timeless design.',
-      image: 'https://images.unsplash.com/photo-1508057198894-247b23fe5ade?auto=format&fit=crop&q=80&w=600',
+      image: 'https://images.unsplash.com/photo-1510017803434-a899398421b3?auto=format&fit=crop&q=80&w=600',
     },
     {
       title: 'Minimalist Classic Dress Watches',
