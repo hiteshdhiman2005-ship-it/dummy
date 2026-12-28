@@ -33,8 +33,8 @@ export default function Products({
 }: ProductsProps) {
   // SEO configuration for the watch catalog
   useSEO({
-    title: "Men's Luxury Watch Collections Online | PrestigeTime",
-    description: "Shop men's luxury watch collections online, including aerospace titanium sports watches, minimalist classic dress watches, luxury smart watches with classic styling, and automatic watches backed by a 5-year international warranty.",
+    title: 'Automatic Watches for Men | Watch Collections | PrestigeTime',
+    description: "Shop automatic watches for men and explore men's luxury watch collections online, including aerospace titanium sports watches, minimalist classic dress watches, luxury smart watches, and watches with a 5-year international warranty.",
     keywords: [
       "men's luxury watch collections",
       'aerospace titanium sports watches',
@@ -46,7 +46,7 @@ export default function Products({
       '@context': 'https://schema.org',
       '@type': 'CollectionPage',
       name: "Men's Luxury Watch Collections Online",
-      description: "Shop men's luxury watch collections online, including aerospace titanium sports watches, minimalist classic dress watches, luxury smart watches with classic styling, and automatic watches backed by a 5-year international warranty.",
+      description: "Shop automatic watches for men and explore men's luxury watch collections online, including aerospace titanium sports watches, minimalist classic dress watches, luxury smart watches, and watches with a 5-year international warranty.",
       url: typeof window !== 'undefined' ? `${window.location.origin}/products` : 'https://prestigetime.com/products'
     }
   });
