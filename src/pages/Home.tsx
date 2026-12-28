@@ -109,39 +109,47 @@ export default function Home({ setSelectedCategory }: HomeProps) {
             'name': 'How do I choose automatic watches for men?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Choose automatic watches for men by considering the movement, case and strap materials, water resistance, comfort, and the occasions you plan to wear the watch. PrestigeTime offers automatic, sports, and classic styles with product specifications to help you compare each timepiece.'
+              'text': 'Choose an automatic watch for men by comparing the movement, case and strap materials, water resistance, dimensions, and intended use. Check the product specifications and choose a design that is comfortable for everyday or formal wear.'
             }
           },
           {
             '@type': 'Question',
-            'name': 'Are automatic watches worth it in terms of longevity?',
+            'name': "What should I expect from men's luxury watch collections online?",
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Absolutely. When asking are automatic watches worth it, consider that unlike battery-powered quartz models, an automatic caliber runs on kinetic energy from your natural wrist movements. Crafted with precision jewels and complex gears, a mechanical or automatic watch can literally outlast generations when properly cared for, preserving historical value.'
+              'text': "A men's luxury watch collection should offer clear material, movement, size, water resistance, and warranty information. PrestigeTime collections include options for formal, sports, classic, and smart wear, making it easier to compare styles and choose a suitable timepiece."
             }
           },
           {
             '@type': 'Question',
-            'name': 'How do I find high-quality, affordable Swiss automatic watches?',
+            'name': 'What are the benefits of an aerospace titanium sports watch?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'To secure real affordable Swiss automatic watches, look for key watchmaker signatures such as a genuine mechanical caliber, rich water-resistance, and polished synthetic sapphire glass. By purchasing directly from boutique designers, you bypass middleman markups while keeping structural perfection.'
+              'text': 'Aerospace titanium sports watches combine a strong, lightweight metal with practical features such as reliable water resistance and a secure bracelet or strap. They are a useful choice for active wear when comfort and durability are priorities.'
             }
           },
           {
             '@type': 'Question',
-            'name': 'Why should I consider the best watch microbrands over heritage giants?',
+            'name': 'What is a minimalist classic dress watch?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'The best watch microbrands offer high-end specifications (such as premium custom straps, customized dials, and rare stainless steel cases) directly to collectors. By scaling down marketing budgets and bypassing retail markup, these smaller studios deliver exquisite, limited-run color customized watches that stand out.'
+              'text': 'A minimalist classic dress watch has a clean dial, restrained detailing, and a slim profile that complements formal clothing. Neutral colors and a leather or metal strap make it suitable for work, evening wear, and everyday styling.'
             }
           },
           {
             '@type': 'Question',
-            'name': 'What are the most essential mechanical watch maintenance tips (and how to clean keys at home)?',
+            'name': 'What should I look for in luxury smart watches with classic design?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'To keep your watch performing flawlessly, follow these mechanical watch maintenance tips: wind your crown manually once a month if not worn, keep it clear of magnetic fields (laptops, electronic systems), and store in dry cases. To clean a mechanical watch at home, wipe down cases gently with a damp microfiber cloth, use soft-bristled utility brushes on linked straps, and strictly ensure your crown is locked down tight.'
+              'text': 'Look for useful features, battery life, device compatibility, and comfortable sizing alongside a traditional case and dial. Classic styling, quality straps, and clear specifications help a smart watch suit both casual and formal outfits.'
+            }
+          },
+          {
+            '@type': 'Question',
+            'name': 'What does the 5 year international warranty cover?',
+            'acceptedAnswer': {
+              '@type': 'Answer',
+              'text': 'Warranty coverage varies by model and should be confirmed in the product documentation and terms. The listed 5 year international warranty is intended to provide support for eligible manufacturing issues; accidental damage, normal wear, and misuse are generally subject to exclusions.'
             }
           }
         ]
@@ -714,7 +722,7 @@ export default function Home({ setSelectedCategory }: HomeProps) {
             </h2>
             <div className="h-0.5 w-16 bg-blue-500 mx-auto rounded mb-4" />
             <p className="text-neutral-400 text-sm max-w-lg mx-auto font-sans leading-relaxed">
-              New to collecting? Explore verified dynamic knowledge from master watchmakers on movements, preservation, and high-value choices.
+              New to collecting? Learn practical details about movements, materials, watch styles, and choosing a timepiece that fits your needs.
             </p>
           </div>
 
@@ -722,45 +730,39 @@ export default function Home({ setSelectedCategory }: HomeProps) {
             {[
               {
                 question: "How do I choose automatic watches for men?",
-                answer: "Compare the movement, case and strap materials, water resistance, comfort, and the occasions you plan to wear the watch. PrestigeTime offers automatic, sports, and classic styles with product specifications to help you compare each timepiece.",
-                tag: "Luxury Watch Buying Guide",
-                keywords: ["automatic watches for men", "luxury watches for men", "men's watch buying guide"]
+                answer: "Compare the movement, case and strap materials, water resistance, dimensions, and intended use. Check the product specifications and choose a design that is comfortable for everyday or formal wear.",
+                tag: "Automatic Watch Buying Guide",
+                keywords: ["automatic watches for men"]
               },
               {
-                question: "What makes independent watchmaking brands and custom automatic watches stand out for collectors?",
-                answer: "Independent watchmaking brands stand out through handcrafted finishing, limited production runs, and unique design details. Custom automatic watches offer owners a tailored movement, rare materials, and a personalized dial experience that combines mechanical precision with artisanal character.",
-                tag: "High Volume, Low Difficulty Search Topic",
-                keywords: ["independent watchmaking brands", "custom automatic watches", "luxury brand comparison"]
+                question: "What should I expect from men's luxury watch collections online?",
+                answer: "A luxury watch collection should provide clear material, movement, size, water resistance, and warranty information. Reviewing these details makes it easier to compare formal, sports, classic, and smart styles and choose a suitable timepiece.",
+                tag: "Luxury Watch Collections",
+                keywords: ["men's luxury watch collections"]
               },
               {
-                question: "What are the best entry level luxury watches for new collectors?",
-                answer: "When launching your collection, the best entry level luxury watches combine reliable movements, premium materials, and brand heritage. Options like the Prestige Elite series offer classic dress Watch aesthetics, scratch-resistant sapphire crystal surfaces, and robust calibers that serve as the ideal foundational piece for any growing collection without requiring a master collector's budget.",
-                tag: "High Volume, Low Difficulty Search Topic",
-                keywords: ["best entry level luxury watches", "luxury watch collection", "affordable timepieces"]
+                question: "What are the benefits of aerospace titanium sports watches?",
+                answer: "Aerospace titanium sports watches combine strong, lightweight construction with practical features such as reliable water resistance and a secure bracelet or strap. They are a useful choice for active wear when comfort and durability are priorities.",
+                tag: "Sports Watch Guide",
+                keywords: ["aerospace titanium sports watches"]
               },
               {
-                question: "Are automatic watches worth it in terms of longevity?",
-                answer: "Absolutely. When asking are automatic watches worth it, consider that unlike battery-powered quartz models, an automatic caliber runs on kinetic energy from your natural wrist movements. Crafted with precision jewels and complex gears, a mechanical or automatic watch can literally outlast generations when properly cared for, preserving historical value.",
-                tag: "High Volume, Low Difficulty Search Topic",
-                keywords: ["are automatic watches worth it", "automatic caliber longevity", "mechanical watch value"]
+                question: "What is a minimalist classic dress watch?",
+                answer: "A minimalist classic dress watch has a clean dial, restrained detailing, and a slim profile that complements formal clothing. Neutral colors and a leather or metal strap make it suitable for work, evening wear, and everyday styling.",
+                tag: "Classic Watch Guide",
+                keywords: ["minimalist classic dress watches"]
               },
               {
-                question: "How do I find high-quality, affordable Swiss automatic watches?",
-                answer: "To secure real affordable Swiss automatic watches, look for key watchmaker signatures such as a genuine mechanical caliber, rich water-resistance, and polished synthetic sapphire glass. By purchasing directly from boutique designers, you bypass middleman markups while keeping structural perfection.",
-                tag: "High Volume, Low Difficulty Search Topic",
-                keywords: ["affordable Swiss automatic watches", "Swiss mechanical movements", "sapphire glass watches"]
+                question: "What should I look for in luxury smart watches with classic design?",
+                answer: "Look for a watch that balances useful features, battery life, compatibility, and comfortable sizing with a traditional case and dial. Classic styling, quality straps, and clear specifications help a smart watch suit both casual and formal outfits.",
+                tag: "Smart Watch Guide",
+                keywords: ["luxury smart watches", "classic design"]
               },
               {
-                question: "Why should I consider the best watch microbrands over heritage giants?",
-                answer: "The best watch microbrands offer high-end specifications (such as premium custom straps, customized dials, and rare stainless steel cases) directly to collectors. By scaling down marketing budgets and bypassing retail markup, these smaller studios deliver exquisite, limited-run color customized watches that stand out.",
-                tag: "High Volume, Low Difficulty Search Topic",
-                keywords: ["best watch microbrands", "custom dial watches", "boutique watchmakers"]
-              },
-              {
-                question: "What are the most essential mechanical watch maintenance tips (and how to clean your watch at home)?",
-                answer: "To keep your watch performing flawlessly, follow these mechanical watch maintenance tips: wind your crown manually once a month if not worn, keep it clear of magnetic fields (laptops, electronic systems), and store in dry cases. To clean a mechanical watch at home, wipe down cases gently with a damp microfiber cloth, use soft-bristled utility brushes on linked straps, and strictly ensure your crown is locked down tight.",
-                tag: "High Volume, Low Difficulty Search Topic",
-                keywords: ["mechanical watch maintenance tips", "clean mechanical watch at home", "watch cleaning guide"]
+                question: "What does the 5 year international warranty cover?",
+                answer: "Warranty coverage varies by model and should be confirmed in the product documentation and terms. The listed 5 year international warranty is intended to provide support for eligible manufacturing issues; accidental damage, normal wear, and misuse are generally subject to exclusions.",
+                tag: "Warranty Information",
+                keywords: ["automatic watches", "5 year international warranty"]
               }
             ].map((faq, idx) => {
               const isOpen = activeFaq === idx;
