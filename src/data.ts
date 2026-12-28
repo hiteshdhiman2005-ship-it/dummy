@@ -187,8 +187,8 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     id: 'b1',
     slug: 'history-of-luxury-watches',
-    title: 'The History of Luxury Watches',
-    summary: 'Explore the history of the classic gold dress watch for men, the minimalist luxury wristwatch, and the timeless men\'s dress watch styles that shaped luxury watchmaking.',
+    title: 'What Is the History of Luxury Watches?',
+    summary: 'Luxury watches evolved from 16th-century portable clocks into wristwatches, shaped by mechanical innovation and skilled craftsmanship. Their history spans classic gold dress watches, automatic movements, and modern designs.',
     content: [
       'The journey of horology began in 16th-century Europe, where portable spring-driven clocks emerged in Germany and Italy. Initially, these were bulky ornamental objects worn around the neck. It was not until the early 20th century that the war-time utility paved the way for wristwatches, transitioning watches from precious decorative jewelry items into reliable personal tools.',
       'As time grew closer to the mid-century, Swiss watchmakers perfected mechanical calibers, turning watches into the ultimate badges of status, prestige, and personal taste. Legendary brands introduced waterproofing, automatic self-winding rotors, robust dive bezels, and complications like dual timezones.',
