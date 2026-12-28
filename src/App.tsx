@@ -135,7 +135,7 @@ export default function App() {
               <HomeHero setSelectedCategory={setSelectedCategory} />
             ) : (
               <div
-                className={`flex ${location.pathname === '/products' || location.pathname === '/about' || location.pathname === '/wishlist' || location.pathname.startsWith('/blog') ? 'min-h-screen' : 'min-h-[60vh]'} items-center justify-center`}
+                className={`flex ${location.pathname === '/products' || location.pathname === '/about' || location.pathname === '/wishlist' || location.pathname === '/contact' || location.pathname.startsWith('/blog') ? 'min-h-screen' : 'min-h-[60vh]'} items-center justify-center`}
                 aria-busy="true"
                 aria-live="polite"
               >

@@ -4,17 +4,6 @@ import { MapPin, Phone, Mail, Clock, Send, CheckCircle2, Facebook, Instagram, Tw
 import { useSEO } from '../hooks/useSEO';
 import { ContactFormInput } from '../types';
 
-// Performance Optimizer: Dynamically resizes Unsplash image URLs for responsive screens
-function getOptimizedUnsplashUrl(url: string, width: number, quality = 75) {
-  if (!url || !url.includes('unsplash.com')) return url;
-  try {
-    const baseUrl = url.split('?')[0];
-    return `${baseUrl}?auto=format&fit=crop&q=${quality}&w=${width}`;
-  } catch {
-    return url;
-  }
-}
-
 export default function Contact() {
   useSEO({
     title: 'PrestigeTime Customer Support | Luxury Watch Contact',
@@ -148,19 +137,10 @@ export default function Contact() {
       
       {/* Page Header banner */}
       <section className="relative py-20 bg-neutral-950 border-b border-neutral-800 flex items-center justify-center overflow-hidden">
-        <div className="absolute inset-0 opacity-10">
-          <img
-            src={getOptimizedUnsplashUrl("https://images.unsplash.com/photo-1434056886845-dac89ffe9b56", 1200, 75)}
-            srcSet={`${getOptimizedUnsplashUrl("https://images.unsplash.com/photo-1434056886845-dac89ffe9b56", 640, 70)} 640w,
-                    ${getOptimizedUnsplashUrl("https://images.unsplash.com/photo-1434056886845-dac89ffe9b56", 1200, 75)} 1200w`}
-            sizes="100vw"
-            fetchPriority="high"
-            decoding="async"
-            alt="Dials on a table background"
-            className="w-full h-full object-cover object-center scale-105 filter blur-xs"
-            referrerPolicy="no-referrer"
-          />
-        </div>
+        <div
+          aria-hidden="true"
+          className="absolute inset-0 bg-[radial-gradient(ellipse_at_top,rgba(0,208,180,0.12),transparent_58%)]"
+        />
         <div className="absolute inset-0 bg-linear-to-t from-neutral-950 via-neutral-950/80 to-neutral-950" />
         
         <div className="relative text-center z-10 max-w-4xl mx-auto px-4">
@@ -295,8 +275,6 @@ export default function Contact() {
                 <motion.form
                   id="contact-form"
                   key="contact-form-component"
-                  initial={{ opacity: 0 }}
-                  animate={{ opacity: 1 }}
                   exit={{ opacity: 0 }}
                   onSubmit={handleFormSubmit}
                   className="space-y-6"
