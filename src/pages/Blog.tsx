@@ -2,6 +2,7 @@ import { Calendar, User, Clock, ArrowRight, BookOpen } from 'lucide-react';
 import { Link, Navigate, useLocation, useParams } from 'react-router-dom';
 import { BlogPost } from '../types';
 import { BLOG_POSTS } from '../data';
+import { BLOG_PATH } from '../routeLoaders';
 
 function getOptimizedUnsplashUrl(url: string, width: number, quality = 75) {
   if (!url || !url.includes('unsplash.com')) return url;
@@ -47,11 +48,19 @@ function BlogMetadata({
 export default function Blog() {
   const { slug } = useParams();
   const location = useLocation();
-  const post = slug ? BLOG_POSTS.find((item) => item.slug === slug) : undefined;
+  const legacyPostSlugs: Record<string, string> = {
+    'automatic-vs-quartz-watches-under-1000': 'best-automatic-watches-under-1000',
+  };
+  const resolvedSlug = slug ? legacyPostSlugs[slug] || slug : undefined;
+  const post = resolvedSlug ? BLOG_POSTS.find((item) => item.slug === resolvedSlug) : undefined;
   const canonical = `${window.location.origin}${location.pathname}`;
 
   if (slug && !post) {
-    return <Navigate to="/blog" replace />;
+    return <Navigate to={BLOG_PATH} replace />;
+  }
+
+  if (post && location.pathname !== `${BLOG_PATH}/${post.slug}`) {
+    return <Navigate to={`${BLOG_PATH}/${post.slug}`} replace />;
   }
 
   if (post) {
@@ -96,7 +105,7 @@ export default function Blog() {
               className="group relative flex h-full flex-col justify-between overflow-hidden rounded-2xl border border-neutral-800/80 bg-neutral-950 shadow-[0_18px_50px_rgba(0,0,0,0.3)] transition-all duration-300 hover:-translate-y-1 hover:border-amber-500/30 hover:shadow-[0_25px_80px_rgba(0,208,180,0.12)]"
             >
               <Link
-                to={`/blog/${item.slug}`}
+                to={`${BLOG_PATH}/${item.slug}`}
                 aria-label={`Read article: ${item.title}`}
                 className="flex h-full flex-col justify-between focus:outline-none focus:ring-2 focus:ring-amber-500/50"
               >
@@ -192,7 +201,7 @@ function BlogArticle({ post, canonical }: { post: BlogPost; canonical: string })
         <div className="absolute inset-0 bg-gradient-to-t from-neutral-900 via-neutral-900/35 to-neutral-900/10" />
         <div className="relative z-10 mx-auto w-full max-w-4xl px-4 pb-10 sm:px-6 sm:pb-14">
           <Link
-            to="/blog"
+            to={BLOG_PATH}
             className="mb-6 inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-amber-400 hover:text-amber-300"
           >
             <BookOpen className="h-4 w-4" />
@@ -229,7 +238,7 @@ function BlogArticle({ post, canonical }: { post: BlogPost; canonical: string })
         </div>
 
         <Link
-          to="/blog"
+          to={BLOG_PATH}
           className="inline-flex items-center gap-2 border-t border-neutral-800 pt-6 text-xs font-bold uppercase tracking-widest text-amber-400 hover:text-amber-300"
         >
           <ArrowRight className="h-4 w-4 rotate-180" />

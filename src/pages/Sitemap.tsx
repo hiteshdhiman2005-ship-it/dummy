@@ -2,28 +2,35 @@ import { motion } from 'motion/react';
 import { Link } from 'react-router-dom';
 import { Map, Compass, Watch, Landmark, BookOpen, Mail, Heart, ArrowRight } from 'lucide-react';
 import { useSEO } from '../hooks/useSEO';
-import { PRODUCTS_PATH, prefetchRoute } from '../routeLoaders';
+import {
+  ABOUT_PATH,
+  BLOG_PATH,
+  CONTACT_PATH,
+  PRODUCTS_PATH,
+  WISHLIST_PATH,
+  prefetchRoute,
+} from '../routeLoaders';
 
 export default function Sitemap() {
   useSEO({
     title: 'Site Index | PrestigeTime Directory',
     description: 'Explore the complete PrestigeTime sitemap, including our luxury watch directory, brand story, and horology guides.',
     keywords: [
+      'luxury watch directory',
       'sitemap',
       'website directory',
       'prestige time directory',
       'site index',
-      'luxury watch directory'
     ],
   });
 
   const mainPages = [
     { name: 'Home Page', path: '/', desc: 'Explore luxury watches for men, including premium automatic, sports, and classic timepieces.', icon: <Compass className="h-4 w-4 text-amber-500" /> },
     { name: 'Products Catalog', path: PRODUCTS_PATH, desc: 'Browse and filter our collection of sports, luxury, classic, and smart watches.', icon: <Watch className="h-4 w-4 text-amber-500" /> },
-    { name: 'About Our Story', path: '/about', desc: 'Learn about our brand, our standards for authentic luxury watches, and our approach to watchmaking.', icon: <Landmark className="h-4 w-4 text-amber-500" /> },
-    { name: 'My Wishlist', path: '/wishlist', desc: 'View your saved watches and review your selections before checkout.', icon: <Heart className="h-4 w-4 text-amber-500" /> },
-    { name: 'Horology Blog', path: '/blog', desc: 'In-depth articles, mechanical watch maintenance guides, and reviews of current watch styles.', icon: <BookOpen className="h-4 w-4 text-amber-500" /> },
-    { name: 'Contact Concierge', path: '/contact', desc: 'Find our address and business hours or contact our customer support team.', icon: <Mail className="h-4 w-4 text-amber-500" /> },
+    { name: 'About Our Story', path: ABOUT_PATH, desc: 'Learn about our brand, our standards for authentic luxury watches, and our approach to watchmaking.', icon: <Landmark className="h-4 w-4 text-amber-500" /> },
+    { name: 'My Wishlist', path: WISHLIST_PATH, desc: 'View your saved watches and review your selections before checkout.', icon: <Heart className="h-4 w-4 text-amber-500" /> },
+    { name: 'Horology Blog', path: BLOG_PATH, desc: 'In-depth articles, mechanical watch maintenance guides, and reviews of current watch styles.', icon: <BookOpen className="h-4 w-4 text-amber-500" /> },
+    { name: 'Contact Concierge', path: CONTACT_PATH, desc: 'Find our address and business hours or contact our customer support team.', icon: <Mail className="h-4 w-4 text-amber-500" /> },
   ];
 
   const seoTopics = [
@@ -46,25 +53,25 @@ export default function Sitemap() {
     {
       category: 'Store Location & Customer Care',
       items: [
-        { label: 'watch store near me', target: '/contact', desc: 'Access interactive maps, physical showroom hours, and private viewing appointments.' },
-        { label: 'buy watches online store', target: '/contact', desc: 'Learn about secure 256-bit payment processing, insured express shipping, and order tracking.' },
-        { label: 'contact watch customer service', target: '/contact', desc: 'Send a personalized inquiry to our customer support team.' },
+        { label: 'watch store near me', target: CONTACT_PATH, desc: 'Access interactive maps, physical showroom hours, and private viewing appointments.' },
+        { label: 'buy watches online store', target: CONTACT_PATH, desc: 'Learn about secure 256-bit payment processing, insured express shipping, and order tracking.' },
+        { label: 'contact watch customer service', target: CONTACT_PATH, desc: 'Send a personalized inquiry to our customer support team.' },
       ]
     },
     {
       category: 'Legacy & Authentication',
       items: [
-        { label: 'authentic luxury watches', target: '/about', desc: 'Read about our meticulous verification checks, original serial validation, and certifications.' },
-        { label: 'heritage watch brand', target: '/about', desc: 'Understand our legacy, historical watchmaker tools, and dedication to timeless horological art.' },
-        { label: 'about our watch store', target: '/about', desc: 'Meet our visionaries, learn our core values, and understand our customer-centric ethos.' },
+        { label: 'authentic luxury watches', target: ABOUT_PATH, desc: 'Read about our meticulous verification checks, original serial validation, and certifications.' },
+        { label: 'heritage watch brand', target: ABOUT_PATH, desc: 'Understand our legacy, historical watchmaker tools, and dedication to timeless horological art.' },
+        { label: 'about our watch store', target: ABOUT_PATH, desc: 'Meet our visionaries, learn our core values, and understand our customer-centric ethos.' },
       ]
     },
     {
       category: 'Editorials & Maintenance',
       items: [
-        { label: 'best automatic watches under 1000', target: '/blog', desc: 'Compare entry-level mechanical pieces that deliver elite precision and structural integrity.' },
-        { label: 'trending watch styles', target: '/blog', desc: 'Explore integrated steel bracelets, distinctive dial colors, and smaller case-size trends.' },
-        { label: 'how to maintain mechanical watch', target: '/blog', desc: 'Learn to avoid strong magnetic fields, clean your bracelet, and check water gaskets.' },
+        { label: 'best automatic watches under 1000', target: BLOG_PATH, desc: 'Compare entry-level mechanical pieces that deliver elite precision and structural integrity.' },
+        { label: 'trending watch styles', target: BLOG_PATH, desc: 'Explore integrated steel bracelets, distinctive dial colors, and smaller case-size trends.' },
+        { label: 'how to maintain mechanical watch', target: BLOG_PATH, desc: 'Learn to avoid strong magnetic fields, clean your bracelet, and check water gaskets.' },
       ]
     }
   ];

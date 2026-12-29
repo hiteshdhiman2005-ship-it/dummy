@@ -208,7 +208,7 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     id: 'b3',
-    slug: 'automatic-vs-quartz-watches-under-1000',
+    slug: 'best-automatic-watches-under-1000',
     title: 'Automatic vs. Quartz: The Best Automatic Watches Under $1,000',
     summary: 'Compare automatic and quartz watches, and explore blue-dial stainless steel models and some of the best automatic dive watches under $1,000 for everyday wear.',
     content: [

@@ -1,4 +1,9 @@
 export const PRODUCTS_PATH = '/mens-luxury-watch-collections-online';
+export const ABOUT_PATH = '/about-prestigetime-watchmakers';
+export const BLOG_PATH = '/automatic-watch-care-and-curation-tips';
+export const CONTACT_PATH = '/prestigetime-customer-support';
+export const WISHLIST_PATH = '/watch-wishlist';
+export const SITEMAP_PATH = '/luxury-watch-directory';
 
 export const routeLoaders = {
   home: () => import('./pages/Home'),
@@ -12,14 +17,12 @@ export const routeLoaders = {
 
 const routePrefetchers: Record<string, () => Promise<unknown>> = {
   '/': routeLoaders.home,
-  '/about': routeLoaders.about,
+  [ABOUT_PATH]: routeLoaders.about,
   [PRODUCTS_PATH]: routeLoaders.products,
-  '/products': routeLoaders.products,
-  '/services': routeLoaders.products,
-  '/blog': routeLoaders.blog,
-  '/contact': routeLoaders.contact,
-  '/wishlist': routeLoaders.wishlist,
-  '/sitemap': routeLoaders.sitemap,
+  [BLOG_PATH]: routeLoaders.blog,
+  [CONTACT_PATH]: routeLoaders.contact,
+  [WISHLIST_PATH]: routeLoaders.wishlist,
+  [SITEMAP_PATH]: routeLoaders.sitemap,
 };
 
 export function prefetchRoute(path: string) {
@@ -33,10 +36,8 @@ export function prefetchRoute(path: string) {
 
 export function prefetchRoutes() {
   for (const [path, loadRoute] of Object.entries(routePrefetchers)) {
-    if (path !== '/services') {
-      void loadRoute().catch((error: unknown) => {
-        console.error(`Failed to preload route "${path}"`, error);
-      });
-    }
+    void loadRoute().catch((error: unknown) => {
+      console.error(`Failed to preload route "${path}"`, error);
+    });
   }
 }

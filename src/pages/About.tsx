@@ -1,6 +1,7 @@
 import { motion } from 'motion/react';
 import { Eye, Target, Compass, HardHat, Heart, Shield, Award, CheckCircle } from 'lucide-react';
 import { useSEO } from '../hooks/useSEO';
+import { ABOUT_PATH } from '../routeLoaders';
 
 // Performance Optimizer: Dynamically resizes Unsplash image URLs for responsive screens
 function getOptimizedUnsplashUrl(url: string, width: number, quality = 75) {
@@ -28,7 +29,7 @@ export default function About() {
       '@type': 'AboutPage',
       name: 'About PrestigeTime Watchmakers',
       description: 'Meet the PrestigeTime watchmakers behind our independent automatic watch brands, precision-crafted timepieces, and luxury watch store with an international warranty.',
-      url: typeof window !== 'undefined' ? `${window.location.origin}/about` : 'https://prestigetime.com/about'
+      url: typeof window !== 'undefined' ? `${window.location.origin}${ABOUT_PATH}` : `https://prestigetime.com${ABOUT_PATH}`
     }
   });
 

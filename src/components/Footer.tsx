@@ -1,7 +1,15 @@
 import { Watch, Facebook, Instagram, Twitter, Linkedin, Youtube, Mail, Phone, MapPin } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import PrestigeLogo from './PrestigeLogo';
-import { PRODUCTS_PATH, prefetchRoute } from '../routeLoaders';
+import {
+  ABOUT_PATH,
+  BLOG_PATH,
+  CONTACT_PATH,
+  PRODUCTS_PATH,
+  SITEMAP_PATH,
+  WISHLIST_PATH,
+  prefetchRoute,
+} from '../routeLoaders';
 
 export default function Footer() {
   const socials = [
@@ -69,10 +77,10 @@ export default function Footer() {
               <li>
                 <Link
                   id="footer-nav-about"
-                  to="/about"
+                  to={ABOUT_PATH}
                   onClick={handleScrollToTop}
-                  onPointerEnter={() => prefetchRoute('/about')}
-                  onFocus={() => prefetchRoute('/about')}
+                  onPointerEnter={() => prefetchRoute(ABOUT_PATH)}
+                  onFocus={() => prefetchRoute(ABOUT_PATH)}
                   className="hover:text-amber-400 hover:translate-x-1 transition-all duration-200 cursor-pointer text-left block text-neutral-300"
                 >
                   About Us
@@ -81,10 +89,10 @@ export default function Footer() {
               <li>
                 <Link
                   id="footer-nav-wishlist"
-                  to="/wishlist"
+                  to={WISHLIST_PATH}
                   onClick={handleScrollToTop}
-                  onPointerEnter={() => prefetchRoute('/wishlist')}
-                  onFocus={() => prefetchRoute('/wishlist')}
+                  onPointerEnter={() => prefetchRoute(WISHLIST_PATH)}
+                  onFocus={() => prefetchRoute(WISHLIST_PATH)}
                   className="hover:text-amber-400 hover:translate-x-1 transition-all duration-200 cursor-pointer text-left block text-neutral-300"
                 >
                   My Wishlist
@@ -93,10 +101,10 @@ export default function Footer() {
               <li>
                 <Link
                   id="footer-nav-blog"
-                  to="/blog"
+                  to={BLOG_PATH}
                   onClick={handleScrollToTop}
-                  onPointerEnter={() => prefetchRoute('/blog')}
-                  onFocus={() => prefetchRoute('/blog')}
+                  onPointerEnter={() => prefetchRoute(BLOG_PATH)}
+                  onFocus={() => prefetchRoute(BLOG_PATH)}
                   className="hover:text-amber-400 hover:translate-x-1 transition-all duration-200 cursor-pointer text-left block text-neutral-300"
                 >
                   Blog
@@ -105,10 +113,10 @@ export default function Footer() {
               <li>
                 <Link
                   id="footer-nav-contact"
-                  to="/contact"
+                  to={CONTACT_PATH}
                   onClick={handleScrollToTop}
-                  onPointerEnter={() => prefetchRoute('/contact')}
-                  onFocus={() => prefetchRoute('/contact')}
+                  onPointerEnter={() => prefetchRoute(CONTACT_PATH)}
+                  onFocus={() => prefetchRoute(CONTACT_PATH)}
                   className="hover:text-amber-400 hover:translate-x-1 transition-all duration-200 cursor-pointer text-left block text-neutral-300"
                 >
                   Contact Us
@@ -117,10 +125,10 @@ export default function Footer() {
               <li>
                 <Link
                   id="footer-nav-sitemap"
-                  to="/sitemap"
+                  to={SITEMAP_PATH}
                   onClick={handleScrollToTop}
-                  onPointerEnter={() => prefetchRoute('/sitemap')}
-                  onFocus={() => prefetchRoute('/sitemap')}
+                  onPointerEnter={() => prefetchRoute(SITEMAP_PATH)}
+                  onFocus={() => prefetchRoute(SITEMAP_PATH)}
                   className="hover:text-amber-400 hover:translate-x-1 transition-all duration-200 cursor-pointer text-left block text-neutral-300"
                 >
                   Sitemap

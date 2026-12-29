@@ -3,6 +3,7 @@ import { motion, AnimatePresence } from 'motion/react';
 import { MapPin, Phone, Mail, Clock, Send, CheckCircle2, Facebook, Instagram, Twitter, Linkedin, Youtube, AlertCircle } from 'lucide-react';
 import { useSEO } from '../hooks/useSEO';
 import { ContactFormInput } from '../types';
+import { CONTACT_PATH } from '../routeLoaders';
 
 export default function Contact() {
   useSEO({
@@ -19,7 +20,7 @@ export default function Contact() {
       '@type': 'ContactPage',
       'name': 'PrestigeTime Customer Support',
       'description': 'Contact PrestigeTime for our New York address, 5-year warranty claims, shipping and returns information, and product support.',
-      'url': 'https://dummy-eight-inky.vercel.app/contact',
+      'url': typeof window !== 'undefined' ? `${window.location.origin}${CONTACT_PATH}` : `https://prestigetime.com${CONTACT_PATH}`,
       'mainEntity': {
         '@type': 'Organization',
         'name': 'PrestigeTime Headquarters',

@@ -2,7 +2,14 @@ import { useState } from 'react';
 import { ShoppingBag, Menu, X, Heart, Sparkles } from 'lucide-react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
 import PrestigeLogo from './PrestigeLogo';
-import { PRODUCTS_PATH, prefetchRoute } from '../routeLoaders';
+import {
+  ABOUT_PATH,
+  BLOG_PATH,
+  CONTACT_PATH,
+  PRODUCTS_PATH,
+  WISHLIST_PATH,
+  prefetchRoute,
+} from '../routeLoaders';
 
 interface HeaderProps {
   cartItemsCount: number;
@@ -23,10 +30,10 @@ export default function Header({
   const navItems = [
     { label: 'Home', path: '/' },
     { label: 'Products', path: PRODUCTS_PATH },
-    { label: 'About Us', path: '/about' },
-    { label: 'My Wishlist', path: '/wishlist' },
-    { label: 'Blog', path: '/blog' },
-    { label: 'Contact Us', path: '/contact' },
+    { label: 'About Us', path: ABOUT_PATH },
+    { label: 'My Wishlist', path: WISHLIST_PATH },
+    { label: 'Blog', path: BLOG_PATH },
+    { label: 'Contact Us', path: CONTACT_PATH },
   ];
 
   const handleNavClick = (path: string) => {
@@ -91,16 +98,16 @@ export default function Header({
             {/* Wishlist Button */}
             <Link
               id="header-wishlist-btn"
-              to="/wishlist"
+              to={WISHLIST_PATH}
               onClick={() => window.scrollTo(0, 0)}
-              onPointerEnter={() => prefetchRoute('/wishlist')}
-              onFocus={() => prefetchRoute('/wishlist')}
+              onPointerEnter={() => prefetchRoute(WISHLIST_PATH)}
+              onFocus={() => prefetchRoute(WISHLIST_PATH)}
               className={`hidden h-11 w-11 items-center justify-center text-neutral-400 hover:text-amber-400 hover:bg-neutral-800/60 rounded-full transition-all relative cursor-pointer focus:outline-none min-[360px]:flex ${
-                currentPath === '/wishlist' ? 'text-amber-400' : ''
+                currentPath === WISHLIST_PATH ? 'text-amber-400' : ''
               }`}
               aria-label="View Wishlist"
             >
-              <Heart className={`h-5 w-5 sm:h-6 sm:w-6 ${currentPath === '/wishlist' ? 'fill-amber-500 text-amber-500' : 'text-neutral-300 hover:text-amber-400'}`} />
+              <Heart className={`h-5 w-5 sm:h-6 sm:w-6 ${currentPath === WISHLIST_PATH ? 'fill-amber-500 text-amber-500' : 'text-neutral-300 hover:text-amber-400'}`} />
               {wishlistCount > 0 && (
                 <span
                   className="absolute -top-0.5 -right-0.5 bg-red-550 bg-red-500 text-neutral-950 border border-neutral-950 font-sans text-xs font-semibold h-5 w-5 rounded-full flex items-center justify-center text-[10px]"

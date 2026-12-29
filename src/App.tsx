@@ -5,7 +5,16 @@ import { Routes, Route, Navigate, useLocation, useNavigate } from 'react-router-
 import Header from './components/Header';
 import Footer from './components/Footer';
 
-import { PRODUCTS_PATH, prefetchRoutes, routeLoaders } from './routeLoaders';
+import {
+  ABOUT_PATH,
+  BLOG_PATH,
+  CONTACT_PATH,
+  PRODUCTS_PATH,
+  SITEMAP_PATH,
+  WISHLIST_PATH,
+  prefetchRoutes,
+  routeLoaders,
+} from './routeLoaders';
 
 const Home = lazy(routeLoaders.home);
 const About = lazy(routeLoaders.about);
@@ -135,7 +144,7 @@ export default function App() {
               <HomeHero setSelectedCategory={setSelectedCategory} />
             ) : (
               <div
-                className={`flex ${location.pathname === PRODUCTS_PATH || location.pathname === '/products' || location.pathname === '/about' || location.pathname === '/wishlist' || location.pathname === '/contact' || location.pathname.startsWith('/blog') ? 'min-h-screen' : 'min-h-[60vh]'} items-center justify-center`}
+                className={`flex ${location.pathname === PRODUCTS_PATH || location.pathname === '/products' || location.pathname === ABOUT_PATH || location.pathname === WISHLIST_PATH || location.pathname === CONTACT_PATH || location.pathname.startsWith(BLOG_PATH) ? 'min-h-screen' : 'min-h-[60vh]'} items-center justify-center`}
                 aria-busy="true"
                 aria-live="polite"
               >
@@ -152,7 +161,8 @@ export default function App() {
               path="/"
               element={<Home setSelectedCategory={setSelectedCategory} />}
             />
-            <Route path="/about" element={<About />} />
+            <Route path="/about" element={<Navigate to={ABOUT_PATH} replace />} />
+            <Route path={ABOUT_PATH} element={<About />} />
             <Route path="/services" element={<Navigate to={PRODUCTS_PATH} replace />} />
             <Route path="/products" element={<Navigate to={PRODUCTS_PATH} replace />} />
             <Route
@@ -167,12 +177,20 @@ export default function App() {
                 />
               }
             />
-            <Route path="/blog" element={<Blog />} />
+            <Route path="/blog" element={<Navigate to={BLOG_PATH} replace />} />
             <Route path="/blog/:slug" element={<Blog />} />
-            <Route path="/contact" element={<Contact />} />
-            <Route path="/sitemap" element={<Sitemap />} />
+            <Route path={BLOG_PATH} element={<Blog />} />
+            <Route path={`${BLOG_PATH}/:slug`} element={<Blog />} />
+            <Route path="/contact" element={<Navigate to={CONTACT_PATH} replace />} />
+            <Route path={CONTACT_PATH} element={<Contact />} />
+            <Route path="/sitemap" element={<Navigate to={SITEMAP_PATH} replace />} />
+            <Route path={SITEMAP_PATH} element={<Sitemap />} />
             <Route
               path="/wishlist"
+              element={<Navigate to={WISHLIST_PATH} replace />}
+            />
+            <Route
+              path={WISHLIST_PATH}
               element={
                 <Wishlist
                   wishlist={wishlist}
