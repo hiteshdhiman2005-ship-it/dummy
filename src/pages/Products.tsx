@@ -4,6 +4,7 @@ import { SlidersHorizontal, Eye, ShoppingCart, Check, Info, ShieldAlert, Award, 
 import { useSEO } from '../hooks/useSEO';
 import { Product } from '../types';
 import { PRODUCTS } from '../data';
+import { PRODUCTS_PATH } from '../routeLoaders';
 
 // Performance Optimizer: Dynamically resizes Unsplash image URLs for responsive screens
 function getOptimizedUnsplashUrl(url: string, width: number, quality = 75) {
@@ -47,7 +48,7 @@ export default function Products({
       '@type': 'CollectionPage',
       name: "Men's Luxury Watch Collections Online",
       description: "Shop automatic watches for men and explore men's luxury watch collections online, including aerospace titanium sports watches, minimalist classic dress watches, luxury smart watches, and watches with a 5-year international warranty.",
-      url: typeof window !== 'undefined' ? `${window.location.origin}/products` : 'https://prestigetime.com/products'
+      url: typeof window !== 'undefined' ? `${window.location.origin}${PRODUCTS_PATH}` : `https://prestigetime.com${PRODUCTS_PATH}`
     }
   });
 

@@ -1,3 +1,5 @@
+export const PRODUCTS_PATH = '/mens-luxury-watch-collections-online';
+
 export const routeLoaders = {
   home: () => import('./pages/Home'),
   about: () => import('./pages/About'),
@@ -11,6 +13,7 @@ export const routeLoaders = {
 const routePrefetchers: Record<string, () => Promise<unknown>> = {
   '/': routeLoaders.home,
   '/about': routeLoaders.about,
+  [PRODUCTS_PATH]: routeLoaders.products,
   '/products': routeLoaders.products,
   '/services': routeLoaders.products,
   '/blog': routeLoaders.blog,

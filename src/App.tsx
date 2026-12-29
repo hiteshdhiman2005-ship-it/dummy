@@ -5,7 +5,7 @@ import { Routes, Route, Navigate, useLocation, useNavigate } from 'react-router-
 import Header from './components/Header';
 import Footer from './components/Footer';
 
-import { prefetchRoutes, routeLoaders } from './routeLoaders';
+import { PRODUCTS_PATH, prefetchRoutes, routeLoaders } from './routeLoaders';
 
 const Home = lazy(routeLoaders.home);
 const About = lazy(routeLoaders.about);
@@ -135,7 +135,7 @@ export default function App() {
               <HomeHero setSelectedCategory={setSelectedCategory} />
             ) : (
               <div
-                className={`flex ${location.pathname === '/products' || location.pathname === '/about' || location.pathname === '/wishlist' || location.pathname === '/contact' || location.pathname.startsWith('/blog') ? 'min-h-screen' : 'min-h-[60vh]'} items-center justify-center`}
+                className={`flex ${location.pathname === PRODUCTS_PATH || location.pathname === '/products' || location.pathname === '/about' || location.pathname === '/wishlist' || location.pathname === '/contact' || location.pathname.startsWith('/blog') ? 'min-h-screen' : 'min-h-[60vh]'} items-center justify-center`}
                 aria-busy="true"
                 aria-live="polite"
               >
@@ -153,9 +153,10 @@ export default function App() {
               element={<Home setSelectedCategory={setSelectedCategory} />}
             />
             <Route path="/about" element={<About />} />
-            <Route path="/services" element={<Navigate to="/products" replace />} />
+            <Route path="/services" element={<Navigate to={PRODUCTS_PATH} replace />} />
+            <Route path="/products" element={<Navigate to={PRODUCTS_PATH} replace />} />
             <Route
-              path="/products"
+              path={PRODUCTS_PATH}
               element={
                 <Products
                   onAddToCart={handleAddToCart}
@@ -362,7 +363,7 @@ export default function App() {
                           id="cart-browse-btn"
                           onClick={() => {
                             setIsCartOpen(false);
-                            navigate('/products');
+                            navigate(PRODUCTS_PATH);
                           }}
                           className="px-5 py-2.5 bg-neutral-900 hover:bg-neutral-800 border border-neutral-800 text-neutral-300 text-[10px] sm:text-xs font-bold tracking-widest uppercase rounded cursor-pointer transition-colors focus:outline-none"
                         >

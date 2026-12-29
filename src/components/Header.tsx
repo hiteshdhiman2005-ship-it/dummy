@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { ShoppingBag, Menu, X, Heart, Sparkles } from 'lucide-react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
 import PrestigeLogo from './PrestigeLogo';
-import { prefetchRoute } from '../routeLoaders';
+import { PRODUCTS_PATH, prefetchRoute } from '../routeLoaders';
 
 interface HeaderProps {
   cartItemsCount: number;
@@ -22,7 +22,7 @@ export default function Header({
 
   const navItems = [
     { label: 'Home', path: '/' },
-    { label: 'Products', path: '/products' },
+    { label: 'Products', path: PRODUCTS_PATH },
     { label: 'About Us', path: '/about' },
     { label: 'My Wishlist', path: '/wishlist' },
     { label: 'Blog', path: '/blog' },

@@ -2,7 +2,7 @@ import { motion } from 'motion/react';
 import { Link } from 'react-router-dom';
 import { Map, Compass, Watch, Landmark, BookOpen, Mail, Heart, ArrowRight } from 'lucide-react';
 import { useSEO } from '../hooks/useSEO';
-import { prefetchRoute } from '../routeLoaders';
+import { PRODUCTS_PATH, prefetchRoute } from '../routeLoaders';
 
 export default function Sitemap() {
   useSEO({
@@ -19,7 +19,7 @@ export default function Sitemap() {
 
   const mainPages = [
     { name: 'Home Page', path: '/', desc: 'Explore luxury watches for men, including premium automatic, sports, and classic timepieces.', icon: <Compass className="h-4 w-4 text-amber-500" /> },
-    { name: 'Products Catalog', path: '/products', desc: 'Browse and filter our collection of sports, luxury, classic, and smart watches.', icon: <Watch className="h-4 w-4 text-amber-500" /> },
+    { name: 'Products Catalog', path: PRODUCTS_PATH, desc: 'Browse and filter our collection of sports, luxury, classic, and smart watches.', icon: <Watch className="h-4 w-4 text-amber-500" /> },
     { name: 'About Our Story', path: '/about', desc: 'Learn about our brand, our standards for authentic luxury watches, and our approach to watchmaking.', icon: <Landmark className="h-4 w-4 text-amber-500" /> },
     { name: 'My Wishlist', path: '/wishlist', desc: 'View your saved watches and review your selections before checkout.', icon: <Heart className="h-4 w-4 text-amber-500" /> },
     { name: 'Horology Blog', path: '/blog', desc: 'In-depth articles, mechanical watch maintenance guides, and reviews of current watch styles.', icon: <BookOpen className="h-4 w-4 text-amber-500" /> },
@@ -38,9 +38,9 @@ export default function Sitemap() {
     {
       category: 'Boutique Directory',
       items: [
-        { label: 'fossil watches for men', target: '/products', desc: 'Filter contemporary styles, sturdy chronographs, and trend-setting daily wear options.' },
-        { label: 'fastrack watches for men', target: '/products', desc: 'Explore sport-oriented designs created for active lifestyles.' },
-        { label: 'rolex watches for men', target: '/products', desc: 'Invest in certified, masterfully finished vintage and contemporary mechanical icons.' },
+        { label: 'fossil watches for men', target: PRODUCTS_PATH, desc: 'Filter contemporary styles, sturdy chronographs, and trend-setting daily wear options.' },
+        { label: 'fastrack watches for men', target: PRODUCTS_PATH, desc: 'Explore sport-oriented designs created for active lifestyles.' },
+        { label: 'rolex watches for men', target: PRODUCTS_PATH, desc: 'Invest in certified, masterfully finished vintage and contemporary mechanical icons.' },
       ]
     },
     {

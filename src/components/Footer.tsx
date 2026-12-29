@@ -1,7 +1,7 @@
 import { Watch, Facebook, Instagram, Twitter, Linkedin, Youtube, Mail, Phone, MapPin } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import PrestigeLogo from './PrestigeLogo';
-import { prefetchRoute } from '../routeLoaders';
+import { PRODUCTS_PATH, prefetchRoute } from '../routeLoaders';
 
 export default function Footer() {
   const socials = [
@@ -57,10 +57,10 @@ export default function Footer() {
               <li>
                 <Link
                   id="footer-nav-products"
-                  to="/products"
+                  to={PRODUCTS_PATH}
                   onClick={handleScrollToTop}
-                  onPointerEnter={() => prefetchRoute('/products')}
-                  onFocus={() => prefetchRoute('/products')}
+                  onPointerEnter={() => prefetchRoute(PRODUCTS_PATH)}
+                  onFocus={() => prefetchRoute(PRODUCTS_PATH)}
                   className="hover:text-amber-400 hover:translate-x-1 transition-all duration-200 cursor-pointer text-left block text-neutral-300"
                 >
                   Products
