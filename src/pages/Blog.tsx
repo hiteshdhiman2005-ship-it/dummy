@@ -1,5 +1,5 @@
 import { Calendar, User, Clock, ArrowRight, BookOpen } from 'lucide-react';
-import { Link, Navigate, useLocation, useParams } from 'react-router-dom';
+import { Link, useLocation } from 'react-router-dom';
 import { BlogPost } from '../types';
 import { BLOG_POSTS } from '../data';
 import { BLOG_PATH } from '../routeLoaders';
@@ -46,26 +46,8 @@ function BlogMetadata({
 }
 
 export default function Blog() {
-  const { slug } = useParams();
   const location = useLocation();
-  const legacyPostSlugs: Record<string, string> = {
-    'automatic-vs-quartz-watches-under-1000': 'best-automatic-watches-under-1000',
-  };
-  const resolvedSlug = slug ? legacyPostSlugs[slug] || slug : undefined;
-  const post = resolvedSlug ? BLOG_POSTS.find((item) => item.slug === resolvedSlug) : undefined;
   const canonical = `${window.location.origin}${location.pathname}`;
-
-  if (slug && !post) {
-    return <Navigate to={BLOG_PATH} replace />;
-  }
-
-  if (post && location.pathname !== `${BLOG_PATH}/${post.slug}`) {
-    return <Navigate to={`${BLOG_PATH}/${post.slug}`} replace />;
-  }
-
-  if (post) {
-    return <BlogArticle post={post} canonical={canonical} />;
-  }
 
   const title = 'Automatic Watch Care and Curation Tips: Watch Blog';
   const description =
@@ -105,7 +87,7 @@ export default function Blog() {
               className="group relative flex h-full flex-col justify-between overflow-hidden rounded-2xl border border-neutral-800/80 bg-neutral-950 shadow-[0_18px_50px_rgba(0,0,0,0.3)] transition-all duration-300 hover:-translate-y-1 hover:border-amber-500/30 hover:shadow-[0_25px_80px_rgba(0,208,180,0.12)]"
             >
               <Link
-                to={`${BLOG_PATH}/${item.slug}`}
+                to={BLOG_PATH}
                 aria-label={`Read article: ${item.title}`}
                 className="flex h-full flex-col justify-between focus:outline-none focus:ring-2 focus:ring-amber-500/50"
               >

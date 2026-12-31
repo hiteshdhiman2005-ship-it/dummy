@@ -178,9 +178,7 @@ export default function App() {
               }
             />
             <Route path="/blog" element={<Navigate to={BLOG_PATH} replace />} />
-            <Route path="/blog/:slug" element={<Blog />} />
             <Route path={BLOG_PATH} element={<Blog />} />
-            <Route path={`${BLOG_PATH}/:slug`} element={<Blog />} />
             <Route path="/contact" element={<Navigate to={CONTACT_PATH} replace />} />
             <Route path={CONTACT_PATH} element={<Contact />} />
             <Route path="/sitemap" element={<Navigate to={SITEMAP_PATH} replace />} />
