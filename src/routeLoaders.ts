@@ -1,9 +1,9 @@
-export const PRODUCTS_PATH = '/mens-luxury-watch-collections-online';
-export const ABOUT_PATH = '/about-prestigetime-watchmakers';
-export const BLOG_PATH = '/automatic-watch-care-and-curation-tips';
-export const CONTACT_PATH = '/prestigetime-customer-support';
-export const WISHLIST_PATH = '/watch-wishlist';
-export const SITEMAP_PATH = '/luxury-watch-directory';
+export const PRODUCTS_PATH = '/products';
+export const ABOUT_PATH = '/about';
+export const BLOG_PATH = '/blog';
+export const CONTACT_PATH = '/contact';
+export const WISHLIST_PATH = '/wishlist';
+export const SITEMAP_PATH = '/sitemap';
 
 export const routeLoaders = {
   home: () => import('./pages/Home'),

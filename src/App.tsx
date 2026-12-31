@@ -161,10 +161,8 @@ export default function App() {
               path="/"
               element={<Home setSelectedCategory={setSelectedCategory} />}
             />
-            <Route path="/about" element={<Navigate to={ABOUT_PATH} replace />} />
             <Route path={ABOUT_PATH} element={<About />} />
             <Route path="/services" element={<Navigate to={PRODUCTS_PATH} replace />} />
-            <Route path="/products" element={<Navigate to={PRODUCTS_PATH} replace />} />
             <Route
               path={PRODUCTS_PATH}
               element={
@@ -177,16 +175,9 @@ export default function App() {
                 />
               }
             />
-            <Route path="/blog" element={<Navigate to={BLOG_PATH} replace />} />
             <Route path={BLOG_PATH} element={<Blog />} />
-            <Route path="/contact" element={<Navigate to={CONTACT_PATH} replace />} />
             <Route path={CONTACT_PATH} element={<Contact />} />
-            <Route path="/sitemap" element={<Navigate to={SITEMAP_PATH} replace />} />
             <Route path={SITEMAP_PATH} element={<Sitemap />} />
-            <Route
-              path="/wishlist"
-              element={<Navigate to={WISHLIST_PATH} replace />}
-            />
             <Route
               path={WISHLIST_PATH}
               element={
