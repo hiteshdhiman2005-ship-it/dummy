@@ -186,7 +186,6 @@ export const PRODUCTS: Product[] = [
 export const BLOG_POSTS: BlogPost[] = [
   {
     id: 'b1',
-    slug: 'history-of-luxury-watches',
     title: 'What Is the History of Luxury Watches?',
     summary: 'Luxury watches evolved from 16th-century portable clocks into wristwatches, shaped by mechanical innovation and skilled craftsmanship. Their history spans classic gold dress watches, automatic movements, and modern designs.',
     content: [
@@ -208,7 +207,6 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     id: 'b3',
-    slug: 'best-automatic-watches-under-1000',
     title: 'Automatic vs. Quartz: The Best Automatic Watches Under $1,000',
     summary: 'Compare automatic and quartz watches, and explore blue-dial stainless steel models and some of the best automatic dive watches under $1,000 for everyday wear.',
     content: [
@@ -230,7 +228,6 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     id: 'b4',
-    slug: 'how-to-maintain-mechanical-watches',
     title: 'How to Maintain Mechanical Watches and Automatic Timepieces',
     summary: 'Discover professional watchmaking secrets on how to maintain mechanical watch gears and cases at home for peak lifetime accuracy.',
     content: [
@@ -246,7 +243,6 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     id: 'b5',
-    slug: 'trending-watch-styles-2026',
     title: 'Trending Watch Styles and Designs for 2026',
     summary: 'Explore the latest trending watch styles shaping the industry, from integrated luxury bracelets to sustainable materials.',
     content: [

@@ -17,7 +17,6 @@ export interface Product {
 
 export interface BlogPost {
   id: string;
-  slug: string;
   title: string;
   summary: string;
   content: string[];

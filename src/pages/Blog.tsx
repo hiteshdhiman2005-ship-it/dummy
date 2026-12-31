@@ -1,6 +1,5 @@
-import { Calendar, User, Clock, ArrowRight, BookOpen } from 'lucide-react';
+import { Calendar, User, Clock, ArrowRight } from 'lucide-react';
 import { Link, useLocation } from 'react-router-dom';
-import { BlogPost } from '../types';
 import { BLOG_POSTS } from '../data';
 import { BLOG_PATH } from '../routeLoaders';
 
@@ -149,84 +148,5 @@ export default function Blog() {
         </div>
       </section>
     </div>
-  );
-}
-
-function BlogArticle({ post, canonical }: { post: BlogPost; canonical: string }) {
-  const image = getOptimizedUnsplashUrl(post.image, 1280, 85);
-
-  return (
-    <article className="min-h-screen bg-neutral-900 font-sans text-neutral-100">
-      <BlogMetadata
-        title={`${post.title} | PrestigeTime`}
-        description={post.summary}
-        canonical={canonical}
-        image={image}
-        keywords={post.keywords}
-        type="article"
-      />
-
-      <header className="relative mx-auto flex min-h-[360px] max-w-7xl items-end overflow-hidden border-b border-neutral-800 sm:min-h-[480px]">
-        <img
-          src={image}
-          srcSet={`${getOptimizedUnsplashUrl(post.image, 600, 80)} 600w, ${getOptimizedUnsplashUrl(post.image, 960, 85)} 960w, ${image} 1280w`}
-          sizes="(max-width: 640px) 100vw, 1280px"
-          loading="eager"
-          fetchPriority="high"
-          decoding="async"
-          width={1280}
-          height={823}
-          alt={post.imageAlt}
-          className="absolute inset-0 h-full w-full object-cover brightness-[0.55]"
-          referrerPolicy="no-referrer"
-        />
-        <div className="absolute inset-0 bg-gradient-to-t from-neutral-900 via-neutral-900/35 to-neutral-900/10" />
-        <div className="relative z-10 mx-auto w-full max-w-4xl px-4 pb-10 sm:px-6 sm:pb-14">
-          <Link
-            to={BLOG_PATH}
-            className="mb-6 inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-amber-400 hover:text-amber-300"
-          >
-            <BookOpen className="h-4 w-4" />
-            All articles
-          </Link>
-          <div className="mb-3 flex items-center gap-4 text-xs font-mono font-semibold uppercase text-amber-300">
-            <span>{post.publishedDate}</span>
-            <span>{post.readTime}</span>
-          </div>
-          <h1 className="max-w-3xl font-serif text-3xl font-bold text-white sm:text-5xl">
-            {post.title}
-          </h1>
-        </div>
-      </header>
-
-      <div className="mx-auto max-w-3xl space-y-8 px-4 py-10 sm:px-6 sm:py-14">
-        <div className="flex items-center gap-2 border-b border-neutral-800 pb-5 text-sm text-neutral-400">
-          <User className="h-4 w-4 text-amber-500" />
-          <span>By {post.author}</span>
-          <span className="text-neutral-600">|</span>
-          <span>PrestigeTime Editorial Guild</span>
-        </div>
-
-        <div className="space-y-5 text-sm font-light leading-relaxed text-neutral-300 sm:text-base">
-          {post.content.map((paragraph, index) => (
-            <p key={index}>{paragraph}</p>
-          ))}
-        </div>
-
-        <div className="rounded-lg border border-neutral-850 bg-neutral-950 p-5 font-serif text-sm italic text-neutral-400">
-          At PrestigeTime, we believe that every fine tick reflects an appreciation
-          for micro-engineering history. Continue your journey with us and discover
-          watches that tell more than time.
-        </div>
-
-        <Link
-          to={BLOG_PATH}
-          className="inline-flex items-center gap-2 border-t border-neutral-800 pt-6 text-xs font-bold uppercase tracking-widest text-amber-400 hover:text-amber-300"
-        >
-          <ArrowRight className="h-4 w-4 rotate-180" />
-          Return to articles
-        </Link>
-      </div>
-    </article>
   );
 }
