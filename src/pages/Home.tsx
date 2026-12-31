@@ -71,9 +71,17 @@ export default function Home({ setSelectedCategory }: HomeProps) {
   const [selectedStrap, setSelectedStrap] = useState<'Cognac' | 'Gilded' | 'BlackRubber' | 'SteelLoop'>('Cognac');
   const [isConfigAdded, setIsConfigAdded] = useState(false);
 
+  // Homepage SEO targets automatic watches for men as the primary keyword.
   useSEO({
     title: 'Automatic Watches for Men | Luxury Timepieces | PrestigeTime',
     description: 'Shop automatic watches for men: aerospace titanium sports watches, minimalist classic dress watches, plus luxury smart watches with a 5-year international warranty.',
+    keywords: [
+      'automatic watches for men',
+      'aerospace titanium sports watches',
+      'minimalist classic dress watches',
+      'luxury smart watches',
+      '5 year international warranty'
+    ],
     schema: [
       {
         '@context': 'https://schema.org',
@@ -700,7 +708,7 @@ export default function Home({ setSelectedCategory }: HomeProps) {
       )}
       </DeferredSection>
 
-      {/* SEO Knowledge Hub: Interactive Buyer's Guide & FAQs */}
+      {/* SEO Knowledge Hub: Interactive Buyer's Guide & FAQs targeting high-volume / low-difficulty keywords */}
       <DeferredSection>
       {() => (
       <section className="py-24 bg-neutral-900 border-b border-neutral-800">
@@ -723,32 +731,38 @@ export default function Home({ setSelectedCategory }: HomeProps) {
               {
                 question: "How do I choose automatic watches for men?",
                 answer: "Compare the movement, case and strap materials, water resistance, dimensions, and intended use. Check the product specifications and choose a design that is comfortable for everyday or formal wear.",
-                tag: "Automatic Watch Buying Guide"
+                tag: "Automatic Watch Buying Guide",
+                keywords: ["automatic watches for men"]
               },
               {
                 question: "What should I expect from men's luxury watch collections online?",
                 answer: "A luxury watch collection should provide clear material, movement, size, water resistance, and warranty information. Reviewing these details makes it easier to compare formal, sports, classic, and smart styles and choose a suitable timepiece.",
-                tag: "Luxury Watch Collections"
+                tag: "Luxury Watch Collections",
+                keywords: ["men's luxury watch collections"]
               },
               {
                 question: "What are the benefits of aerospace titanium sports watches?",
                 answer: "Aerospace titanium sports watches combine strong, lightweight construction with practical features such as reliable water resistance and a secure bracelet or strap. They are a useful choice for active wear when comfort and durability are priorities.",
-                tag: "Sports Watch Guide"
+                tag: "Sports Watch Guide",
+                keywords: ["aerospace titanium sports watches"]
               },
               {
                 question: "What is a minimalist classic dress watch?",
                 answer: "A minimalist classic dress watch has a clean dial, restrained detailing, and a slim profile that complements formal clothing. Neutral colors and a leather or metal strap make it suitable for work, evening wear, and everyday styling.",
-                tag: "Classic Watch Guide"
+                tag: "Classic Watch Guide",
+                keywords: ["minimalist classic dress watches"]
               },
               {
                 question: "What should I look for in luxury smart watches with classic design?",
                 answer: "Look for a watch that balances useful features, battery life, compatibility, and comfortable sizing with a traditional case and dial. Classic styling, quality straps, and clear specifications help a smart watch suit both casual and formal outfits.",
-                tag: "Smart Watch Guide"
+                tag: "Smart Watch Guide",
+                keywords: ["luxury smart watches", "classic design"]
               },
               {
                 question: "What does the 5-year international warranty cover?",
                 answer: "Warranty coverage varies by model, so check the product documentation and terms. The 5-year international warranty covers eligible manufacturing issues; accidental damage, normal wear, and misuse are generally excluded.",
-                tag: "Warranty Information"
+                tag: "Warranty Information",
+                keywords: ["automatic watches", "5 year international warranty"]
               }
             ].map((faq, idx) => {
               const isOpen = activeFaq === idx;
@@ -778,6 +792,14 @@ export default function Home({ setSelectedCategory }: HomeProps) {
                           <p className="text-neutral-300 text-sm leading-relaxed mt-4 mb-4 font-sans max-w-3xl">
                             {faq.answer}
                           </p>
+                          <div className="flex flex-wrap gap-2 items-center">
+                            <span className="text-[10px] text-neutral-500 font-mono">Index keywords:</span>
+                            {faq.keywords.map((kw, i) => (
+                              <span key={i} className="text-[9px] bg-neutral-900 text-neutral-400 border border-neutral-800/80 px-2 py-0.5 rounded font-mono">
+                                #{kw}
+                              </span>
+                            ))}
+                          </div>
                         </div>
                       </div>
                     )}

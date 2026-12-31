@@ -18,6 +18,12 @@ export default function About() {
   useSEO({
     title: 'About PrestigeTime Watchmakers | Independent Brands',
     description: 'Meet the PrestigeTime watchmakers behind our independent automatic watch brands, carefully crafted timepieces, and luxury watch store with an international warranty.',
+    keywords: [
+      'about prestigetime watchmakers',
+      'independent automatic watch brands',
+      'precision calibrated timepiece craftsmanship',
+      'luxury watch store with international warranty'
+    ],
     schema: {
       '@context': 'https://schema.org',
       '@type': 'AboutPage',

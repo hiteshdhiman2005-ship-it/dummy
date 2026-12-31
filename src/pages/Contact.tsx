@@ -9,6 +9,12 @@ export default function Contact() {
   useSEO({
     title: 'PrestigeTime Customer Support | Luxury Watch Contact',
     description: 'Contact PrestigeTime customer support for our New York address, 5-year luxury watch warranty claims, shipping and returns questions, and help with orders or timepieces.',
+    keywords: [
+      'prestigetime customer support',
+      'prestigetime watches new york address',
+      'luxury watch 5 year warranty claim',
+      'prestigetime shipping and returns contact'
+    ],
     schema: {
       '@context': 'https://schema.org',
       '@type': 'ContactPage',
