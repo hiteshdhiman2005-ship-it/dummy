@@ -197,12 +197,6 @@ export const BLOG_POSTS: BlogPost[] = [
     publishedDate: 'January 15, 2026',
     image: 'https://images.unsplash.com/photo-1490367532201-b9bc1dc483f6?auto=format&fit=crop&q=80&w=800',
     imageAlt: 'Man adjusting a classic gold dress watch with a white dial and dark leather strap on a white shirt cuff',
-    keywords: [
-      'classic gold dress watch for men',
-      'minimalist luxury wristwatch with white shirt',
-      "timeless men's dress watch style",
-      'vintage gold watch history'
-    ],
     author: 'Eleanor Sterling',
     readTime: '5 min read'
   },
@@ -219,12 +213,6 @@ export const BLOG_POSTS: BlogPost[] = [
     publishedDate: 'March 5, 2026',
     image: 'https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&q=80&w=800',
     imageAlt: 'Close-up of a stainless steel automatic chronograph dive watch featuring a deep blue dial, black bezel, and steel bracelet',
-    keywords: [
-      'blue dial stainless steel automatic watch',
-      'best automatic dive watches under 1000',
-      "men's steel chronograph watch close up",
-      'everyday stainless steel mechanical watch'
-    ],
     author: 'Marcus Vance',
     readTime: '6 min read'
   },

@@ -15,13 +15,6 @@ export default function Sitemap() {
   useSEO({
     title: 'Site Index | PrestigeTime Directory',
     description: 'Explore the complete PrestigeTime sitemap, including our luxury watch directory, brand story, and horology guides.',
-    keywords: [
-      'luxury watch directory',
-      'sitemap',
-      'website directory',
-      'prestige time directory',
-      'site index',
-    ],
   });
 
   const mainPages = [

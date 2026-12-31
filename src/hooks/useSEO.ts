@@ -3,7 +3,6 @@ import { useEffect } from 'react';
 interface SEOProps {
   title: string;
   description: string;
-  keywords?: string | string[];
   schema?: object | object[];
   image?: string;
   indexable?: boolean;
@@ -19,7 +18,7 @@ function setMetaTag(attrName: 'name' | 'property', attrValue: string, content: s
   tag.setAttribute('content', content);
 }
 
-export function useSEO({ title, description, keywords, schema, image, indexable = true }: SEOProps) {
+export function useSEO({ title, description, schema, image, indexable = true }: SEOProps) {
   useEffect(() => {
     document.title = title;
 
@@ -37,24 +36,7 @@ export function useSEO({ title, description, keywords, schema, image, indexable 
     setMetaTag('name', 'twitter:description', description);
     setMetaTag('name', 'twitter:card', 'summary_large_image');
 
-    const singularKeywordMeta = document.querySelectorAll('meta[name="keyword"]');
-    singularKeywordMeta.forEach((el) => el.remove());
-
-    if (keywords) {
-      const keywordsString = Array.isArray(keywords) ? keywords.join(', ') : keywords;
-      let metaKeywords = document.querySelector('meta[name="keywords"]');
-      if (!metaKeywords) {
-        metaKeywords = document.createElement('meta');
-        metaKeywords.setAttribute('name', 'keywords');
-        document.head.appendChild(metaKeywords);
-      }
-      metaKeywords.setAttribute('content', keywordsString);
-    } else {
-      const existingKeywords = document.querySelector('meta[name="keywords"]');
-      if (existingKeywords) {
-        existingKeywords.remove();
-      }
-    }
+    document.querySelectorAll('meta[name="keyword"], meta[name="keywords"]').forEach((el) => el.remove());
 
     const baseUrl = window.location.origin || 'https://dummy-eight-inky.vercel.app';
     const cleanPath = window.location.pathname === '/' ? '' : window.location.pathname;
@@ -95,5 +77,5 @@ export function useSEO({ title, description, keywords, schema, image, indexable 
         existingScript.remove();
       }
     };
-  }, [title, description, keywords, schema, image, indexable]);
+  }, [title, description, schema, image, indexable]);
 }

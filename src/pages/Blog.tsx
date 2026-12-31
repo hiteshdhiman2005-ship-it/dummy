@@ -15,21 +15,18 @@ function BlogMetadata({
   description,
   canonical,
   image,
-  keywords,
   type = 'website',
 }: {
   title: string;
   description: string;
   canonical: string;
   image?: string;
-  keywords?: string[];
   type?: 'website' | 'article';
 }) {
   return (
     <>
       <title>{title}</title>
       <meta name="description" content={description} />
-      {keywords?.length ? <meta name="keywords" content={keywords.join(', ')} /> : null}
       <link rel="canonical" href={canonical} />
       <meta property="og:title" content={title} />
       <meta property="og:description" content={description} />
@@ -77,12 +74,6 @@ export default function Blog() {
         title={title}
         description={description}
         canonical={canonical}
-        keywords={[
-          'automatic watch care and curation tips',
-          'watch maintenance advice',
-          'buying guidance',
-          'timepiece collection'
-        ]}
       />
 
       <section className="mx-auto max-w-7xl px-4 pb-8 pt-16 sm:px-6 lg:px-8">
@@ -180,7 +171,6 @@ function BlogArticle({ post, canonical }: { post: BlogPost; canonical: string })
         description={post.summary}
         canonical={canonical}
         image={image}
-        keywords={post.keywords}
         type="article"
       />
 

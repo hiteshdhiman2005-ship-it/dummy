@@ -24,7 +24,6 @@ export interface BlogPost {
   publishedDate: string;
   image: string;
   imageAlt: string;
-  keywords?: string[];
   author: string;
   readTime: string;
 }

@@ -34,12 +34,6 @@ export default function Wishlist({
   useSEO({
     title: 'Watch Wishlist | Saved Timepieces | PrestigeTime',
     description: 'Use your watch wishlist to save luxury watches and manage your PrestigeTime saved items. Plan your timepiece collection here.',
-    keywords: [
-      'watch wishlist',
-      'saved luxury watches',
-      'prestigetime saved items',
-      'timepiece collection planner'
-    ],
     indexable: false,
   });
 
